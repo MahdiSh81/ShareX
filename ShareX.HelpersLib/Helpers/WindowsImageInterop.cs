@@ -130,6 +130,14 @@ public static class WindowsImageInterop
         }
     }
 
+    /// <summary>Renders an icon or cursor over an opaque background at the specified size.</summary>
+    public static SKBitmap DrawIconBitmap(IntPtr icon, Size size, SKColor background) =>
+        DrawNative(size, background, dc =>
+        {
+            if (!NativeMethods.DrawIconEx(dc, 0, 0, icon, size.Width, size.Height, 0, IntPtr.Zero, NativeConstants.DI_NORMAL))
+                throw new Win32Exception();
+        });
+
     public static SKBitmap FromIcon(IntPtr icon, Size size = default, SKBitmap background = null, Point position = default)
     {
         if (icon == IntPtr.Zero) return null;

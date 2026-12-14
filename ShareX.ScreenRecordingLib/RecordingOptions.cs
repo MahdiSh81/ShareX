@@ -38,7 +38,14 @@ public sealed record RecordingOptions
     public int FramesPerSecond { get; init; } = 30;
     public int VideoBitrate { get; init; } = 8_000_000;
     public int AudioBitrate { get; init; } = 192_000;
+    public const int MinimumCursorSizePercent = 50;
+    public const int DefaultCursorSizePercent = 100;
+    public const int MaximumCursorSizePercent = 300;
+
     public bool IncludeCursor { get; init; } = true;
+    public RecordingCursorShape CursorShape { get; init; }
+    /// <summary>Scale of the cursor bitmap relative to its original size.</summary>
+    public int CursorSizePercent { get; init; } = DefaultCursorSizePercent;
     /// <summary>On HDR displays, capture HDR frames and tone map them so HDR-aware apps are not blown out.</summary>
     public bool HdrToneMapping { get; init; }
     public bool CaptureSystemAudio { get; init; } = true;
@@ -67,6 +74,8 @@ public sealed record RecordingOptions
     public TimeSpan Duration { get; init; }
 
     internal bool IsGif => Path.GetExtension(OutputPath).Equals(".gif", StringComparison.OrdinalIgnoreCase);
+    internal bool UseCursorOverlay => IncludeCursor &&
+        (CursorShape != RecordingCursorShape.System || CursorSizePercent != DefaultCursorSizePercent);
     internal bool HasAudio => !IsGif && (CaptureSystemAudio || CaptureMicrophone);
 
     internal void Validate()
@@ -80,6 +89,9 @@ public sealed record RecordingOptions
         if (IsGif && FramesPerSecond > 100) throw new ArgumentOutOfRangeException(nameof(FramesPerSecond), "GIF frames have a minimum duration of 10 ms.");
         if (!IsGif && VideoBitrate is < 100_000 or > 200_000_000) throw new ArgumentOutOfRangeException(nameof(VideoBitrate));
         if (!IsGif && AudioBitrate is not (96_000 or 128_000 or 160_000 or 192_000)) throw new ArgumentOutOfRangeException(nameof(AudioBitrate));
+        if (!Enum.IsDefined(CursorShape)) throw new ArgumentOutOfRangeException(nameof(CursorShape));
+        if (CursorSizePercent is < MinimumCursorSizePercent or > MaximumCursorSizePercent)
+            throw new ArgumentOutOfRangeException(nameof(CursorSizePercent));
         if (Duration < TimeSpan.Zero) throw new ArgumentOutOfRangeException(nameof(Duration));
         if (!Enum.IsDefined(CameraResolution)) throw new ArgumentOutOfRangeException(nameof(CameraResolution));
         if (!Enum.IsDefined(CameraPosition)) throw new ArgumentOutOfRangeException(nameof(CameraPosition));
@@ -90,6 +102,14 @@ public sealed record RecordingOptions
         if (!float.IsFinite(SystemAudioGain) || SystemAudioGain is < 0 or > 4) throw new ArgumentOutOfRangeException(nameof(SystemAudioGain));
         if (!float.IsFinite(MicrophoneGain) || MicrophoneGain is < 0 or > 4) throw new ArgumentOutOfRangeException(nameof(MicrophoneGain));
     }
+}
+
+public enum RecordingCursorShape
+{
+    System,
+    Arrow,
+    Crosshair,
+    Hand
 }
 
 public sealed record VideoEncoderInfo(string Name, bool IsHardwareAccelerated, bool IsD3D11Aware);

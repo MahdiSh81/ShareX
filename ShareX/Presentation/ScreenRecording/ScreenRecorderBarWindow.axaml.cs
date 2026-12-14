@@ -211,8 +211,13 @@ internal partial class ScreenRecorderBarWindow : Window
             UpdateSource(source);
             inputs.Children.Add(source.Control);
         }
-        inputs.Children.Add(ToggleControl(Strings.ScreenRecorderBar_Cursor, AppIcons.Pointer,
-            Capture.ScreenRecordShowCursor, value => Capture.ScreenRecordShowCursor = value));
+        Control cursor = _native
+            ? SplitControl(Strings.ScreenRecorderBar_Cursor, AppIcons.Pointer,
+                Capture.ScreenRecordShowCursor, value => Capture.ScreenRecordShowCursor = value,
+                () => ShowPanel("cursor", Strings.ScreenRecorderBar_Cursor, BuildCursorPanel))
+            : ToggleControl(Strings.ScreenRecorderBar_Cursor, AppIcons.Pointer,
+                Capture.ScreenRecordShowCursor, value => Capture.ScreenRecordShowCursor = value);
+        inputs.Children.Add(cursor);
         inputs.Children.Add(SplitControl(Strings.MouseHighlighter, AppIcons.PointerClick,
             Capture.ScreenRecordMouseHighlighter, value => Capture.ScreenRecordMouseHighlighter = value,
             () => ShowPanel("highlighter", Strings.MouseHighlighter, BuildHighlighterPanel)));
@@ -426,6 +431,20 @@ internal partial class ScreenRecorderBarWindow : Window
     {
         Margin = new Thickness(0, 8),
         HorizontalAlignment = HorizontalAlignment.Stretch
+    };
+
+    private Control BuildCursorPanel() => new StackPanel
+    {
+        Spacing = 10,
+        Children =
+        {
+            Row(Strings.RecordingCursor_Shape, Choice(Enum.GetValues<RecordingCursorShape>(),
+                ScreenRecordingCursorSettings.GetShape(Capture), value => Capture.ScreenRecordCursorShape = value,
+                ScreenRecordingCursorSettings.GetShapeLabel)),
+            Row(Strings.RecordingCursor_Size, Number(ScreenRecordingCursorSettings.GetSize(Capture),
+                RecordingOptions.MinimumCursorSizePercent, RecordingOptions.MaximumCursorSizePercent, 5,
+                value => Capture.ScreenRecordCursorSizePercent = (int)value))
+        }
     };
 
     private Control BuildOptionsPanel()

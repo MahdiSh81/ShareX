@@ -2184,6 +2184,27 @@ Vă rugăm să rulați ShareX ca administrator pentru a schimba calea folderului
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>Editați acest meniu...</value>
   </data>
+  <data name="RecordingCursor_Arrow" xml:space="preserve">
+    <value>Săgeată</value>
+  </data>
+  <data name="RecordingCursor_Crosshair" xml:space="preserve">
+    <value>Reticul</value>
+  </data>
+  <data name="RecordingCursor_Hand" xml:space="preserve">
+    <value>Mână</value>
+  </data>
+  <data name="RecordingCursor_NativeOnly" xml:space="preserve">
+    <value>Dimensiunea și forma cursorului necesită modul nativ de înregistrare.</value>
+  </data>
+  <data name="RecordingCursor_Shape" xml:space="preserve">
+    <value>Forma cursorului</value>
+  </data>
+  <data name="RecordingCursor_Size" xml:space="preserve">
+    <value>Dimensiunea cursorului (%)</value>
+  </data>
+  <data name="RecordingCursor_System" xml:space="preserve">
+    <value>Cursor de sistem</value>
+  </data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>Selector de culori de pe ecran</value>
   </data>

@@ -29,6 +29,7 @@ using ShareX.HelpersLib;
 using ShareX.ImageEditor.Integration;
 using ShareX.ImageEffectsLib;
 using ShareX.ScreenCaptureLib;
+using ShareX.ScreenRecordingLib;
 using ShareX.Tools;
 using ShareX.UploadersLib;
 using SkiaSharp;
@@ -427,6 +428,8 @@ namespace ShareX
         public int ScreenRecordFPS = 30;
         public int GIFFPS = 15;
         public bool ScreenRecordShowCursor = true;
+        public RecordingCursorShape ScreenRecordCursorShape = RecordingCursorShape.System;
+        public int ScreenRecordCursorSizePercent = RecordingOptions.DefaultCursorSizePercent;
         public bool ScreenRecordMouseHighlighter = false;
         public bool ScreenRecordShowTimer = true;
         public bool ScreenRecordShowButtonLabels = false;
