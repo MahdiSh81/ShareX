@@ -2184,6 +2184,27 @@ Kérlek futtasd a ShareX-et adminisztrátori jogosultságokkal a személyes mapp
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>Szerkesztés this menü...</value>
   </data>
+  <data name="RecordingCursor_Arrow" xml:space="preserve">
+    <value>Nyíl</value>
+  </data>
+  <data name="RecordingCursor_Crosshair" xml:space="preserve">
+    <value>Célkereszt</value>
+  </data>
+  <data name="RecordingCursor_Hand" xml:space="preserve">
+    <value>Kéz</value>
+  </data>
+  <data name="RecordingCursor_NativeOnly" xml:space="preserve">
+    <value>A kurzor méretének és alakjának módosításához a natív felvevő szükséges.</value>
+  </data>
+  <data name="RecordingCursor_Shape" xml:space="preserve">
+    <value>Kurzor alakja</value>
+  </data>
+  <data name="RecordingCursor_Size" xml:space="preserve">
+    <value>Kurzor mérete (%)</value>
+  </data>
+  <data name="RecordingCursor_System" xml:space="preserve">
+    <value>Rendszerkurzor</value>
+  </data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>Képernyő szín picker</value>
   </data>

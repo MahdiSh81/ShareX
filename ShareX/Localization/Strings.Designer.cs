@@ -5786,5 +5786,68 @@ namespace ShareX.Localization {
         public static string ApplicationSettingsWindow_FormatCantBeEmpty => ResourceManager.GetString("ApplicationSettingsWindow_FormatCantBeEmpty", resourceCulture);
         public static string TaskSettingsWindow_CompactImageEditorToolbar => ResourceManager.GetString("TaskSettingsWindow_CompactImageEditorToolbar", resourceCulture);
         public static string TaskSettingsWindow_FFmpegRecorderOnly => ResourceManager.GetString("TaskSettingsWindow_FFmpegRecorderOnly", resourceCulture);
+        /// <summary>
+        ///   Looks up a localized string similar to Arrow.
+        /// </summary>
+        public static string RecordingCursor_Arrow {
+            get {
+                return ResourceManager.GetString("RecordingCursor_Arrow", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Crosshair.
+        /// </summary>
+        public static string RecordingCursor_Crosshair {
+            get {
+                return ResourceManager.GetString("RecordingCursor_Crosshair", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Hand.
+        /// </summary>
+        public static string RecordingCursor_Hand {
+            get {
+                return ResourceManager.GetString("RecordingCursor_Hand", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Cursor size and shape require the native recorder..
+        /// </summary>
+        public static string RecordingCursor_NativeOnly {
+            get {
+                return ResourceManager.GetString("RecordingCursor_NativeOnly", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Cursor shape.
+        /// </summary>
+        public static string RecordingCursor_Shape {
+            get {
+                return ResourceManager.GetString("RecordingCursor_Shape", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Cursor size (%).
+        /// </summary>
+        public static string RecordingCursor_Size {
+            get {
+                return ResourceManager.GetString("RecordingCursor_Size", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to System cursor.
+        /// </summary>
+        public static string RecordingCursor_System {
+            get {
+                return ResourceManager.GetString("RecordingCursor_System", resourceCulture);
+            }
+        }
+
     }
 }

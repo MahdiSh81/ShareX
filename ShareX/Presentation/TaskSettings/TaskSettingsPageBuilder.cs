@@ -627,6 +627,17 @@ internal sealed class TaskSettingsPageBuilder
             BindEnabled(control, native, invert: true);
             BindDisabledTip(control, native, Strings.TaskSettingsWindow_FFmpegRecorderOnly);
         }
+        Control cursorShape = Row(Strings.RecordingCursor_Shape,
+            ObjectCombo(Enum.GetValues<RecordingCursorShape>(), () => ScreenRecordingCursorSettings.GetShape(capture),
+                value => capture.ScreenRecordCursorShape = value, ScreenRecordingCursorSettings.GetShapeLabel));
+        Control cursorSize = Row(Strings.RecordingCursor_Size,
+            Number(() => ScreenRecordingCursorSettings.GetSize(capture), value => capture.ScreenRecordCursorSizePercent = (int)value,
+                RecordingOptions.MinimumCursorSizePercent, RecordingOptions.MaximumCursorSizePercent, 5));
+        foreach (Control control in new[] { cursorShape, cursorSize })
+        {
+            BindEnabled(control, native);
+            BindDisabledTip(control, native, Strings.RecordingCursor_NativeOnly, invert: true);
+        }
         BoundValue<bool> fixedDuration = new(capture.ScreenRecordFixedDuration, value => capture.ScreenRecordFixedDuration = value);
         NumericUpDown duration = Number(() => (decimal)capture.ScreenRecordDuration, value => capture.ScreenRecordDuration = (float)value, 0, 86400, 0.1m);
         BindEnabled(duration, fixedDuration);
@@ -645,6 +656,7 @@ internal sealed class TaskSettingsPageBuilder
                 Row(Strings.TaskSettingsWindow_ScreenRecordingFPS, Number(() => capture.ScreenRecordFPS, value => capture.ScreenRecordFPS = (int)value, 1, 120)),
                 Row(Strings.TaskSettingsWindow_GIFFPS, Number(() => capture.GIFFPS, value => capture.GIFFPS = (int)value, 1, HelpersOptions.DevMode ? 60 : 30)),
                 Check(Strings.TaskSettingsWindow_ShowCursorInRecording, () => capture.ScreenRecordShowCursor, value => capture.ScreenRecordShowCursor = value),
+                cursorShape, cursorSize,
                 Check(Strings.TaskSettingsWindow_HighlightMouseWhileRecording, () => capture.ScreenRecordMouseHighlighter, value => capture.ScreenRecordMouseHighlighter = value),
                 Button(Strings.TaskSettingsWindow_MouseHighlighterOptions, () => _window.NavigateToPage("tools-mouse-highlighter")),
                 Check(Strings.TaskSettingsWindow_ShowRecordingTimer, () => capture.ScreenRecordShowTimer, value => capture.ScreenRecordShowTimer = value),
@@ -2020,13 +2032,13 @@ internal sealed class TaskSettingsPageBuilder
     }
 
     // Explains why a control is disabled. The tooltip only exists while the value that disables it is true.
-    private static void BindDisabledTip(Control control, BoundValue<bool> disabledWhen, string tooltip)
+    private static void BindDisabledTip(Control control, BoundValue<bool> value, string tooltip, bool invert = false)
     {
         ToolTip.SetShowOnDisabled(control, true);
         control.Bind(ToolTip.TipProperty, new Binding(nameof(BoundValue<bool>.Value))
         {
-            Source = disabledWhen,
-            Converter = new FuncValueConverter<bool, string?>(value => value ? tooltip : null)
+            Source = value,
+            Converter = new FuncValueConverter<bool, string?>(enabled => enabled != invert ? tooltip : null)
         });
     }
 

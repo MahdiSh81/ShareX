@@ -507,6 +507,8 @@ namespace ShareX
                     CameraMargin = settings.CaptureSettings.ScreenRecordCameraMargin,
                     RequireHardwareEncoder = settings.CaptureSettings.ScreenRecordRequireHardwareEncoder,
                     IncludeCursor = settings.CaptureSettings.ScreenRecordShowCursor,
+                    CursorShape = ScreenRecordingCursorSettings.GetShape(settings.CaptureSettings),
+                    CursorSizePercent = ScreenRecordingCursorSettings.GetSize(settings.CaptureSettings),
                     HdrToneMapping = settings.CaptureSettings.ScreenRecordHDRToneMapping,
                     Duration = settings.CaptureSettings.ScreenRecordFixedDuration ? TimeSpan.FromSeconds(settings.CaptureSettings.ScreenRecordDuration) : TimeSpan.Zero
                 };

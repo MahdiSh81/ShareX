@@ -2184,6 +2184,27 @@
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>Змінити це меню...</value>
   </data>
+  <data name="RecordingCursor_Arrow" xml:space="preserve">
+    <value>Стрілка</value>
+  </data>
+  <data name="RecordingCursor_Crosshair" xml:space="preserve">
+    <value>Перехрестя</value>
+  </data>
+  <data name="RecordingCursor_Hand" xml:space="preserve">
+    <value>Рука</value>
+  </data>
+  <data name="RecordingCursor_NativeOnly" xml:space="preserve">
+    <value>Для зміни розміру й форми вказівника потрібен вбудований засіб запису.</value>
+  </data>
+  <data name="RecordingCursor_Shape" xml:space="preserve">
+    <value>Форма вказівника</value>
+  </data>
+  <data name="RecordingCursor_Size" xml:space="preserve">
+    <value>Розмір вказівника (%)</value>
+  </data>
+  <data name="RecordingCursor_System" xml:space="preserve">
+    <value>Системний вказівник</value>
+  </data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>Вибір кольору на екрані</value>
   </data>

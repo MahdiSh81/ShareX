@@ -58,6 +58,13 @@ internal static unsafe partial class NativeMethods
     [DllImport("user32.dll", ExactSpelling = true)]
     public static extern nint MonitorFromWindow(nint window, MONITOR_FROM_FLAGS flags);
 
+    [DllImport("user32.dll", ExactSpelling = true)]
+    public static extern nint WindowFromPhysicalPoint(System.Drawing.Point point);
+
+    [DllImport("user32.dll", ExactSpelling = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool IsChild(nint parent, nint child);
+
     [DllImport("avrt.dll", EntryPoint = "AvSetMmThreadCharacteristicsW", ExactSpelling = true, CharSet = CharSet.Unicode, SetLastError = true)]
     public static extern nint AvSetMmThreadCharacteristics(string taskName, ref uint taskIndex);
 

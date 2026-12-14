@@ -2184,6 +2184,27 @@ Voer ShareX uit als beheerder om de persoonlijke map te wijzigen.</value>
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>Bewerken this menu...</value>
   </data>
+  <data name="RecordingCursor_Arrow" xml:space="preserve">
+    <value>Pijl</value>
+  </data>
+  <data name="RecordingCursor_Crosshair" xml:space="preserve">
+    <value>Vizierkruis</value>
+  </data>
+  <data name="RecordingCursor_Hand" xml:space="preserve">
+    <value>Handje</value>
+  </data>
+  <data name="RecordingCursor_NativeOnly" xml:space="preserve">
+    <value>Voor de grootte en vorm van de aanwijzer is de ingebouwde recorder vereist.</value>
+  </data>
+  <data name="RecordingCursor_Shape" xml:space="preserve">
+    <value>Vorm van de aanwijzer</value>
+  </data>
+  <data name="RecordingCursor_Size" xml:space="preserve">
+    <value>Grootte van de aanwijzer (%)</value>
+  </data>
+  <data name="RecordingCursor_System" xml:space="preserve">
+    <value>Systeemaanwijzer</value>
+  </data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>Scherm kleur picker</value>
   </data>

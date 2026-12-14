@@ -2184,6 +2184,27 @@ Esegui ShareX come amministratore per cambiare il percorso della cartella person
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>Modifica Questo Menu...</value>
   </data>
+  <data name="RecordingCursor_Arrow" xml:space="preserve">
+    <value>Freccia</value>
+  </data>
+  <data name="RecordingCursor_Crosshair" xml:space="preserve">
+    <value>Mirino</value>
+  </data>
+  <data name="RecordingCursor_Hand" xml:space="preserve">
+    <value>Mano</value>
+  </data>
+  <data name="RecordingCursor_NativeOnly" xml:space="preserve">
+    <value>Le dimensioni e la forma del puntatore richiedono il registratore nativo.</value>
+  </data>
+  <data name="RecordingCursor_Shape" xml:space="preserve">
+    <value>Forma del puntatore</value>
+  </data>
+  <data name="RecordingCursor_Size" xml:space="preserve">
+    <value>Dimensione del puntatore (%)</value>
+  </data>
+  <data name="RecordingCursor_System" xml:space="preserve">
+    <value>Puntatore di sistema</value>
+  </data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>Schermo colore picker</value>
   </data>

@@ -181,7 +181,10 @@ public sealed class ScreenRecorder : IDisposable, IAsyncDisposable
             using GifWriter? gifWriter = options.IsGif ? new(graphics, options, width, height) : null;
             Encoder = writer?.Encoder ?? GifWriter.Encoder;
             using VideoTexturePool? textures = writer == null ? null : new(graphics, processor, writer.EncoderBindFlags);
-            using GraphicsCapture capture = new(graphics, processor, targets, options.IncludeCursor, fps, options.HdrToneMapping);
+            var captureSize = targets[0].Item.Size;
+            using CursorOverlay? cursor = options.UseCursorOverlay
+                ? new(graphics, processor, options, new Size(captureSize.Width, captureSize.Height)) : null;
+            using GraphicsCapture capture = new(graphics, processor, targets, options.IncludeCursor && cursor == null, fps, options.HdrToneMapping);
             using CameraCapture? camera = options.CaptureCamera ? new(graphics, options) : null;
             Camera = camera?.Info;
             using CameraOverlay? cameraOverlay = camera == null ? null : new(graphics, camera.Info, camera.Subtype,
@@ -305,21 +308,36 @@ public sealed class ScreenRecorder : IDisposable, IAsyncDisposable
                                 camera.Dispose();
                             }
                         }
-                        if (gifWriter != null)
+                        try
                         {
-                            if (!gifWriter.TryWriteVideo(processor.GetBgraFrame(cameraOverlay), timestamp))
+                            cursor?.Draw(currentRegion.Location);
+                            if (gifWriter != null)
                             {
-                                dropped++;
-                                nextFrame++;
-                                continue;
+                                if (!gifWriter.TryWriteVideo(processor.GetBgraFrame(cameraOverlay), timestamp))
+                                {
+                                    dropped++;
+                                    nextFrame++;
+                                    continue;
+                                }
+                            }
+                            else
+                            {
+                                processor.Convert(slot!.View, (uint)nextFrame, cameraOverlay);
                             }
                         }
-                        else
+                        catch
                         {
-                            try { processor.Convert(slot!.View, (uint)nextFrame, cameraOverlay); }
-                            catch { textures!.Return(slot!); throw; }
+                            if (slot != null) textures!.Return(slot);
+                            throw;
+                        }
+                        finally
+                        {
+                            cursor?.Restore();
+                        }
+                        if (writer != null)
+                        {
                             using var sample = textures!.CreateSample(slot!);
-                            writer!.WriteVideo(sample, timestamp, end - timestamp, discontinuity);
+                            writer.WriteVideo(sample, timestamp, end - timestamp, discontinuity);
                         }
                         written++;
                         duration = end;
