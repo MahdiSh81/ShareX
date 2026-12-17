@@ -161,22 +161,22 @@
     <value>XML (application/xml)</value>
   </data>
   <data name="CustomUploaderDestinationType_FileUploader" xml:space="preserve">
-    <value>آپلود کننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="CustomUploaderDestinationType_ImageUploader" xml:space="preserve">
-    <value>آپلود کننده عکس</value>
+    <value>بارگذار تصویر</value>
   </data>
   <data name="CustomUploaderDestinationType_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="CustomUploaderDestinationType_TextUploader" xml:space="preserve">
-    <value>آپلود کننده های متن</value>
+    <value>بارگذار متن</value>
   </data>
   <data name="CustomUploaderDestinationType_URLSharingService" xml:space="preserve">
-    <value>سرویس اشتراک گذاری لینک</value>
+    <value>سرویس اشتراک‌گذاری نشانی</value>
   </data>
   <data name="CustomUploaderDestinationType_URLShortener" xml:space="preserve">
-    <value>کوتاه کننده لینک</value>
+    <value>کوتاه‌کننده نشانی</value>
   </data>
   <data name="CustomUploaderItem_File_form_name_must_be_configured" xml:space="preserve">
     <value>نام فایل باید مشخص شده باشد.</value>
@@ -185,7 +185,7 @@
     <value>میزبان ({0}) محتوای پاسخ نامعتبری برگرداند؛ JSON انتظار می‌رفت.</value>
   </data>
   <data name="CustomUploaderItem_Request_URL_must_be_configured" xml:space="preserve">
-    <value>آدرس درخواست باید تنظیم شده باشد.</value>
+    <value>«نشانی درخواست» باید تنظیم شود.</value>
   </data>
   <data name="CustomUploaderItem_Unable_to_parse_response" xml:space="preserve">
     <value>تجزیهٔ محتوای پاسخ میزبان ({0}) ممکن نشد.</value>
@@ -440,7 +440,7 @@
     <value>دامنهٔ پیوند پویا</value>
   </data>
   <data name="DestinationSettings_Field_Email" xml:space="preserve">
-    <value>ایمیل:</value>
+    <value>ایمیل</value>
   </data>
   <data name="DestinationSettings_Field_Encrypt_Paste" xml:space="preserve">
     <value>رمزگذاری متن چسبانده‌شده</value>
@@ -560,7 +560,7 @@
     <value>حذف پسوند متن</value>
   </data>
   <data name="DestinationSettings_Field_Remove_Extension_Video" xml:space="preserve">
-    <value>حذف پسوند ویدیو</value>
+    <value>حذف پسوند ویدئو</value>
   </data>
   <data name="DestinationSettings_Field_Repo_ID" xml:space="preserve">
     <value>شناسهٔ مخزن</value>
@@ -662,7 +662,7 @@
     <value>توکن</value>
   </data>
   <data name="DestinationSettings_Field_URL" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="DestinationSettings_Field_Upload_Path" xml:space="preserve">
     <value>مسیر بارگذاری</value>
@@ -671,10 +671,10 @@
     <value>بارگذاری در آلبوم انتخاب‌شده</value>
   </data>
   <data name="DestinationSettings_Field_Upload_URL" xml:space="preserve">
-    <value>بارگذاری URL...</value>
+    <value>نشانی بارگذاری</value>
   </data>
   <data name="DestinationSettings_Field_Uploader" xml:space="preserve">
-    <value>بارگذار:</value>
+    <value>بارگذار</value>
   </data>
   <data name="DestinationSettings_Field_Use_AP_Iv1" xml:space="preserve">
     <value>استفاده از API v1</value>
@@ -779,7 +779,7 @@
     <value>باز کردن پوشه</value>
   </data>
   <data name="DestinationSettings_Page_Shared_folder" xml:space="preserve">
-    <value>پوشه به اشتراک گذاری شده</value>
+    <value>پوشه اشتراکی</value>
   </data>
   <data name="DestinationSettings_Password" xml:space="preserve">
     <value>گذرواژه:</value>
@@ -803,7 +803,7 @@
     <value>ثبت‌نام</value>
   </data>
   <data name="DestinationSettings_Remote_storage_browser" xml:space="preserve">
-    <value>مرورگر ذخیره سازی از راه دور...</value>
+    <value>مرورگر ذخیره‌سازی از راه دور...</value>
   </data>
   <data name="DestinationSettings_Remove" xml:space="preserve">
     <value>حذف</value>
@@ -839,7 +839,7 @@
     <value>پوشهٔ بی‌نام</value>
   </data>
   <data name="DestinationSettings_Upload_folder" xml:space="preserve">
-    <value>آپلود پوشه</value>
+    <value>بارگذاری پوشه</value>
   </data>
   <data name="DestinationSettings_Upload_to_album" xml:space="preserve">
     <value>بارگذاری در آلبوم:</value>
@@ -851,7 +851,7 @@
     <value>بارگذاری از طریق API به 150 مگابایت محدود است.</value>
   </data>
   <data name="EmailWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="EmailWindow_Email_subject" xml:space="preserve">
     <value>موضوع ایمیل</value>
@@ -896,13 +896,13 @@
     <value>Box</value>
   </data>
   <data name="FileDestination_CustomFileUploader" xml:space="preserve">
-    <value>سفارشی فایل بارگذاریer</value>
+    <value>بارگذار سفارشی فایل</value>
   </data>
   <data name="FileDestination_Dropbox" xml:space="preserve">
     <value>Dropbox</value>
   </data>
   <data name="FileDestination_Email" xml:space="preserve">
-    <value>ایمیل:</value>
+    <value>ایمیل</value>
   </data>
   <data name="FileDestination_FTP" xml:space="preserve">
     <value>FTP</value>
@@ -959,7 +959,7 @@
     <value>SendSpace</value>
   </data>
   <data name="FileDestination_SharedFolder" xml:space="preserve">
-    <value>پوشه به اشتراک گذاری شده</value>
+    <value>پوشه اشتراکی</value>
   </data>
   <data name="FileDestination_Streamable" xml:space="preserve">
     <value>Streamable</value>
@@ -986,10 +986,10 @@
     <value>Chevereto</value>
   </data>
   <data name="ImageDestination_CustomImageUploader" xml:space="preserve">
-    <value>آپلود کننده عکس سفارشی</value>
+    <value>بارگذار سفارشی تصویر</value>
   </data>
   <data name="ImageDestination_FileUploader" xml:space="preserve">
-    <value>آپلود کننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="ImageDestination_Flickr" xml:space="preserve">
     <value>Flickr</value>
@@ -1010,19 +1010,19 @@
     <value>مربع بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Huge_Thumbnail" xml:space="preserve">
-    <value>Huge بندانگشتی</value>
+    <value>تصویر بندانگشتی بسیار بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Large_Thumbnail" xml:space="preserve">
-    <value>Large بندانگشتی</value>
+    <value>تصویر بندانگشتی بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Medium_Thumbnail" xml:space="preserve">
-    <value>Medium بندانگشتی</value>
+    <value>تصویر بندانگشتی متوسط</value>
   </data>
   <data name="ImgurThumbnailType_Small_Square" xml:space="preserve">
     <value>مربع کوچک</value>
   </data>
   <data name="ImgurThumbnailType_Small_Thumbnail" xml:space="preserve">
-    <value>Small بندانگشتی</value>
+    <value>تصویر بندانگشتی کوچک</value>
   </data>
   <data name="Imgur_Error_details" xml:space="preserve">
     <value>وضعیت: {0}، درخواست: {1}، خطا: {2}</value>
@@ -1052,7 +1052,7 @@
     <value>مسیر فایل محلی به‌صورت URI</value>
   </data>
   <data name="LinkFormatEnum_ShortenedURL" xml:space="preserve">
-    <value>URL کوتاه‌شده</value>
+    <value>نشانی کوتاه‌شده</value>
   </data>
   <data name="LinkFormatEnum_ThumbnailURL" xml:space="preserve">
     <value>تصویر بندانگشتی</value>
@@ -1076,7 +1076,7 @@
     <value>اکانت جدید</value>
   </data>
   <data name="OAuthListenerWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="OAuthListenerWindow_ShareX_Authorization" xml:space="preserve">
     <value>ShareX - مجوز</value>
@@ -1147,7 +1147,7 @@
     <value>عمومی</value>
   </data>
   <data name="PastebinPrivacy_Unlisted" xml:space="preserve">
-    <value>لیست نشده</value>
+    <value>فهرست‌نشده</value>
   </data>
   <data name="Pastebin_Login_failed" xml:space="preserve">
     <value>ورود به Pastebin ناموفق بود.</value>
@@ -1228,7 +1228,7 @@
     <value>کپی نشانی تصویر بندانگشتی</value>
   </data>
   <data name="ResponseWindow_Deletion_URL" xml:space="preserve">
-    <value>URL حذف</value>
+    <value>نشانی حذف</value>
   </data>
   <data name="ResponseWindow_Headers" xml:space="preserve">
     <value>سرآیندها</value>
@@ -1249,13 +1249,13 @@
     <value>جزئیات نتیجه موجود نیست.</value>
   </data>
   <data name="ResponseWindow_Open_URL" xml:space="preserve">
-    <value>باز کردن URL</value>
+    <value>باز کردن نشانی</value>
   </data>
   <data name="ResponseWindow_Open_response_URL" xml:space="preserve">
     <value>باز کردن نشانی پاسخ</value>
   </data>
   <data name="ResponseWindow_Response_URL" xml:space="preserve">
-    <value>URL پاسخ</value>
+    <value>نشانی پاسخ</value>
   </data>
   <data name="ResponseWindow_Response_info" xml:space="preserve">
     <value>اطلاعات پاسخ</value>
@@ -1270,16 +1270,16 @@
     <value>ShareX - پاسخ</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
-    <value>URL کوتاه‌شده</value>
+    <value>نشانی کوتاه‌شده</value>
   </data>
   <data name="ResponseWindow_Status_code" xml:space="preserve">
-    <value>وضعیت code</value>
+    <value>کد وضعیت</value>
   </data>
   <data name="ResponseWindow_The_upload_completed_with_an_error" xml:space="preserve">
     <value>بارگذاری با یک خطا تکمیل شد.</value>
   </data>
   <data name="ResponseWindow_Thumbnail_URL" xml:space="preserve">
-    <value>بندانگشتی URL</value>
+    <value>نشانی تصویر بندانگشتی</value>
   </data>
   <data name="ResponseWindow_URL" xml:space="preserve">
     <value>نشانی</value>
@@ -1316,16 +1316,16 @@
     <value>اطلاعات بارگذاری موجود نیست.</value>
   </data>
   <data name="Streamable_Could_not_create_video" xml:space="preserve">
-    <value>ایجاد ویدیو ممکن نشد.</value>
+    <value>ایجاد ویدئو ممکن نشد.</value>
   </data>
   <data name="Sul_Generic_error_contact_support" xml:space="preserve">
     <value>خطایی عمومی رخ داد. با support@s-ul.eu تماس بگیرید.</value>
   </data>
   <data name="TextDestination_CustomTextUploader" xml:space="preserve">
-    <value>آپلود کننده متن سفارشی</value>
+    <value>بارگذار سفارشی متن</value>
   </data>
   <data name="TextDestination_FileUploader" xml:space="preserve">
-    <value>آپلود کننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="TextDestination_Gist" xml:space="preserve">
     <value>GitHub Gist</value>
@@ -1358,7 +1358,7 @@
     <value>uPaste</value>
   </data>
   <data name="TextUploadWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="TextUploadWindow_Character_count_plural" xml:space="preserve">
     <value>{0:N0} نویسه</value>
@@ -1379,22 +1379,22 @@
     <value>بارگذاری</value>
   </data>
   <data name="URLSharingServices_BingVisualSearch" xml:space="preserve">
-    <value>جستجوی تصویری Bing</value>
+    <value>جست‌وجوی تصویری Bing</value>
   </data>
   <data name="URLSharingServices_CustomURLSharingService" xml:space="preserve">
-    <value>سفارشی URL sharing سرویس</value>
+    <value>سرویس سفارشی اشتراک‌گذاری نشانی</value>
   </data>
   <data name="URLSharingServices_Delicious" xml:space="preserve">
     <value>Delicious</value>
   </data>
   <data name="URLSharingServices_Email" xml:space="preserve">
-    <value>ایمیل:</value>
+    <value>ایمیل</value>
   </data>
   <data name="URLSharingServices_Facebook" xml:space="preserve">
     <value>Facebook</value>
   </data>
   <data name="URLSharingServices_GoogleImageSearch" xml:space="preserve">
-    <value>جستجوی تصویر Google</value>
+    <value>جست‌وجوی تصویر Google</value>
   </data>
   <data name="URLSharingServices_LinkedIn" xml:space="preserve">
     <value>LinkedIn</value>
@@ -1445,7 +1445,7 @@
     <value>bit.ly</value>
   </data>
   <data name="UrlShortenerType_CustomURLShortener" xml:space="preserve">
-    <value>سفارشی URL shortener</value>
+    <value>کوتاه‌کننده سفارشی نشانی</value>
   </data>
   <data name="UrlShortenerType_FirebaseDynamicLinks" xml:space="preserve">
     <value>پیوندهای پویای Firebase</value>
@@ -1484,7 +1484,7 @@
     <value>کوتاه‌کنندهٔ عرض صفر</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Description" xml:space="preserve">
     <value>توضیحات</value>
@@ -1493,13 +1493,13 @@
     <value>تأیید</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_ShareX_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - گزینه‌های ویدیوی YouTube</value>
+    <value>ShareX - گزینه‌های ویدئوی YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>عنوان</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Video_title" xml:space="preserve">
-    <value>عنوان ویدیو</value>
+    <value>عنوان ویدئو</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Visibility" xml:space="preserve">
     <value>نمایانی</value>
@@ -1511,7 +1511,7 @@
     <value>عمومی</value>
   </data>
   <data name="YouTubeVideoPrivacy_Unlisted" xml:space="preserve">
-    <value>لیست نشده</value>
+    <value>فهرست‌نشده</value>
   </data>
   <data name="YouTube_Upload_failed" xml:space="preserve">
     <value>بارگذاری ناموفق بود: {0}</value>

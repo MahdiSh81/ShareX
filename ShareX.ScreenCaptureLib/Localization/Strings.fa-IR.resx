@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="BaseRegionForm_InitializeComponent_Region_capture" xml:space="preserve">
-    <value>ناحیه ضبط</value>
+    <value>تصویربرداری از ناحیه</value>
   </data>
   <data name="FFmpegOptionsWindow_AMF_balanced" xml:space="preserve">
     <value>متعادل</value>
@@ -119,7 +119,7 @@
     <value>نرخ بیت (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Browse_for_ffmpeg" xml:space="preserve">
-    <value>مرور برای ffmpeg.exe</value>
+    <value>انتخاب فایل ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
     <value>مقادیر کمتر کیفیت و اندازه فایل را افزایش می‌دهند. 0 بدون اتلاف است؛ مقدار پیش‌فرض ShareX برابر 28 است.</value>
@@ -254,10 +254,10 @@
     <value>پیش‌تنظیم‌های سریع‌تر در زمان واقعی مطمئن‌تر رمزگذاری می‌کنند، اما فایل‌های بزرگ‌تری می‌سازند.</value>
   </data>
   <data name="FFmpegOptionsWindow_Get_recorder_devices" xml:space="preserve">
-    <value>دریافت دستگاه‌های ضبط‌کننده</value>
+    <value>دریافت فهرست دستگاه‌های ضبط</value>
   </data>
   <data name="FFmpegOptionsWindow_Looking_for_devices" xml:space="preserve">
-    <value>در حال جستجوی دستگاه‌های ضبط...</value>
+    <value>در حال جست‌وجوی دستگاه‌های ضبط...</value>
   </data>
   <data name="FFmpegOptionsWindow_Lower_values_higher_quality" xml:space="preserve">
     <value>مقادیر کمتر کیفیت بالاتری ایجاد می‌کنند.</value>
@@ -305,7 +305,7 @@
     <value>هیچ دستگاه DirectShow یافت نشد. ضبط دسکتاپ آماده است.</value>
   </data>
   <data name="FFmpegOptionsWindow_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="FFmpegOptionsWindow_One_device_found" xml:space="preserve">
     <value>{0} دستگاه DirectShow یافت شد.</value>
@@ -431,16 +431,16 @@
     <value>مکث</value>
   </data>
   <data name="RegionCaptureWindow_EllipseRegion" xml:space="preserve">
-    <value>ناحیه بیضی</value>
+    <value>ناحیه بیضی‌شکل</value>
   </data>
   <data name="RegionCaptureWindow_FreehandRegion" xml:space="preserve">
-    <value>ناحیه دست‌آزاد</value>
+    <value>ناحیه آزاد</value>
   </data>
   <data name="RegionCaptureWindow_MoveToolbar" xml:space="preserve">
     <value>برای جابه‌جایی نوار ابزار بکشید و برای بازنشانی موقعیت آن دوبار کلیک کنید</value>
   </data>
   <data name="RegionCaptureWindow_RectangleRegion" xml:space="preserve">
-    <value>ضبط ناحیه</value>
+    <value>ناحیه مستطیلی</value>
   </data>
   <data name="Resume" xml:space="preserve">
     <value>ادامه</value>
@@ -449,10 +449,10 @@
     <value>شروع</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Click_tray_icon_to_start_recording_" xml:space="preserve">
-    <value>Click to شروع recording.</value>
+    <value>برای شروع ضبط کلیک کنید.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_" xml:space="preserve">
-    <value>Click to توقف recording.</value>
+    <value>برای توقف ضبط کلیک کنید.</value>
   </data>
   <data name="ScreenRecordForm_StartRecording_Encoding___" xml:space="preserve">
     <value>در حال کدگذاری...</value>
@@ -497,25 +497,25 @@
     <value>لغو</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture" xml:space="preserve">
-    <value>ضبط...</value>
+    <value>تصویربرداری...</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture_failed" xml:space="preserve">
-    <value>ضبط ناموفق بود</value>
+    <value>تصویربرداری ناموفق بود</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture_partially_successful" xml:space="preserve">
-    <value>ضبط تا حدی موفق بود</value>
+    <value>فقط بخشی از تصویر ثبت شد</value>
   </data>
   <data name="ScrollingCaptureWindow_Capture_successful" xml:space="preserve">
-    <value>ضبط موفق بود</value>
+    <value>تصویر با موفقیت ثبت شد</value>
   </data>
   <data name="ScrollingCaptureWindow_Capturing" xml:space="preserve">
-    <value>در حال ضبط...</value>
+    <value>در حال تصویربرداری...</value>
   </data>
   <data name="ScrollingCaptureWindow_Copy" xml:space="preserve">
     <value>کپی</value>
   </data>
   <data name="ScrollingCaptureWindow_Help" xml:space="preserve">
-    <value>راهنمای نماگرفت پیمایشی</value>
+    <value>راهنمای تصویربرداری پیمایشی</value>
   </data>
   <data name="ScrollingCaptureWindow_Milliseconds" xml:space="preserve">
     <value>میلی‌ثانیه</value>
@@ -527,13 +527,13 @@
     <value>گزینه‌ها...</value>
   </data>
   <data name="ScrollingCaptureWindow_Options_heading" xml:space="preserve">
-    <value>گزینه‌های ضبط پیمایشی</value>
+    <value>گزینه‌های تصویربرداری پیمایشی</value>
   </data>
   <data name="ScrollingCaptureWindow_Ready" xml:space="preserve">
     <value>آماده</value>
   </data>
   <data name="ScrollingCaptureWindow_Scroll_amount" xml:space="preserve">
-    <value>تعداد پیمایش:</value>
+    <value>میزان پیمایش:</value>
   </data>
   <data name="ScrollingCaptureWindow_Scroll_delay" xml:space="preserve">
     <value>تأخیر پیمایش:</value>
@@ -548,19 +548,19 @@
     <value>انتخاب پنجره لغو شد</value>
   </data>
   <data name="ScrollingCaptureWindow_Show_capture_region" xml:space="preserve">
-    <value>نمایش ناحیه ضبط پیمایشی</value>
+    <value>نمایش ناحیه تصویربرداری پیمایشی</value>
   </data>
   <data name="ScrollingCaptureWindow_Start_delay" xml:space="preserve">
     <value>تأخیر شروع:</value>
   </data>
   <data name="ScrollingCaptureWindow_Stopping_capture" xml:space="preserve">
-    <value>در حال توقف ضبط...</value>
+    <value>در حال توقف تصویربرداری...</value>
   </data>
   <data name="ScrollingCaptureWindow_Times" xml:space="preserve">
     <value>بار</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - ضبط پیمایشی</value>
+    <value>ShareX - تصویربرداری پیمایشی</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>بارگذاری / ذخیره</value>

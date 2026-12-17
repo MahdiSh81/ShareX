@@ -229,7 +229,7 @@
     <value>تعادل رنگ</value>
   </data>
   <data name="Adjustments_ColorLookup" xml:space="preserve">
-    <value>جستجوی رنگ</value>
+    <value>جست‌وجوی رنگ</value>
   </data>
   <data name="Adjustments_Curves" xml:space="preserve">
     <value>منحنی‌ها</value>
@@ -622,7 +622,7 @@
     <value>برای ویرایش قلم‌مو، یک ابزار نقاشی انتخاب کنید.</value>
   </data>
   <data name="BrushesPanel_Size" xml:space="preserve">
-    <value>سایز:</value>
+    <value>اندازه</value>
   </data>
   <data name="BrushesPanel_SizeJitter" xml:space="preserve">
     <value>نوسان اندازه</value>
@@ -694,7 +694,7 @@
     <value>فایل‌های 3D LUT</value>
   </data>
   <data name="ColorLut_1DNotSupported" xml:space="preserve">
-    <value>جدول‌های جستجوی یک‌بعدی پشتیبانی نمی‌شوند.</value>
+    <value>جدول‌های جست‌وجوی یک‌بعدی پشتیبانی نمی‌شوند.</value>
   </data>
   <data name="ColorLut_DataSizeMismatch" xml:space="preserve">
     <value>داده‌های جدول با اندازه آن مطابقت ندارد.</value>
@@ -712,13 +712,13 @@
     <value>رنگ پس‌زمینه</value>
   </data>
   <data name="ColorPanel_BackgroundTip" xml:space="preserve">
-    <value>رنگ پس‌زمینه. با دوبار کلیک، انتخابگر رنگ باز می‌شود.</value>
+    <value>رنگ پس‌زمینه. با دوبار کلیک، انتخاب‌گر رنگ باز می‌شود.</value>
   </data>
   <data name="ColorPanel_ForegroundColor" xml:space="preserve">
     <value>رنگ پیش‌زمینه</value>
   </data>
   <data name="ColorPanel_ForegroundTip" xml:space="preserve">
-    <value>رنگ پیش‌زمینه. با دوبار کلیک، انتخابگر رنگ باز می‌شود.</value>
+    <value>رنگ پیش‌زمینه. با دوبار کلیک، انتخاب‌گر رنگ باز می‌شود.</value>
   </data>
   <data name="ColorPickerDialog_AddToSwatches" xml:space="preserve">
     <value>افزودن به نمونه‌رنگ‌ها</value>
@@ -736,16 +736,16 @@
     <value>برای بازگرداندن رنگ فعلی کلیک کنید</value>
   </data>
   <data name="ColorPickerDialog_Title" xml:space="preserve">
-    <value>انتخابگر رنگ</value>
+    <value>انتخاب‌گر رنگ</value>
   </data>
   <data name="ColorPickerDialog_TitleWith" xml:space="preserve">
-    <value>انتخابگر رنگ ({0})</value>
+    <value>انتخاب‌گر رنگ ({0})</value>
   </data>
   <data name="CropTools_CropHint" xml:space="preserve">
     <value>برای تعیین ناحیه برش بکشید؛ برای چرخش بیرون آن بکشید. Enter تأیید می‌کند، Esc لغو می‌کند.</value>
   </data>
   <data name="CropTools_CropInfo" xml:space="preserve">
-    <value>ع: {0:0} px  ا: {1:0} px  زاویه: {2:0.0}°</value>
+    <value>عرض: {0:0} پیکسل  ارتفاع: {1:0} پیکسل  زاویه: {2:0.0}°</value>
   </data>
   <data name="CropTools_CropTool" xml:space="preserve">
     <value>ابزار برش</value>
@@ -790,13 +790,13 @@
     <value>ع:</value>
   </data>
   <data name="DialogBuilder_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="DialogBuilder_No" xml:space="preserve">
     <value>خیر</value>
   </data>
   <data name="DialogBuilder_OK" xml:space="preserve">
-    <value>تایید</value>
+    <value>تأیید</value>
   </data>
   <data name="DialogBuilder_Yes" xml:space="preserve">
     <value>بله</value>
@@ -1105,7 +1105,7 @@
     <value>ذخیره برش‌ها ممکن نیست: {0}</value>
   </data>
   <data name="EditorCommands_Count" xml:space="preserve">
-    <value>شمارش</value>
+    <value>تعداد</value>
   </data>
   <data name="EditorCommands_CounterClockwise" xml:space="preserve">
     <value>خلاف جهت عقربه‌های ساعت</value>
@@ -1555,10 +1555,10 @@
     <value>جدید از کلیپ‌بورد</value>
   </data>
   <data name="EditorCommands_NewFromScreenshotFullScreen" xml:space="preserve">
-    <value>جدید از عکس صفحه (تمام صفحه)</value>
+    <value>ایجاد سند از کل صفحه</value>
   </data>
   <data name="EditorCommands_NewFromScreenshotRegionEllipsis" xml:space="preserve">
-    <value>جدید از عکس صفحه (ناحیه)...</value>
+    <value>ایجاد سند از ناحیه انتخابی...</value>
   </data>
   <data name="EditorCommands_NewGroup" xml:space="preserve">
     <value>گروه جدید</value>
@@ -1615,7 +1615,7 @@
     <value>باز کردن</value>
   </data>
   <data name="EditorCommands_OpenEllipsis" xml:space="preserve">
-    <value>بازکردن...</value>
+    <value>باز کردن...</value>
   </data>
   <data name="EditorCommands_OpenRecent" xml:space="preserve">
     <value>باز کردن موارد اخیر</value>
@@ -1864,7 +1864,7 @@
     <value>مقیاس</value>
   </data>
   <data name="EditorCommands_Screenshot" xml:space="preserve">
-    <value>عکس صفحه</value>
+    <value>تصویر صفحه</value>
   </data>
   <data name="EditorCommands_SelectAll" xml:space="preserve">
     <value>انتخاب همه</value>
@@ -1909,7 +1909,7 @@
     <value>فرستادن به عقب</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>ارسال به ShareX (وظایف پس از ضبط)</value>
+    <value>ارسال به ShareX (وظایف پس از تصویربرداری)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>تنظیم اندازه قلم</value>
@@ -2008,7 +2008,7 @@
     <value>نوار ابزار...</value>
   </data>
   <data name="EditorCommands_Tools" xml:space="preserve">
-    <value>ابزار</value>
+    <value>ابزارها</value>
   </data>
   <data name="EditorCommands_TopEdges" xml:space="preserve">
     <value>لبه‌های بالا</value>
@@ -2047,7 +2047,7 @@
     <value>لغو پیوند لایه‌ها</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>آپلود با ShareX</value>
+    <value>بارگذاری با ShareX</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>عمودی</value>
@@ -2290,7 +2290,7 @@
     <value>واضح</value>
   </data>
   <data name="Enum_TextAntiAlias_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="Enum_TextAntiAlias_Sharp" xml:space="preserve">
     <value>تیز</value>
@@ -2335,7 +2335,7 @@
     <value>محافظت از رنگ پیش‌زمینه</value>
   </data>
   <data name="ExportDialog_ExportEllipsis" xml:space="preserve">
-    <value>خروجی گرفتن از تنظیمات برنامه...</value>
+    <value>برون‌بری...</value>
   </data>
   <data name="ExportDialog_FormatColon" xml:space="preserve">
     <value>قالب:</value>
@@ -2416,7 +2416,7 @@
     <value>میانگین</value>
   </data>
   <data name="Filters_Blur" xml:space="preserve">
-    <value>محو</value>
+    <value>تاری</value>
   </data>
   <data name="Filters_BlurMore" xml:space="preserve">
     <value>محوسازی بیشتر</value>
@@ -2425,7 +2425,7 @@
     <value>محوسازی جعبه‌ای</value>
   </data>
   <data name="Filters_CategoryBlur" xml:space="preserve">
-    <value>محو</value>
+    <value>تاری</value>
   </data>
   <data name="Filters_CategoryDistort" xml:space="preserve">
     <value>اعوجاج</value>
@@ -2434,7 +2434,7 @@
     <value>نویز</value>
   </data>
   <data name="Filters_CategoryOther" xml:space="preserve">
-    <value>دیگر</value>
+    <value>سایر</value>
   </data>
   <data name="Filters_CategoryPixelate" xml:space="preserve">
     <value>پیکسلی کردن</value>
@@ -2593,7 +2593,7 @@
     <value>کاهش نویز</value>
   </data>
   <data name="Filters_ParamSize" xml:space="preserve">
-    <value>سایز:</value>
+    <value>اندازه</value>
   </data>
   <data name="Filters_ParamStrength" xml:space="preserve">
     <value>شدت</value>
@@ -2626,7 +2626,7 @@
     <value>کاهش نویز</value>
   </data>
   <data name="Filters_Ripple" xml:space="preserve">
-    <value>ریپل</value>
+    <value>موج</value>
   </data>
   <data name="Filters_Sharpen" xml:space="preserve">
     <value>واضح‌سازی</value>
@@ -3163,7 +3163,7 @@
     <value>افزودن به انتخاب (Shift)</value>
   </data>
   <data name="OptionsBuilder_BrushPresetPickerTip" xml:space="preserve">
-    <value>برای باز کردن انتخابگر پیش‌تنظیم قلم‌مو کلیک کنید</value>
+    <value>برای باز کردن انتخاب‌گر پیش‌تنظیم قلم‌مو کلیک کنید</value>
   </data>
   <data name="OptionsBuilder_HardnessColon" xml:space="preserve">
     <value>سختی:</value>
@@ -3376,7 +3376,7 @@
     <value>گزینه‌ها در دسترس نیستند: {0}</value>
   </data>
   <data name="PhotoEditorWindow_PhotoEditor" xml:space="preserve">
-    <value>ویرایشگر عکاسی</value>
+    <value>ویرایشگر عکس</value>
   </data>
   <data name="PhotoEditorWindow_SaveChangesPrompt" xml:space="preserve">
     <value>تغییرات «{0}» پیش از بستن ذخیره شود؟</value>
@@ -3391,10 +3391,10 @@
     <value>زیرتقسیم‌ها:</value>
   </data>
   <data name="PreferencesDialog_GridlineEveryColon" xml:space="preserve">
-    <value>خط شبکه هر (px):</value>
+    <value>فاصله خطوط شبکه (پیکسل):</value>
   </data>
   <data name="PreferencesDialog_GuideColorColon" xml:space="preserve">
-    <value>رنگ خط راهنما (hex):</value>
+    <value>رنگ خط راهنما (مبنای ۱۶):</value>
   </data>
   <data name="PreferencesDialog_HistoryStatesColon" xml:space="preserve">
     <value>تعداد وضعیت‌های تاریخچه:</value>
@@ -3472,7 +3472,7 @@
     <value>سند</value>
   </data>
   <data name="PropertiesPanel_DocumentSize" xml:space="preserve">
-    <value>پ: {0} px   ا: {1} px</value>
+    <value>عرض: {0} پیکسل   ارتفاع: {1} پیکسل</value>
   </data>
   <data name="PropertiesPanel_EditTypeLayer" xml:space="preserve">
     <value>ویرایش لایه متن</value>
@@ -3529,7 +3529,7 @@
     <value>بدون سند</value>
   </data>
   <data name="PropertiesPanel_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="PropertiesPanel_Paragraph" xml:space="preserve">
     <value>پاراگراف</value>
@@ -3541,7 +3541,7 @@
     <value>قرار دادن تصویر...</value>
   </data>
   <data name="PropertiesPanel_RadiusPxColon" xml:space="preserve">
-    <value>شعاع (px):</value>
+    <value>شعاع (پیکسل):</value>
   </data>
   <data name="PropertiesPanel_RasterizeType" xml:space="preserve">
     <value>شطرنجی کردن متن</value>
@@ -3841,7 +3841,7 @@
     <value>پیکان پایان</value>
   </data>
   <data name="ShapeTools_FillColorTip" xml:space="preserve">
-    <value>رنگ پرکننده (کلیک راست برای هیچ)</value>
+    <value>رنگ پرکننده (راست‌کلیک برای هیچ)</value>
   </data>
   <data name="ShapeTools_Gear" xml:space="preserve">
     <value>چرخ‌دنده</value>
@@ -3895,7 +3895,7 @@
     <value>پیکان شروع</value>
   </data>
   <data name="ShapeTools_StrokeColorTip" xml:space="preserve">
-    <value>رنگ خط دور (کلیک راست برای هیچ)</value>
+    <value>رنگ خط دور (راست‌کلیک برای هیچ)</value>
   </data>
   <data name="ShapeTools_TriangleTool" xml:space="preserve">
     <value>ابزار مثلث</value>
@@ -3904,7 +3904,7 @@
     <value>ضخامت:</value>
   </data>
   <data name="ShortcutsDialog_SearchCommands" xml:space="preserve">
-    <value>جستجوی فرمان‌ها</value>
+    <value>جست‌وجوی فرمان‌ها</value>
   </data>
   <data name="ShortcutsDialog_Title" xml:space="preserve">
     <value>میانبرهای صفحه‌کلید</value>
@@ -4012,7 +4012,7 @@
     <value>فایل جدید</value>
   </data>
   <data name="StartScreen_NewFromScreenshotRegion" xml:space="preserve">
-    <value>جدید از عکس صفحه (ناحیه)</value>
+    <value>ایجاد سند از ناحیه انتخابی</value>
   </data>
   <data name="StartScreen_NoRecentFiles" xml:space="preserve">
     <value>فایل‌هایی که باز می‌کنید اینجا نمایش داده می‌شوند.</value>
@@ -4030,7 +4030,7 @@
     <value>ایجاد نمونه‌رنگ جدید از رنگ پیش‌زمینه</value>
   </data>
   <data name="SwatchesPanel_SwatchTip" xml:space="preserve">
-    <value>#{0} — کلیک: پیش‌زمینه، Alt/Ctrl+کلیک: پس‌زمینه، کلیک راست: حذف</value>
+    <value>#{0} — کلیک: پیش‌زمینه، Alt/Ctrl+کلیک: پس‌زمینه، راست‌کلیک: حذف</value>
   </data>
   <data name="TextEditing_Hint" xml:space="preserve">
     <value>متن را تایپ کنید. Ctrl+Enter تأیید و Esc لغو می‌کند.</value>
@@ -4195,7 +4195,7 @@
     <value>اندازه نمونه:</value>
   </data>
   <data name="Tools_SizeInfo" xml:space="preserve">
-    <value>ع: {0:0} px  ا: {1:0} px</value>
+    <value>عرض: {0:0} پیکسل  ارتفاع: {1:0} پیکسل</value>
   </data>
   <data name="Tools_ToleranceColon" xml:space="preserve">
     <value>تلرانس:</value>

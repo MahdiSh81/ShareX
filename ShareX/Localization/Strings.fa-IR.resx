@@ -104,10 +104,10 @@
     <value>وب‌سایت</value>
   </data>
   <data name="ActionsForm_btnOK_Click_File_path_can_t_be_empty_" xml:space="preserve">
-    <value>مسیر فایل نمی تواند خالی باشد</value>
+    <value>مسیر فایل نمی‌تواند خالی باشد.</value>
   </data>
   <data name="ActionsForm_btnOK_Click_Name_can_t_be_empty_" xml:space="preserve">
-    <value>نام نمی تواند خالی باشد</value>
+    <value>نام نمی‌تواند خالی باشد.</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Add" xml:space="preserve">
     <value>افزودن...</value>
@@ -161,7 +161,7 @@
     <value>همچنین</value>
   </data>
   <data name="AfterCaptureWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="AfterCaptureWindow_Continue" xml:space="preserve">
     <value>ادامه</value>
@@ -278,22 +278,22 @@
     <value>بارگذاری کامل شد</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
-    <value>آیا می خواهید تنظیمات ShareX را به حالت اولیه برگردانید؟</value>
+    <value>تنظیمات ShareX بازنشانی شود؟</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
-    <value>شروعup has been disabled by your organization</value>
+    <value>سازمان شما اجرای خودکار برنامه را غیرفعال کرده است.</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByUser_Text" xml:space="preserve">
-    <value>شروع خودکار در Task Manager غیرفعال شده است.</value>
+    <value>اجرای خودکار برنامه در Task Manager غیرفعال شده است.</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_EnabledByPolicy_Text" xml:space="preserve">
-    <value>شروعup has been enabled by your organization</value>
+    <value>سازمان شما اجرای خودکار برنامه را فعال کرده است.</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>هنگام شروع ویندوز، ShareX را اجرا کن</value>
+    <value>اجرای ShareX هنگام شروع ویندوز</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>برای اعمال تنظیمات نرم افزار باید بسته و سپس باز شود.</value>
+    <value>برای اعمال تنظیمات، ShareX را ببندید و دوباره از طریق Steam اجرا کنید.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>رنگ تأکیدی</value>
@@ -302,7 +302,7 @@
     <value>رنگ تأکیدی:</value>
   </data>
   <data name="ApplicationSettingsWindow_Add" xml:space="preserve">
-    <value>اضافه کردن</value>
+    <value>افزودن...</value>
   </data>
   <data name="ApplicationSettingsWindow_AddClipboardFormat" xml:space="preserve">
     <value>افزودن قالب کلیپ‌بورد</value>
@@ -377,13 +377,13 @@
     <value>پایین راست</value>
   </data>
   <data name="ApplicationSettingsWindow_Browse" xml:space="preserve">
-    <value>انتخاب ...</value>
+    <value>مرور...</value>
   </data>
   <data name="ApplicationSettingsWindow_BrowserPath" xml:space="preserve">
     <value>مسیر مرورگر</value>
   </data>
   <data name="ApplicationSettingsWindow_BufferSizeLabel" xml:space="preserve">
-    <value>سایز بافر:</value>
+    <value>اندازه بافر:</value>
   </data>
   <data name="ApplicationSettingsWindow_Cancel" xml:space="preserve">
     <value>لغو</value>
@@ -392,7 +392,7 @@
     <value>تغییرات پوشهٔ شخصی بلافاصله ذخیره می‌شوند و پس از راه‌اندازی مجدد اعمال می‌شوند.</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseScreenshotsFolderPath" xml:space="preserve">
-    <value>انتخاب مسیر پوشهٔ اسکرین‌شات‌ها</value>
+    <value>انتخاب مسیر پوشهٔ تصاویر صفحه</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseShareXPersonalFolderPath" xml:space="preserve">
     <value>انتخاب مسیر پوشهٔ شخصی ShareX</value>
@@ -410,7 +410,7 @@
     <value>مسیر سفارشی پیکربندی کلیدهای میانبر</value>
   </data>
   <data name="ApplicationSettingsWindow_CustomScreenshotsPath2" xml:space="preserve">
-    <value>مسیر ثانویه نماگرفت‌ها</value>
+    <value>مسیر ثانویه تصاویر صفحه</value>
   </data>
   <data name="ApplicationSettingsWindow_CustomUploadersConfigPath" xml:space="preserve">
     <value>مسیر سفارشی پیکربندی سرویس‌های بارگذاری</value>
@@ -428,10 +428,10 @@
     <value>جایگزینی چاپگر پیش‌فرض:</value>
   </data>
   <data name="ApplicationSettingsWindow_Description" xml:space="preserve">
-    <value>شرح</value>
+    <value>توضیحات</value>
   </data>
   <data name="ApplicationSettingsWindow_DescriptionCantBeEmpty" xml:space="preserve">
-    <value>شرح نمی تواند خالی باشد</value>
+    <value>توضیحات نمی‌تواند خالی باشد.</value>
   </data>
   <data name="ApplicationSettingsWindow_DevMode" xml:space="preserve">
     <value>حالت توسعه‌دهنده</value>
@@ -449,10 +449,10 @@
     <value>نسخهٔ پشتیبان صادرشده را به اشتراک نگذارید. ممکن است حاوی اطلاعات خصوصی مانند جزئیات حساب و تاریخچهٔ بارگذاری باشد.</value>
   </data>
   <data name="ApplicationSettingsWindow_DontShowImagePrintSettingsDialog" xml:space="preserve">
-    <value>پنجره تنظیمات چاپ عکس را نشان نده</value>
+    <value>عدم نمایش پنجره تنظیمات چاپ تصویر</value>
   </data>
   <data name="ApplicationSettingsWindow_DontShowWindowsPrintDialog" xml:space="preserve">
-    <value>پنجره چاپ ویندوز را نشان نده</value>
+    <value>عدم نمایش پنجره چاپ ویندوز</value>
   </data>
   <data name="ApplicationSettingsWindow_DropAlignment" xml:space="preserve">
     <value>موقعیت پنجره رها کردن</value>
@@ -476,28 +476,28 @@
     <value>ویرایش قالب کلیپ‌بورد</value>
   </data>
   <data name="ApplicationSettingsWindow_EditQuickTaskMenu" xml:space="preserve">
-    <value>ویرایش منوی اعمال سریع:</value>
+    <value>ویرایش منوی وظایف سریع...</value>
   </data>
   <data name="ApplicationSettingsWindow_EnableChromeExtensionSupport" xml:space="preserve">
-    <value>افزونه کروم را فعال کن</value>
+    <value>فعال کردن افزونه کروم</value>
   </data>
   <data name="ApplicationSettingsWindow_EnableFirefoxAddonSupport" xml:space="preserve">
-    <value>افزونه فایرفاکس را فعال کن</value>
+    <value>فعال کردن افزونه فایرفاکس</value>
   </data>
   <data name="ApplicationSettingsWindow_ErrorPrefix" xml:space="preserve">
     <value>خطا:</value>
   </data>
   <data name="ApplicationSettingsWindow_Export" xml:space="preserve">
-    <value>خروجی گرفتن از تنظیمات برنامه...</value>
+    <value>برون‌بری...</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportAndImport" xml:space="preserve">
-    <value>صدور و وارد کردن</value>
+    <value>برون‌بری و درون‌ریزی</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
-    <value>صدور نسخهٔ پشتیبان ShareX</value>
+    <value>برون‌بری نسخه پشتیبان ShareX</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
-    <value>در حال صدور نسخهٔ پشتیبان...</value>
+    <value>در حال برون‌بری نسخه پشتیبان...</value>
   </data>
   <data name="ApplicationSettingsWindow_FirefoxAddon" xml:space="preserve">
     <value>افزونه فایرفاکس</value>
@@ -509,10 +509,10 @@
     <value>استفاده از پوستهٔ سیستم</value>
   </data>
   <data name="ApplicationSettingsWindow_Format" xml:space="preserve">
-    <value>فرمت</value>
+    <value>قالب</value>
   </data>
   <data name="ApplicationSettingsWindow_FormatCantBeEmpty" xml:space="preserve">
-    <value>فرمت نمی تواند خالی باشد</value>
+    <value>قالب نمی‌تواند خالی باشد.</value>
   </data>
   <data name="ApplicationSettingsWindow_General" xml:space="preserve">
     <value>عمومی</value>
@@ -521,13 +521,13 @@
     <value>تاریخچه</value>
   </data>
   <data name="ApplicationSettingsWindow_HostLabel" xml:space="preserve">
-    <value>هاست:</value>
+    <value>میزبان:</value>
   </data>
   <data name="ApplicationSettingsWindow_HotkeyRepeatLimit" xml:space="preserve">
     <value>فاصله تکرار کلید میانبر (میلی‌ثانیه)</value>
   </data>
   <data name="ApplicationSettingsWindow_IconPackLabel" xml:space="preserve">
-    <value>بسته آیکون:</value>
+    <value>مجموعه نمادها:</value>
   </data>
   <data name="ApplicationSettingsWindow_IconPackLegacy" xml:space="preserve">
     <value>قدیمی</value>
@@ -536,37 +536,37 @@
     <value>مدرن</value>
   </data>
   <data name="ApplicationSettingsWindow_Icons" xml:space="preserve">
-    <value>آیکون‌ها</value>
+    <value>نمادها</value>
   </data>
   <data name="ApplicationSettingsWindow_ImagePreviewLabel" xml:space="preserve">
-    <value>نمایانی پیش‌نمایش تصویر:</value>
+    <value>وضعیت نمایش پیش‌نمایش تصویر:</value>
   </data>
   <data name="ApplicationSettingsWindow_ImagePreviewLocationLabel" xml:space="preserve">
     <value>محل پیش‌نمایش تصویر:</value>
   </data>
   <data name="ApplicationSettingsWindow_ImagePrintSettings" xml:space="preserve">
-    <value>تنظیمات چاپ عکس ...</value>
+    <value>تنظیمات چاپ تصویر...</value>
   </data>
   <data name="ApplicationSettingsWindow_Import" xml:space="preserve">
-    <value>وارد کردن تنظیمات برنامه ...</value>
+    <value>درون‌ریزی...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportShareXBackup" xml:space="preserve">
-    <value>وارد کردن نسخهٔ پشتیبان ShareX</value>
+    <value>درون‌ریزی نسخه پشتیبان ShareX</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
-    <value>در حال وارد کردن نسخهٔ پشتیبان...</value>
+    <value>در حال درون‌ریزی نسخه پشتیبان...</value>
   </data>
   <data name="ApplicationSettingsWindow_InTrayMenuShowMostRecentTasksFirst" xml:space="preserve">
-    <value>در Tray Menu ابتدا وظایفی را که اخیرا انجام شده اند نشان بده</value>
+    <value>نمایش جدیدترین وظایف در ابتدای منوی کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallDevBuild" xml:space="preserve">
-    <value>نصب نسخه برنامه نویس ...</value>
+    <value>نصب نسخه توسعه...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallShareXChromeExtension" xml:space="preserve">
-    <value>نصب افزونه کروم شیرایکس ...</value>
+    <value>نصب افزونه ShareX برای کروم...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallShareXFirefoxAddon" xml:space="preserve">
-    <value>نصب افزونه ShareX فایرفاکس ...</value>
+    <value>نصب افزونه ShareX برای فایرفاکس...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>تعامل</value>
@@ -584,7 +584,7 @@
     <value>پنجره اصلی</value>
   </data>
   <data name="ApplicationSettingsWindow_MaximumNumberOfTasksToSaveLabel" xml:space="preserve">
-    <value>حداکثر تعداد وظایفی که میتواند ذخیره شود:</value>
+    <value>حداکثر تعداد وظایف ذخیره‌شده:</value>
   </data>
   <data name="ApplicationSettingsWindow_MiddleCenter" xml:space="preserve">
     <value>مرکز</value>
@@ -596,34 +596,34 @@
     <value>وسط راست</value>
   </data>
   <data name="ApplicationSettingsWindow_MinimizeToTrayOnStart" xml:space="preserve">
-    <value>در هنگام شروع ضبط نرم افزار را کوچک کن</value>
+    <value>اجرای برنامه به‌صورت کمینه در کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_NumberOfFilesToKeepLabel" xml:space="preserve">
     <value>تعداد فایل‌ها برای نگه‌داری:</value>
   </data>
   <data name="ApplicationSettingsWindow_NumberOfTimesToRetryIfUploadFailsLabel" xml:space="preserve">
-    <value>تعداد سعی ها در صورتی که آپلود با مشکل مواجه شود.</value>
+    <value>تعداد تلاش‌های مجدد در صورت شکست بارگذاری:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconDoubleLeftClickLabel" xml:space="preserve">
-    <value>دابل کلیک روی آیکن در نواروظیفه:</value>
+    <value>دوبار کلیک چپ روی نماد کنار ساعت:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconLeftClickLabel" xml:space="preserve">
-    <value>کلیک چپ روی آیکن در نواروظیفه:</value>
+    <value>کلیک چپ روی نماد کنار ساعت:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnTrayIconMiddleClickLabel" xml:space="preserve">
-    <value>کلیک وسط روی آیکن در نواروظیفه:</value>
+    <value>کلیک وسط روی نماد کنار ساعت:</value>
   </data>
   <data name="ApplicationSettingsWindow_OnlySaveIfUrlIsNotEmpty" xml:space="preserve">
-    <value>فقط در صورتی آدرس را ذخیره کن که خالی نباشد</value>
+    <value>ذخیره فقط در صورت خالی نبودن نشانی</value>
   </data>
   <data name="ApplicationSettingsWindow_Open" xml:space="preserve">
-    <value>بازکردن...</value>
+    <value>باز کردن...</value>
   </data>
   <data name="ApplicationSettingsWindow_PNGStripColorSpaceInformation" xml:space="preserve">
     <value>حذف اطلاعات فضای رنگ PNG</value>
   </data>
   <data name="ApplicationSettingsWindow_PasswordLabel" xml:space="preserve">
-    <value>کلمه عبور:</value>
+    <value>گذرواژه:</value>
   </data>
   <data name="ApplicationSettingsWindow_Paths" xml:space="preserve">
     <value>مسیرها</value>
@@ -644,10 +644,10 @@
     <value>وظایف اخیر</value>
   </data>
   <data name="ApplicationSettingsWindow_RememberMainWindowPosition" xml:space="preserve">
-    <value>محل پنجره اصلی را به یاد داشته باش</value>
+    <value>به‌خاطر سپردن موقعیت پنجره اصلی</value>
   </data>
   <data name="ApplicationSettingsWindow_RememberMainWindowSize" xml:space="preserve">
-    <value>اندازه پنجره اصلی را به یاد داشته باش</value>
+    <value>به‌خاطر سپردن اندازه پنجره اصلی</value>
   </data>
   <data name="ApplicationSettingsWindow_Remove" xml:space="preserve">
     <value>حذف</value>
@@ -656,7 +656,7 @@
     <value>بازنشانی</value>
   </data>
   <data name="ApplicationSettingsWindow_ResetSettings" xml:space="preserve">
-    <value>برگرداندن تنظیمات اولیه...</value>
+    <value>بازنشانی تنظیمات...</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartNow" xml:space="preserve">
     <value>اکنون راه‌اندازی مجدد شود</value>
@@ -674,19 +674,19 @@
     <value>ذخیره</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveOCRTextToHistory" xml:space="preserve">
-    <value>متن موجود در تصاویر گرفته‌شده در تاریخچه قابل جستجو شود</value>
+    <value>متن موجود در تصاویر گرفته‌شده در تاریخچه قابل جست‌وجو شود</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveRecentTasks" xml:space="preserve">
-    <value>وظایف اخیر را ذخیره کن</value>
+    <value>ذخیره وظایف اخیر</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveSettingsAfterTaskCompleted" xml:space="preserve">
     <value>ذخیره تنظیمات پس از پایان وظیفه</value>
   </data>
   <data name="ApplicationSettingsWindow_SaveTasksToHistory" xml:space="preserve">
-    <value>وظایف را در تاریخچه ذخیره کن</value>
+    <value>ذخیره وظایف در تاریخچه</value>
   </data>
   <data name="ApplicationSettingsWindow_ScreenshotsFolder" xml:space="preserve">
-    <value>پوشهٔ اسکرین‌شات‌ها</value>
+    <value>پوشه تصاویر صفحه</value>
   </data>
   <data name="ApplicationSettingsWindow_Settings" xml:space="preserve">
     <value>تنظیمات</value>
@@ -725,31 +725,31 @@
     <value>هشدار پیش از بارگذاری بیش از ۱۰ فایل</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowProgressInTaskbarButton" xml:space="preserve">
-    <value>پیشرفت را در نوار وظیفه نشان بده</value>
+    <value>نمایش پیشرفت روی دکمه برنامه در نوار وظیفه</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowProgressInTrayIcon" xml:space="preserve">
-    <value>نشان دادن پیشرفت در نوار وظیفه:</value>
+    <value>نمایش پیشرفت روی نماد کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowRecentTasksInMainWindowOnStartup" xml:space="preserve">
-    <value>وظایف اخیر را در پنجره اصلی نشان بده</value>
+    <value>نمایش وظایف اخیر در پنجره اصلی هنگام اجرای برنامه</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowRecentTasksInTrayMenu" xml:space="preserve">
-    <value>در Tray Menu وظایف اخیر را نشان بده</value>
+    <value>نمایش وظایف اخیر در منوی کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
-    <value>شیر ایکس را در منوی ارسال به ویندوز اضافه کن</value>
+    <value>افزودن ShareX به منوی «ارسال به» ویندوز</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>نمایش عنوان</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTrayIcon" xml:space="preserve">
-    <value>نشان دادن آیکن در نوار وظیفه:</value>
+    <value>نمایش نماد کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>شیرایکس را در راست کلیک پنجره ویندوز اکسپلورر اضافه کن</value>
+    <value>نمایش گزینه «بارگذاری با ShareX» در منوی راست‌کلیک فایل اکسپلورر ویندوز</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
-    <value>محدودیت آپلود همزمان:</value>
+    <value>حداکثر تعداد بارگذاری‌های هم‌زمان:</value>
   </data>
   <data name="ApplicationSettingsWindow_Spacing" xml:space="preserve">
     <value>فاصله</value>
@@ -797,7 +797,7 @@
     <value>حالت نمای وظیفه:</value>
   </data>
   <data name="ApplicationSettingsWindow_Theme" xml:space="preserve">
-    <value>تم</value>
+    <value>پوسته</value>
   </data>
   <data name="ApplicationSettingsWindow_ThemeLabel" xml:space="preserve">
     <value>پوسته:</value>
@@ -827,7 +827,7 @@
     <value>بالا راست</value>
   </data>
   <data name="ApplicationSettingsWindow_TrayActions" xml:space="preserve">
-    <value>عملیات سینی سیستم</value>
+    <value>کنش‌های نماد کنار ساعت</value>
   </data>
   <data name="ApplicationSettingsWindow_TrayAutoExpandCaptureMenu" xml:space="preserve">
     <value>باز کردن خودکار منوی تصویربرداری</value>
@@ -842,7 +842,7 @@
     <value>به‌روزرسانی‌ها</value>
   </data>
   <data name="ApplicationSettingsWindow_Upload" xml:space="preserve">
-    <value>آپلود</value>
+    <value>بارگذاری</value>
   </data>
   <data name="ApplicationSettingsWindow_UploadResult" xml:space="preserve">
     <value>نتیجهٔ بارگذاری</value>
@@ -854,13 +854,13 @@
     <value>استفاده از روش جایگزین دریافت تصویر</value>
   </data>
   <data name="ApplicationSettingsWindow_UseCustomScreenshotsFolder" xml:space="preserve">
-    <value>استفاده از پوشهٔ سفارشی اسکرین‌شات‌ها</value>
+    <value>استفاده از پوشهٔ سفارشی تصاویر صفحه</value>
   </data>
   <data name="ApplicationSettingsWindow_UseMachineSpecificUploadersConfig" xml:space="preserve">
     <value>استفاده از پیکربندی سرویس‌های بارگذاری ویژه این رایانه</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteShareXIcon" xml:space="preserve">
-    <value>از آیکن سفید نرم افزار استفاده کن</value>
+    <value>استفاده از نماد سفید ShareX</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>نام کاربری:</value>
@@ -878,10 +878,10 @@
     <value>نمایش فقط گردش‌های کاری سفارشی</value>
   </data>
   <data name="ApplicationSettingsWindow_ZeroDisablesTheLimit" xml:space="preserve">
-    <value>0 حد را غیرفعال می‌کند</value>
+    <value>برای برداشتن محدودیت، مقدار صفر را وارد کنید</value>
   </data>
   <data name="AutoCaptureWindow_AutoMinimize" xml:space="preserve">
-    <value>کوچک‌سازی خودکار در سینی سیستم</value>
+    <value>کمینه‌سازی خودکار در کنار ساعت</value>
   </data>
   <data name="AutoCaptureWindow_CustomRegion" xml:space="preserve">
     <value>ناحیه سفارشی</value>
@@ -899,7 +899,7 @@
     <value>X: {0}، Y: {1}، عرض: {2}، ارتفاع: {3}</value>
   </data>
   <data name="AutoCaptureWindow_RepeatTime" xml:space="preserve">
-    <value>زمان تکرار:</value>
+    <value>فاصله بین دو تصویربرداری:</value>
   </data>
   <data name="AutoCaptureWindow_Seconds" xml:space="preserve">
     <value>ثانیه</value>
@@ -923,7 +923,7 @@
     <value>انتظار تا تکمیل وظایف</value>
   </data>
   <data name="BeforeUploadWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="BeforeUploadWindow_ChooseDestination" xml:space="preserve">
     <value>لطفاً یک مقصد انتخاب کنید.</value>
@@ -953,16 +953,16 @@
     <value>{0} در آستانه بارگذاری در {1} است. می‌توانید مقصد دیگری انتخاب کنید.</value>
   </data>
   <data name="ClipboardDoesNotContainAnImage" xml:space="preserve">
-    <value>کلیپ‌بورد does not contain an تصویر.</value>
+    <value>کلیپ‌بورد حاوی تصویر نیست.</value>
   </data>
   <data name="ClipboardFormatForm_ClipboardFormatForm_Supported_variables___0__and_other_variables_such_as__1__etc_" xml:space="preserve">
     <value>متغیرهای پشتیبانی‌شده: {0} و متغیرهای دیگر مانند {1} و غیره.</value>
   </data>
   <data name="ClipboardUpload" xml:space="preserve">
-    <value>کلیپ‌بورد بارگذاری</value>
+    <value>بارگذاری از کلیپ‌بورد</value>
   </data>
   <data name="ClipboardUploadWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="ClipboardUploadWindow_ClipboardUpload" xml:space="preserve">
     <value>بارگذاری از کلیپ‌بورد</value>
@@ -1145,7 +1145,7 @@
     <value>این نوع بدنه فیلد اضافی ندارد.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_NoSearchMatches" xml:space="preserve">
-    <value>هیچ بارگذاری با این جستجو مطابقت ندارد.</value>
+    <value>هیچ بارگذاری با عبارت جست‌وجوشده مطابقت ندارد.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Overview" xml:space="preserve">
     <value>نمای کلی</value>
@@ -1196,13 +1196,13 @@
     <value>نشانی نتیجه</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SearchUploaders" xml:space="preserve">
-    <value>جستجوی بارگذارها</value>
+    <value>جست‌وجوی بارگذارها</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectToExport" xml:space="preserve">
     <value>یک بارگذار سفارشی برای برون‌بری انتخاب کنید.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectUploaderToEdit" xml:space="preserve">
-    <value>بارگذاری را برای ویرایش انتخاب کنید</value>
+    <value>یک بارگذار را برای ویرایش انتخاب کنید</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Test" xml:space="preserve">
     <value>آزمایش</value>
@@ -1283,7 +1283,7 @@
     <value>مقدار پاسخ XPath</value>
   </data>
   <data name="DebugLogWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="DebugLogWindow_CopyAll" xml:space="preserve">
     <value>کپی همه</value>
@@ -1328,7 +1328,7 @@
     <value>نمایشگر اصلی</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Refresh" xml:space="preserve">
-    <value>بازخوانی</value>
+    <value>تازه‌سازی</value>
   </data>
   <data name="DisplayDiagnosticsWindow_ReservedArea" xml:space="preserve">
     <value>نوار وظیفه یا نوار برنامه</value>
@@ -1358,7 +1358,7 @@
     <value>خطا</value>
   </data>
   <data name="FFmpegDoesNotExistAtTheFollowingPath" xml:space="preserve">
-    <value>FFmpeg does not exist at the following مسیر:</value>
+    <value>فایل FFmpeg در مسیر زیر پیدا نشد:</value>
   </data>
   <data name="FFmpegIsMissing" xml:space="preserve">
     <value>FFmpeg موجود نیست</value>
@@ -1367,19 +1367,19 @@
     <value>FFmpeg همراه ShareX فقط از سیستم‌عامل‌های ۶۴ بیتی پشتیبانی می‌کند.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
-    <value>FFmpeg خطا</value>
+    <value>خطای FFmpeg</value>
   </data>
   <data name="FFmpeg_FFmpeg_video_and_audio_source_both_can_t_be__None__" xml:space="preserve">
     <value>منبع ویدئو و صدای FFmpeg نمی‌توانند هر دو «هیچ‌کدام» باشند.</value>
   </data>
   <data name="FailedToSaveSettings" xml:space="preserve">
-    <value>Failed to ذخیره تنظیمات</value>
+    <value>ذخیره تنظیمات ناموفق بود</value>
   </data>
   <data name="FileDeleteConfirmation_DontRemindAgain" xml:space="preserve">
-    <value>دیگر یادآوری نکن</value>
+    <value>دیگر یادآوری نشود</value>
   </data>
   <data name="FileExistWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="FileExistWindow_FileAlreadyExists" xml:space="preserve">
     <value>فایلی با این نام از قبل وجود دارد</value>
@@ -1406,11 +1406,11 @@
     <value>تنظیم کلیدهای میانبر با مشکل مواجه شد.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_Unable_to_register_hotkey" xml:space="preserve">
-    <value>Unable to register {0}:
+    <value>ثبت میانبر {0} ممکن نشد:
 
 {1}
 
-Please select a different hotkey or quit the conflicting application and reباز کردن ShareX.</value>
+میانبر دیگری انتخاب کنید یا برنامه‌ای را که از این میانبر استفاده می‌کند ببندید و ShareX را دوباره اجرا کنید.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>کلیدمیانبر</value>
@@ -1503,7 +1503,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>نمادهای خود را انتخاب کنید</value>
   </data>
   <data name="ImageData_Write_Error_Message" xml:space="preserve">
-    <value>Could not write تصویر to مسیر:</value>
+    <value>ذخیره تصویر در این مسیر ممکن نشد:</value>
   </data>
   <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
     <value>ویرایش در ویرایشگر تصویر ShareX</value>
@@ -1512,10 +1512,10 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>ویرایش در ویرایشگر عکس ShareX</value>
   </data>
   <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
-    <value>آپلود با ShareX</value>
+    <value>بارگذاری با ShareX</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Continue" xml:space="preserve">
     <value>ادامه</value>
@@ -1536,10 +1536,10 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>آیا مایل به حذف این فایل هستید؟</value>
   </data>
   <data name="MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation" xml:space="preserve">
-    <value>تاییدیه حذف فایل</value>
+    <value>تأیید حذف فایل</value>
   </data>
   <data name="MainForm_tsmiTestTextUpload_Click_Text_upload_test" xml:space="preserve">
-    <value>تست آپلود متن</value>
+    <value>آزمایش بارگذاری متن</value>
   </data>
   <data name="MainMenuBuilder_About" xml:space="preserve">
     <value>درباره...</value>
@@ -1548,16 +1548,16 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>نوار ابزار عملیات</value>
   </data>
   <data name="MainMenuBuilder_AddWorkflowsFromHotkeySettings" xml:space="preserve">
-    <value>افزودن گردش‌کارها از تنظیمات کلید میانبر...</value>
+    <value>افزودن گردش کار از تنظیمات کلیدهای میانبر...</value>
   </data>
   <data name="MainMenuBuilder_AfterCaptureTasks" xml:space="preserve">
-    <value>وظایف پس از ضبط</value>
+    <value>وظایف پس از تصویربرداری</value>
   </data>
   <data name="MainMenuBuilder_AfterUploadTasks" xml:space="preserve">
     <value>وظایف پس از بارگذاری</value>
   </data>
   <data name="MainMenuBuilder_AnalyzeImage" xml:space="preserve">
-    <value>تحلیل تصویر</value>
+    <value>تحلیل تصویر...</value>
   </data>
   <data name="MainMenuBuilder_AnimatedGifMaker" xml:space="preserve">
     <value>سازنده GIF متحرک...</value>
@@ -1569,25 +1569,25 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>تنظیمات برنامه...</value>
   </data>
   <data name="MainMenuBuilder_AutoCapture" xml:space="preserve">
-    <value>ضبط خودکار</value>
+    <value>تصویربرداری خودکار...</value>
   </data>
   <data name="MainMenuBuilder_BackgroundRemover" xml:space="preserve">
     <value>حذف‌کننده پس‌زمینه...</value>
   </data>
   <data name="MainMenuBuilder_BorderlessWindow" xml:space="preserve">
-    <value>پنجره بدون حاشیه</value>
+    <value>پنجره بدون حاشیه...</value>
   </data>
   <data name="MainMenuBuilder_Capture" xml:space="preserve">
-    <value>ضبط</value>
+    <value>تصویربرداری</value>
   </data>
   <data name="MainMenuBuilder_ClassicRuler" xml:space="preserve">
-    <value>خط کش</value>
+    <value>خط‌کش...</value>
   </data>
   <data name="MainMenuBuilder_ClipboardViewer" xml:space="preserve">
-    <value>نمایشگر کلیپ‌بورد</value>
+    <value>نمایشگر کلیپ‌بورد...</value>
   </data>
   <data name="MainMenuBuilder_ColorPicker" xml:space="preserve">
-    <value>انتخاب کننده رنگ</value>
+    <value>انتخاب‌گر رنگ...</value>
   </data>
   <data name="MainMenuBuilder_Copy" xml:space="preserve">
     <value>کپی</value>
@@ -1605,7 +1605,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>مقصدها</value>
   </data>
   <data name="MainMenuBuilder_DisableHotkeys" xml:space="preserve">
-    <value>غیرفعال کردن کلیدهای سریع</value>
+    <value>غیرفعال کردن کلیدهای میانبر</value>
   </data>
   <data name="MainMenuBuilder_Discord" xml:space="preserve">
     <value>Discord...</value>
@@ -1614,16 +1614,16 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>عیب‌یابی نمایشگرها...</value>
   </data>
   <data name="MainMenuBuilder_Donate" xml:space="preserve">
-    <value>کمک مالی</value>
+    <value>کمک مالی...</value>
   </data>
   <data name="MainMenuBuilder_DragAndDropUpload" xml:space="preserve">
-    <value>آپلود با کشیدن و رهاکردن</value>
+    <value>بارگذاری با کشیدن و رها کردن...</value>
   </data>
   <data name="MainMenuBuilder_EditTools" xml:space="preserve">
     <value>ویرایش</value>
   </data>
   <data name="MainMenuBuilder_EnableHotkeys" xml:space="preserve">
-    <value>فعال سازی کلیدهای میانبر</value>
+    <value>فعال کردن کلیدهای میانبر</value>
   </data>
   <data name="MainMenuBuilder_Exit" xml:space="preserve">
     <value>خروج</value>
@@ -1635,37 +1635,37 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>دنبال کردن ShareX...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
-    <value>تمام صفحه</value>
+    <value>تمام‌صفحه</value>
   </data>
   <data name="MainMenuBuilder_HashChecker" xml:space="preserve">
-    <value>چک کردن Hash</value>
+    <value>بررسی هش...</value>
   </data>
   <data name="MainMenuBuilder_History" xml:space="preserve">
-    <value>تاریخچه</value>
+    <value>تاریخچه...</value>
   </data>
   <data name="MainMenuBuilder_HotkeySettings" xml:space="preserve">
-    <value>تنظیمات کلید میانبر...</value>
+    <value>تنظیمات کلیدهای میانبر...</value>
   </data>
   <data name="MainMenuBuilder_IconConverter" xml:space="preserve">
     <value>مبدل نماد...</value>
   </data>
   <data name="MainMenuBuilder_ImageBeautifier" xml:space="preserve">
-    <value>زیباساز تصویر</value>
+    <value>زیباساز تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageCombiner" xml:space="preserve">
-    <value>ترکیب کننده عکس</value>
+    <value>ترکیب تصاویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageComparer" xml:space="preserve">
-    <value>مقایسه‌گر تصویر</value>
+    <value>مقایسه‌گر تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageConverter" xml:space="preserve">
     <value>مبدل تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageEditor" xml:space="preserve">
-    <value>ویرایشگر عکس</value>
+    <value>ویرایشگر تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageEffects" xml:space="preserve">
-    <value>افکت های تصویر</value>
+    <value>جلوه‌های تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageHistory" xml:space="preserve">
     <value>تاریخچه تصاویر...</value>
@@ -1674,13 +1674,13 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>ابزار تغییر اندازه تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageSplitter" xml:space="preserve">
-    <value>تقسیم‌کننده تصویر</value>
+    <value>تقسیم‌کننده تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageThumbnailer" xml:space="preserve">
-    <value>تصویر بندانگشتیer</value>
+    <value>سازنده تصویر بندانگشتی...</value>
   </data>
   <data name="MainMenuBuilder_ImageViewer" xml:space="preserve">
-    <value>نمایشگر تصویر</value>
+    <value>نمایشگر تصویر...</value>
   </data>
   <data name="MainMenuBuilder_ImageWatermark" xml:space="preserve">
     <value>واترمارک تصویر...</value>
@@ -1689,22 +1689,22 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>فهرست‌سازی پوشه...</value>
   </data>
   <data name="MainMenuBuilder_InspectWindow" xml:space="preserve">
-    <value>بازرسی پنجره</value>
+    <value>بازرسی پنجره...</value>
   </data>
   <data name="MainMenuBuilder_LastRegion" xml:space="preserve">
     <value>آخرین ناحیه</value>
   </data>
   <data name="MainMenuBuilder_Metadata" xml:space="preserve">
-    <value>فراداده</value>
+    <value>فراداده...</value>
   </data>
   <data name="MainMenuBuilder_Monitor" xml:space="preserve">
     <value>نمایشگر</value>
   </data>
   <data name="MainMenuBuilder_MonitorTest" xml:space="preserve">
-    <value>تست صفحه نمایش ...</value>
+    <value>آزمایش نمایشگر...</value>
   </data>
   <data name="MainMenuBuilder_MouseHighlighter" xml:space="preserve">
-    <value>هایلایتر موس...</value>
+    <value>برجسته‌سازی نشانگر ماوس...</value>
   </data>
   <data name="MainMenuBuilder_NetworkMonitor" xml:space="preserve">
     <value>پایشگر شبکه...</value>
@@ -1719,22 +1719,22 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>هیچ پنجره‌ای پیدا نشد</value>
   </data>
   <data name="MainMenuBuilder_OCR" xml:space="preserve">
-    <value>OCR</value>
+    <value>OCR...</value>
   </data>
   <data name="MainMenuBuilder_Open" xml:space="preserve">
     <value>باز کردن</value>
   </data>
   <data name="MainMenuBuilder_PhotoEditor" xml:space="preserve">
-    <value>ویرایشگر عکاسی</value>
+    <value>ویرایشگر عکس...</value>
   </data>
   <data name="MainMenuBuilder_PinToScreenDialog" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه...</value>
   </data>
   <data name="MainMenuBuilder_PixelEditor" xml:space="preserve">
     <value>ویرایشگر پیکسل...</value>
   </data>
   <data name="MainMenuBuilder_QRCode" xml:space="preserve">
-    <value>کد QR</value>
+    <value>کد QR...</value>
   </data>
   <data name="MainMenuBuilder_RecentItems" xml:space="preserve">
     <value>موارد اخیر</value>
@@ -1746,16 +1746,16 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>ناحیه (شفاف)...</value>
   </data>
   <data name="MainMenuBuilder_RemoteStorageBrowser" xml:space="preserve">
-    <value>مرورگر ذخیره سازی از راه دور...</value>
+    <value>مرورگر فضای ذخیره‌سازی راه دور...</value>
   </data>
   <data name="MainMenuBuilder_RestartAsAdministrator" xml:space="preserve">
     <value>راه‌اندازی مجدد به‌عنوان مدیر</value>
   </data>
   <data name="MainMenuBuilder_Ruler" xml:space="preserve">
-    <value>اندازه‌گیری</value>
+    <value>اندازه‌گیری...</value>
   </data>
   <data name="MainMenuBuilder_ScreenColorPicker" xml:space="preserve">
-    <value>انتخاب گر رنگ صفحه</value>
+    <value>انتخاب‌گر رنگ صفحه...</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecording" xml:space="preserve">
     <value>ضبط صفحه...</value>
@@ -1767,13 +1767,13 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>فقط یک بار</value>
   </data>
   <data name="MainMenuBuilder_ScreenshotsFolder" xml:space="preserve">
-    <value>پوشه نماگرفت‌ها...</value>
+    <value>پوشه تصاویر صفحه...</value>
   </data>
   <data name="MainMenuBuilder_ScrollingCapture" xml:space="preserve">
-    <value>ضبط پیمایشی...</value>
+    <value>تصویربرداری پیمایشی...</value>
   </data>
   <data name="MainMenuBuilder_ShortenUrl" xml:space="preserve">
-    <value>کوتاه کردن آدرس</value>
+    <value>کوتاه کردن نشانی...</value>
   </data>
   <data name="MainMenuBuilder_ShowCursor" xml:space="preserve">
     <value>نمایش نشانگر</value>
@@ -1788,7 +1788,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>آمار...</value>
   </data>
   <data name="MainMenuBuilder_TaskSettings" xml:space="preserve">
-    <value>تنظیمات وظیفه</value>
+    <value>تنظیمات وظیفه...</value>
   </data>
   <data name="MainMenuBuilder_TestFileUpload" xml:space="preserve">
     <value>آزمایش بارگذاری فایل</value>
@@ -1800,10 +1800,10 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>آزمایش بارگذاری متن</value>
   </data>
   <data name="MainMenuBuilder_TestUrlSharing" xml:space="preserve">
-    <value>آزمایش اشتراک‌گذاری URL</value>
+    <value>آزمایش اشتراک‌گذاری نشانی</value>
   </data>
   <data name="MainMenuBuilder_TestUrlShortener" xml:space="preserve">
-    <value>آزمایش کوتاه‌کننده URL</value>
+    <value>آزمایش کوتاه‌کننده نشانی</value>
   </data>
   <data name="MainMenuBuilder_ToolCategoryData" xml:space="preserve">
     <value>داده و متن</value>
@@ -1821,37 +1821,37 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>ویدئو</value>
   </data>
   <data name="MainMenuBuilder_Tools" xml:space="preserve">
-    <value>ابزار</value>
+    <value>ابزارها</value>
   </data>
   <data name="MainMenuBuilder_Upload" xml:space="preserve">
-    <value>آپلود</value>
+    <value>بارگذاری</value>
   </data>
   <data name="MainMenuBuilder_UploadClipboard" xml:space="preserve">
-    <value>بارگذاری کلیپ‌بورد...</value>
+    <value>بارگذاری از کلیپ‌بورد...</value>
   </data>
   <data name="MainMenuBuilder_UploadFile" xml:space="preserve">
-    <value>بارگذاری فایل</value>
+    <value>بارگذاری فایل...</value>
   </data>
   <data name="MainMenuBuilder_UploadFolder" xml:space="preserve">
-    <value>آپلود پوشه</value>
+    <value>بارگذاری پوشه...</value>
   </data>
   <data name="MainMenuBuilder_UploadText" xml:space="preserve">
-    <value>آپلود متن</value>
+    <value>بارگذاری متن...</value>
   </data>
   <data name="MainMenuBuilder_UploadUrl" xml:space="preserve">
-    <value>بارگذاری URL...</value>
+    <value>بارگذاری از نشانی اینترنتی...</value>
   </data>
   <data name="MainMenuBuilder_VideoConverter" xml:space="preserve">
-    <value>مبدل ویدئو</value>
+    <value>مبدل ویدئو...</value>
   </data>
   <data name="MainMenuBuilder_VideoPlayer" xml:space="preserve">
-    <value>پخش‌کنندهٔ ویدیو...</value>
+    <value>پخش‌کنندهٔ ویدئو...</value>
   </data>
   <data name="MainMenuBuilder_VideoThumbnailer" xml:space="preserve">
-    <value>خلاصه کننده ویدئو</value>
+    <value>ساخت تصویر بندانگشتی از ویدئو...</value>
   </data>
   <data name="MainMenuBuilder_VideoTrimmer" xml:space="preserve">
-    <value>دستگاه اصلاح تصویری ...</value>
+    <value>برش ویدئو...</value>
   </data>
   <data name="MainMenuBuilder_Window" xml:space="preserve">
     <value>پنجره</value>
@@ -1860,16 +1860,16 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>گردش‌کارها</value>
   </data>
   <data name="MainWindow_AddImageEffects" xml:space="preserve">
-    <value>اضافه کردن افکت های عکس...</value>
+    <value>افزودن جلوه‌های تصویر...</value>
   </data>
   <data name="MainWindow_AlwaysOnTop" xml:space="preserve">
     <value>همیشه در بالا</value>
   </data>
   <data name="MainWindow_AnalyzeImage" xml:space="preserve">
-    <value>تحلیل تصویر</value>
+    <value>تحلیل تصویر...</value>
   </data>
   <data name="MainWindow_BeautifyImage" xml:space="preserve">
-    <value>زیباسازی تصویر</value>
+    <value>زیباسازی تصویر...</value>
   </data>
   <data name="MainWindow_ClearTaskList" xml:space="preserve">
     <value>پاک کردن لیست وظایف</value>
@@ -1899,13 +1899,13 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>حذف مورد انتخاب‌شده</value>
   </data>
   <data name="MainWindow_DeletionUrl" xml:space="preserve">
-    <value>URL حذف</value>
+    <value>نشانی حذف</value>
   </data>
   <data name="MainWindow_DownloadSelectedUrl" xml:space="preserve">
-    <value>دانلود URL انتخاب‌شده</value>
+    <value>بارگیری از نشانی انتخاب‌شده</value>
   </data>
   <data name="MainWindow_EditImage" xml:space="preserve">
-    <value>ویرایش تصویر</value>
+    <value>ویرایش تصویر...</value>
   </data>
   <data name="MainWindow_EditImageInPhotoEditor" xml:space="preserve">
     <value>ویرایش در ویرایشگر عکس...</value>
@@ -1959,7 +1959,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>تصویر پیوندشده HTML</value>
   </data>
   <data name="MainWindow_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="MainWindow_ImageDimensions" xml:space="preserve">
     <value>ابعاد تصویر</value>
@@ -1986,7 +1986,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>باز کردن</value>
   </data>
   <data name="MainWindow_PinToScreen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="MainWindow_ReleaseToUploadFiles" xml:space="preserve">
     <value>برای بارگذاری فایل‌ها رها کنید</value>
@@ -2010,22 +2010,22 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>اجرای عملیات</value>
   </data>
   <data name="MainWindow_SearchWithBingVisualSearch" xml:space="preserve">
-    <value>جستجو با جستجوی تصویری Bing...</value>
+    <value>جست‌وجوی تصویری با Bing...</value>
   </data>
   <data name="MainWindow_SearchWithGoogleLens" xml:space="preserve">
-    <value>جستجو با Google Lens...</value>
+    <value>جست‌وجو با Google Lens...</value>
   </data>
   <data name="MainWindow_ShareSelectedUrl" xml:space="preserve">
-    <value>اشتراک‌گذاری URL انتخاب‌شده</value>
+    <value>اشتراک‌گذاری نشانی انتخاب‌شده</value>
   </data>
   <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
     <value>کلیدهای میانبر ShareX</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
-    <value>کوتاه کردن URL انتخاب‌شده</value>
+    <value>کوتاه کردن نشانی انتخاب‌شده</value>
   </data>
   <data name="MainWindow_ShortenedUrl" xml:space="preserve">
-    <value>URL کوتاه‌شده</value>
+    <value>نشانی کوتاه‌شده</value>
   </data>
   <data name="MainWindow_ShowErrors" xml:space="preserve">
     <value>نمایش خطاها...</value>
@@ -2058,7 +2058,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>تصویر بندانگشتی</value>
   </data>
   <data name="MainWindow_ThumbnailUrl" xml:space="preserve">
-    <value>بندانگشتی URL</value>
+    <value>نشانی تصویر بندانگشتی</value>
   </data>
   <data name="MainWindow_TrimAnimatedGif" xml:space="preserve">
     <value>برش GIF متحرک...</value>
@@ -2070,7 +2070,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>بارگذاری فایل انتخاب‌شده</value>
   </data>
   <data name="MainWindow_Url" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="MainWindow_Vertical" xml:space="preserve">
     <value>عمودی</value>
@@ -2079,10 +2079,10 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>عمودی</value>
   </data>
   <data name="MouseHighlighter" xml:space="preserve">
-    <value>هایلایتر موس</value>
+    <value>برجسته‌سازی نشانگر ماوس</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="MultiUploadConfirmationWindow_DontShowAgain" xml:space="preserve">
     <value>این پیام را دوباره نشان نده.</value>
@@ -2097,14 +2097,14 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>بارگذاری</value>
   </data>
   <data name="PinToScreen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="Program_Run_Unable_to_create_folder_" xml:space="preserve">
     <value>ایجاد پوشه با مشکل مواجه شد:</value>
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
-    <value>نمی توان به فایل «{0}» دسترسی پیدا کرد.
-لطفا برای تغییر مسیر پوشه شخصی نرم افزار را در حالت ادمین اجرا کنید.</value>
+    <value>دسترسی به فایل «{0}» ممکن نیست.
+برای تغییر مسیر پوشه شخصی، ShareX را با دسترسی مدیر اجرا کنید.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>افزودن...</value>
@@ -2122,7 +2122,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>وظایف پس از بارگذاری</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_ChooseActions" xml:space="preserve">
     <value>کنش‌هایی را انتخاب کنید که این مورد منوی وظایف سریع باید اجرا کند.</value>
@@ -2176,10 +2176,10 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>ShareX - ویرایشگر منوی وظایف سریع</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Continue" xml:space="preserve">
-    <value>ادامه دادن</value>
+    <value>ادامه</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Edit_this_menu___" xml:space="preserve">
     <value>ویرایش این منو ...</value>
@@ -2206,7 +2206,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>نشانگر سیستم</value>
   </data>
   <data name="ScreenColorPicker" xml:space="preserve">
-    <value>صفحه رنگ picker</value>
+    <value>انتخاب‌گر رنگ صفحه</value>
   </data>
   <data name="ScreenRecorderBar_Bar" xml:space="preserve">
     <value>نوار</value>
@@ -2215,7 +2215,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>دوربین</value>
   </data>
   <data name="ScreenRecorderBar_Capture" xml:space="preserve">
-    <value>ضبط تصویر</value>
+    <value>تصویربرداری</value>
   </data>
   <data name="ScreenRecorderBar_Cursor" xml:space="preserve">
     <value>نشانگر</value>
@@ -2278,7 +2278,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>بلندی صدای ضبط (%)</value>
   </data>
   <data name="ScreenshotDelay0S" xml:space="preserve">
-    <value>تاخیر ضبط: {0} ثانیه</value>
+    <value>تأخیر تصویربرداری: {0} ثانیه</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
     <value>ShareX - خطا</value>
@@ -2292,18 +2292,18 @@ Please select a different hotkey or quit the conflicting application and reبا�
 {0}</value>
   </data>
   <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while ضبط صفحه is active.
+    <value>تا زمانی که ضبط صفحه ادامه دارد، نمی‌توانید ShareX را ببندید.
 
-Do you want to abort the active ضبط صفحه?</value>
+ضبط فعلی لغو شود؟</value>
   </data>
   <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX در سینی سیستم کمینه شده است.</value>
+    <value>ShareX در ناحیه اعلان کنار ساعت کمینه شده است.</value>
   </data>
   <data name="ShareXIsUpToDate" xml:space="preserve">
     <value>ShareX به‌روز است!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="ShortenURLWindow_Heading" xml:space="preserve">
     <value>کوتاه کردن نشانی</value>
@@ -2330,7 +2330,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>گشاده</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>از اینکه ShareX را دانلود کردید سپاسگزاریم</value>
+    <value>از اینکه ShareX را بارگیری کردید سپاسگزاریم</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>استفاده از تنظیمات سیستم</value>
@@ -2349,10 +2349,10 @@ Do you want to abort the active ضبط صفحه?</value>
 {0}</value>
   </data>
   <data name="TaskHelpers_OpenQuickScreenColorPicker_Copied_to_clipboard___0_" xml:space="preserve">
-    <value>به کلیپ بورد کپی شد: {0}</value>
+    <value>در کلیپ‌بورد کپی شد: {0}</value>
   </data>
   <data name="TaskHelpers_RemoteStorageNotConfigured" xml:space="preserve">
-    <value>قبل از باز کردن مرورگر ذخیره‌سازی راه دور، آپلودکننده Amazon S3، FTP، FTPS یا SFTP را در تنظیمات مقصد پیکربندی کنید.</value>
+    <value>قبل از باز کردن مرورگر ذخیره‌سازی راه دور، بارگذار Amazon S3، FTP، FTPS یا SFTP را در تنظیمات مقصد پیکربندی کنید.</value>
   </data>
   <data name="TaskHelpers_SetActiveCustomUploaderConfirmation" xml:space="preserve">
     <value>آیا می‌خواهید «{0}» را بارگذار سفارشی فعال برای {1} قرار دهید؟</value>
@@ -2361,7 +2361,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>کلیدهای میانبر غیرفعال شدند.</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_enabled_" xml:space="preserve">
-    <value>کلیدهای میانبر غیرفعال شدند.</value>
+    <value>کلیدهای میانبر فعال شدند.</value>
   </data>
   <data name="TaskListView_Elapsed" xml:space="preserve">
     <value>زمان گذشته</value>
@@ -2388,7 +2388,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>وضعیت</value>
   </data>
   <data name="TaskListView_URL" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="TaskManager_UploadCompletedURL" xml:space="preserve">
     <value>بارگذاری کامل شد. نشانی: {0}</value>
@@ -2400,19 +2400,19 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>وظیفه انجام شد.</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_File_uploader___0_" xml:space="preserve">
-    <value>آپلودکننده فایل: {0}</value>
+    <value>بارگذار فایل: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_Image_uploader___0_" xml:space="preserve">
-    <value>آپلود کننده عکس: {0}</value>
+    <value>بارگذار تصویر: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_Text_uploader___0_" xml:space="preserve">
-    <value>آپلود کننده های متن: {0}</value>
+    <value>بارگذار متن: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_URL_sharing_service___0_" xml:space="preserve">
-    <value>سرویس اشتراک گذاری لینک: {0}</value>
+    <value>سرویس اشتراک‌گذاری نشانی: {0}</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_URL_shortener___0_" xml:space="preserve">
-    <value>کوتاه کننده لینک : {0}</value>
+    <value>کوتاه‌کننده نشانی: {0}</value>
   </data>
   <data name="TaskSettingsWindow_Actions" xml:space="preserve">
     <value>کنش‌ها</value>
@@ -2436,7 +2436,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پیشرفته</value>
   </data>
   <data name="TaskSettingsWindow_AfterCaptureTasks" xml:space="preserve">
-    <value>وظایف پس از ثبت</value>
+    <value>وظایف پس از تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_AfterUpload" xml:space="preserve">
     <value>پس از بارگذاری</value>
@@ -2445,7 +2445,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>وظایف پس از بارگذاری</value>
   </data>
   <data name="TaskSettingsWindow_AlsoDetectControlsInsideWindows" xml:space="preserve">
-    <value>شناسایی کنترل‌های داخل پنجره‌ها نیز</value>
+    <value>شناسایی کنترل‌های داخل پنجره‌ها</value>
   </data>
   <data name="TaskSettingsWindow_Arguments" xml:space="preserve">
     <value>آرگومان‌ها</value>
@@ -2472,7 +2472,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>شماره افزایشی خودکار:</value>
   </data>
   <data name="TaskSettingsWindow_AutoShortenURLLength" xml:space="preserve">
-    <value>طول کوتاه‌سازی خودکار URL</value>
+    <value>حداقل طول نشانی برای کوتاه‌سازی خودکار</value>
   </data>
   <data name="TaskSettingsWindow_AutoSizeWindow" xml:space="preserve">
     <value>تنظیم اندازه پنجره متناسب با تصویر</value>
@@ -2487,7 +2487,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پنهان کردن خودکار نمادهای میزکار</value>
   </data>
   <data name="TaskSettingsWindow_AutomaticallyHideOnScreenCapture" xml:space="preserve">
-    <value>پنهان‌سازی خودکار هنگام ثبت صفحه</value>
+    <value>پنهان کردن خودکار هنگام تصویربرداری از صفحه</value>
   </data>
   <data name="TaskSettingsWindow_BMPBitDepth" xml:space="preserve">
     <value>عمق بیت BMP:</value>
@@ -2508,19 +2508,19 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>رنگ پرکردن ناحیه افزوده‌شده بوم:</value>
   </data>
   <data name="TaskSettingsWindow_Capture" xml:space="preserve">
-    <value>ثبت</value>
+    <value>تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_CaptureClientAreaForWindowCaptures" xml:space="preserve">
-    <value>ثبت ناحیه کارخواه در ثبت پنجره</value>
+    <value>ثبت تصویر محتوای پنجره بدون قاب و نوار عنوان</value>
   </data>
   <data name="TaskSettingsWindow_CaptureOrClipboardUpload" xml:space="preserve">
-    <value>بارگذاری ثبت یا کلیپ‌بورد:</value>
+    <value>تصویربرداری یا بارگذاری از کلیپ‌بورد:</value>
   </data>
   <data name="TaskSettingsWindow_CaptureWindowWithShadow" xml:space="preserve">
-    <value>ثبت پنجره همراه با سایه</value>
+    <value>ثبت تصویر پنجره همراه با سایه</value>
   </data>
   <data name="TaskSettingsWindow_CaptureWindowWithTransparency" xml:space="preserve">
-    <value>ثبت پنجره همراه با شفافیت</value>
+    <value>ثبت تصویر پنجره با حفظ شفافیت</value>
   </data>
   <data name="TaskSettingsWindow_ChooseAudioFile" xml:space="preserve">
     <value>انتخاب فایل صوتی</value>
@@ -2532,7 +2532,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>انتخاب پوشه تصاویر صفحه</value>
   </data>
   <data name="TaskSettingsWindow_ChooseTheActionsShownAtTheBottomOfAfterCaptureNotifications" xml:space="preserve">
-    <value>کنش‌های نمایش‌داده‌شده در پایین اعلان‌های پس از ثبت را انتخاب کنید.</value>
+    <value>کنش‌های نمایش‌داده‌شده در پایین اعلان‌های پس از تصویربرداری را انتخاب کنید.</value>
   </data>
   <data name="TaskSettingsWindow_ChooseWatchFolder" xml:space="preserve">
     <value>انتخاب پوشه پایش</value>
@@ -2544,7 +2544,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>قالب محتوای کلیپ‌بورد</value>
   </data>
   <data name="TaskSettingsWindow_ClipboardUpload" xml:space="preserve">
-    <value>بارگذاری کلیپ‌بورد</value>
+    <value>بارگذاری از کلیپ‌بورد</value>
   </data>
   <data name="TaskSettingsWindow_Close" xml:space="preserve">
     <value>بستن</value>
@@ -2553,10 +2553,10 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>بستن پنجره OCR پس از باز کردن پیوند سرویس</value>
   </data>
   <data name="TaskSettingsWindow_CompactImageEditorToolbar" xml:space="preserve">
-    <value>نوار ابزار فشرده ویرایشگر عکس</value>
+    <value>نوار ابزار فشرده ویرایشگر تصویر</value>
   </data>
   <data name="TaskSettingsWindow_CompactRegionCaptureToolbar" xml:space="preserve">
-    <value>نوار ابزار فشرده ثبت ناحیه</value>
+    <value>نوار ابزار فشرده تصویربرداری از ناحیه</value>
   </data>
   <data name="TaskSettingsWindow_ConfigureWithEllipsis" xml:space="preserve">
     <value>پیکربندی...</value>
@@ -2598,7 +2598,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>مدت‌زمان (ثانیه):</value>
   </data>
   <data name="TaskSettingsWindow_EarlyCopyURL" xml:space="preserve">
-    <value>کپی URL پیش از بارگذاری</value>
+    <value>کپی نشانی پیش از بارگذاری</value>
   </data>
   <data name="TaskSettingsWindow_EditAction" xml:space="preserve">
     <value>ویرایش کنش</value>
@@ -2616,7 +2616,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>فعال کردن کنش</value>
   </data>
   <data name="TaskSettingsWindow_EncodingAndCapture" xml:space="preserve">
-    <value>کدگذاری و ثبت</value>
+    <value>کدگذاری و تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_ExamplePng" xml:space="preserve">
     <value>مثال: *.png</value>
@@ -2679,19 +2679,19 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پنهان کردن نوار وظیفه هنگام هم‌پوشانی با پنجره ثبت‌شده</value>
   </data>
   <data name="TaskSettingsWindow_HighlightMouseWhileRecording" xml:space="preserve">
-    <value>هایلایت ماوس را به صورت خودکار شروع کنید</value>
+    <value>شروع خودکار برجسته‌سازی نشانگر ماوس</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAFileURLDownloadAndUploadIt" xml:space="preserve">
-    <value>اگر کلیپ‌بورد دارای URL فایل است، آن را بارگیری و بارگذاری کن</value>
+    <value>اگر کلیپ‌بورد حاوی نشانی فایل است، فایل بارگیری و سپس بارگذاری شود</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAFolderPathIndexAndUploadIt" xml:space="preserve">
-    <value>اگر کلیپ‌بورد دارای مسیر پوشه است، آن را نمایه‌سازی و بارگذاری کن</value>
+    <value>اگر کلیپ‌بورد حاوی مسیر پوشه است، فهرست محتوای پوشه ساخته و بارگذاری شود</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAURLShareItUsingURLSharingService" xml:space="preserve">
-    <value>اگر کلیپ‌بورد دارای URL است، آن را با سرویس اشتراک‌گذاری URL به اشتراک بگذار</value>
+    <value>اگر کلیپ‌بورد حاوی نشانی است، نشانی با سرویس اشتراک‌گذاری نشانی به اشتراک گذاشته شود</value>
   </data>
   <data name="TaskSettingsWindow_IfClipboardContainsAURLUseURLShortener" xml:space="preserve">
-    <value>اگر کلیپ‌بورد دارای URL است، از کوتاه‌کننده URL استفاده کن</value>
+    <value>اگر کلیپ‌بورد حاوی نشانی است، نشانی کوتاه شود</value>
   </data>
   <data name="TaskSettingsWindow_IfFileExists" xml:space="preserve">
     <value>اگر فایل وجود دارد:</value>
@@ -2700,7 +2700,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>تصویر</value>
   </data>
   <data name="TaskSettingsWindow_ImageEditor" xml:space="preserve">
-    <value>ویرایشگر عکس</value>
+    <value>ویرایشگر تصویر</value>
   </data>
   <data name="TaskSettingsWindow_ImageEffects" xml:space="preserve">
     <value>جلوه‌های تصویر</value>
@@ -2775,7 +2775,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>کنش‌های ماوس</value>
   </data>
   <data name="TaskSettingsWindow_MouseHighlighterOptions" xml:space="preserve">
-    <value>گزینه های هایلایت ماوس...</value>
+    <value>گزینه‌های برجسته‌سازی نشانگر ماوس...</value>
   </data>
   <data name="TaskSettingsWindow_MouseWheel" xml:space="preserve">
     <value>چرخ ماوس:</value>
@@ -2814,7 +2814,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>ضبط‌کنندهٔ داخلی صفحه</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderBitrate" xml:space="preserve">
-    <value>نرخ بیت ویدیو (کیلوبیت بر ثانیه):</value>
+    <value>نرخ بیت ویدئو (کیلوبیت بر ثانیه):</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderCamera" xml:space="preserve">
     <value>هم‌پوشانی دوربین</value>
@@ -2868,10 +2868,10 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>نگاشت تُن HDR</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderHardware" xml:space="preserve">
-    <value>الزام رمزگذاری سخت‌افزاری ویدیو</value>
+    <value>الزام رمزگذاری سخت‌افزاری ویدئو</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderMicrophone" xml:space="preserve">
-    <value>ضبط میکروفون</value>
+    <value>ضبط صدای میکروفون</value>
   </data>
   <data name="TaskSettingsWindow_NativeRecorderMicrophoneDevice" xml:space="preserve">
     <value>میکروفون:</value>
@@ -2910,10 +2910,10 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>OCR</value>
   </data>
   <data name="TaskSettingsWindow_OnlyApplyEffectsToRegionCapture" xml:space="preserve">
-    <value>اعمال جلوه‌ها فقط روی ثبت ناحیه</value>
+    <value>اعمال جلوه‌ها فقط هنگام تصویربرداری از ناحیه</value>
   </data>
   <data name="TaskSettingsWindow_OpenURLFormat" xml:space="preserve">
-    <value>قالب باز کردن URL</value>
+    <value>قالب باز کردن نشانی</value>
   </data>
   <data name="TaskSettingsWindow_OpticalCharacterRecognition" xml:space="preserve">
     <value>تشخیص نوری نویسه‌ها</value>
@@ -2922,43 +2922,43 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پسوند نام فایل خروجی (خالی باشد، همان نام فایل استفاده می‌شود)</value>
   </data>
   <data name="TaskSettingsWindow_OverrideActions" xml:space="preserve">
-    <value>نادیده گرفتن کنش‌ها</value>
+    <value>جایگزینی کنش‌ها</value>
   </data>
   <data name="TaskSettingsWindow_OverrideAdvancedSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات پیشرفته</value>
+    <value>جایگزینی تنظیمات پیشرفته</value>
   </data>
   <data name="TaskSettingsWindow_OverrideAfterCaptureTasks" xml:space="preserve">
-    <value>نادیده گرفتن وظایف پس از ثبت</value>
+    <value>جایگزینی وظایف پس از تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_OverrideAfterUploadTasks" xml:space="preserve">
-    <value>نادیده گرفتن وظایف پس از بارگذاری</value>
+    <value>جایگزینی وظایف پس از بارگذاری</value>
   </data>
   <data name="TaskSettingsWindow_OverrideCaptureSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات ثبت</value>
+    <value>جایگزینی تنظیمات تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_OverrideDefaultCustomUploader" xml:space="preserve">
-    <value>نادیده گرفتن بارگذار سفارشی پیش‌فرض</value>
+    <value>جایگزینی بارگذار سفارشی پیش‌فرض</value>
   </data>
   <data name="TaskSettingsWindow_OverrideDefaultFTPAccount" xml:space="preserve">
-    <value>نادیده گرفتن حساب FTP پیش‌فرض</value>
+    <value>جایگزینی حساب FTP پیش‌فرض</value>
   </data>
   <data name="TaskSettingsWindow_OverrideDestinations" xml:space="preserve">
-    <value>نادیده گرفتن مقصدها</value>
+    <value>جایگزینی مقصدها</value>
   </data>
   <data name="TaskSettingsWindow_OverrideGeneralSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات عمومی</value>
+    <value>جایگزینی تنظیمات عمومی</value>
   </data>
   <data name="TaskSettingsWindow_OverrideImageSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات تصویر</value>
+    <value>جایگزینی تنظیمات تصویر</value>
   </data>
   <data name="TaskSettingsWindow_OverrideScreenshotsFolder" xml:space="preserve">
-    <value>نادیده گرفتن پوشه تصاویر صفحه</value>
+    <value>جایگزینی پوشه تصاویر صفحه</value>
   </data>
   <data name="TaskSettingsWindow_OverrideToolsSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات ابزارها</value>
+    <value>جایگزینی تنظیمات ابزارها</value>
   </data>
   <data name="TaskSettingsWindow_OverrideUploadSettings" xml:space="preserve">
-    <value>نادیده گرفتن تنظیمات بارگذاری</value>
+    <value>جایگزینی تنظیمات بارگذاری</value>
   </data>
   <data name="TaskSettingsWindow_PNGBitDepth" xml:space="preserve">
     <value>عمق بیت PNG:</value>
@@ -3000,7 +3000,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پخش صدا پس از تکمیل کنش</value>
   </data>
   <data name="TaskSettingsWindow_PlaySoundAfterCaptureIsMade" xml:space="preserve">
-    <value>پخش صدا پس از ثبت</value>
+    <value>پخش صدا پس از تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_PlaySoundAfterTaskIsCompleted" xml:space="preserve">
     <value>پخش صدا پس از تکمیل وظیفه</value>
@@ -3027,7 +3027,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>پردازش بی‌صدای OCR</value>
   </data>
   <data name="TaskSettingsWindow_QuickCapture" xml:space="preserve">
-    <value>ثبت سریع</value>
+    <value>تصویربرداری سریع</value>
   </data>
   <data name="TaskSettingsWindow_QuickCrop" xml:space="preserve">
     <value>برش سریع</value>
@@ -3039,10 +3039,10 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>ضبط</value>
   </data>
   <data name="TaskSettingsWindow_RegionCapture" xml:space="preserve">
-    <value>ثبت ناحیه</value>
+    <value>تصویربرداری از ناحیه</value>
   </data>
   <data name="TaskSettingsWindow_RegionCaptureDisableAnnotation" xml:space="preserve">
-    <value>غیرفعال کردن حاشیه‌نویسی ثبت ناحیه</value>
+    <value>غیرفعال کردن حاشیه‌نویسی هنگام تصویربرداری از ناحیه</value>
   </data>
   <data name="TaskSettingsWindow_RememberWindowState" xml:space="preserve">
     <value>به خاطر سپردن وضعیت پنجره</value>
@@ -3051,7 +3051,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>حذف</value>
   </data>
   <data name="TaskSettingsWindow_ReplaceResultURLUsingARegularExpression" xml:space="preserve">
-    <value>جایگزینی URL نتیجه با عبارت منظم</value>
+    <value>جایگزینی نشانی نتیجه با استفاده از عبارت منظم</value>
   </data>
   <data name="TaskSettingsWindow_ReplaceURLProblematicCharactersWithUnderscores" xml:space="preserve">
     <value>جایگزینی نویسه‌های مشکل‌ساز URL با زیرخط</value>
@@ -3060,25 +3060,25 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>جایگزین:</value>
   </data>
   <data name="TaskSettingsWindow_RestrictCaptureAndCursorToTheActiveMonitor" xml:space="preserve">
-    <value>محدود کردن ثبت و مکان‌نما به نمایشگر فعال</value>
+    <value>محدود کردن تصویربرداری و نشانگر به نمایشگر فعال</value>
   </data>
   <data name="TaskSettingsWindow_ResultForceHTTPS" xml:space="preserve">
-    <value>اجباری کردن HTTPS برای URLهای نتیجه</value>
+    <value>الزام استفاده از HTTPS در نشانی‌های خروجی</value>
   </data>
   <data name="TaskSettingsWindow_RightClick" xml:space="preserve">
-    <value>کلیک راست:</value>
+    <value>راست‌کلیک:</value>
   </data>
   <data name="TaskSettingsWindow_RightClickAction" xml:space="preserve">
-    <value>عمل کلیک راست:</value>
+    <value>عمل راست‌کلیک:</value>
   </data>
   <data name="TaskSettingsWindow_RightClickDeletesShape" xml:space="preserve">
-    <value>کلیک راست شکل زیر نشانگر را حذف می‌کند</value>
+    <value>راست‌کلیک شکل زیر نشانگر را حذف می‌کند</value>
   </data>
   <data name="TaskSettingsWindow_RightClickToInsertAnInputOrOutputFileToken" xml:space="preserve">
     <value>برای درج نشانه فایل ورودی یا خروجی راست‌کلیک کنید.</value>
   </data>
   <data name="TaskSettingsWindow_RunAnExternalProgramAsPartOfACaptureWorkflow" xml:space="preserve">
-    <value>اجرای یک برنامه خارجی به‌عنوان بخشی از روند ثبت.</value>
+    <value>اجرای برنامه‌ای دیگر در جریان تصویربرداری.</value>
   </data>
   <data name="TaskSettingsWindow_Save" xml:space="preserve">
     <value>ذخیره</value>
@@ -3090,13 +3090,13 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>ضبط‌کننده صفحه</value>
   </data>
   <data name="TaskSettingsWindow_ScreenRecordingFPS" xml:space="preserve">
-    <value>FPS ضبط صفحه:</value>
+    <value>نرخ فریم ضبط صفحه (فریم بر ثانیه):</value>
   </data>
   <data name="TaskSettingsWindow_ScreenRecordingOptionsWithEllipsis" xml:space="preserve">
     <value>گزینه‌های ضبط صفحه...</value>
   </data>
   <data name="TaskSettingsWindow_ScreenshotDelaySeconds" xml:space="preserve">
-    <value>تأخیر تصویر صفحه (ثانیه):</value>
+    <value>تأخیر تصویربرداری (ثانیه):</value>
   </data>
   <data name="TaskSettingsWindow_Screenshots" xml:space="preserve">
     <value>تصاویر صفحه</value>
@@ -3126,16 +3126,16 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>نمایش نشانه تقاطع مرکزی</value>
   </data>
   <data name="TaskSettingsWindow_ShowCursorInRecording" xml:space="preserve">
-    <value>نمایش مکان‌نما در ضبط</value>
+    <value>نمایش نشانگر هنگام ضبط</value>
   </data>
   <data name="TaskSettingsWindow_ShowCursorInScreenshots" xml:space="preserve">
-    <value>نمایش مکان‌نما در تصاویر صفحه</value>
+    <value>نمایش نشانگر در تصاویر صفحه</value>
   </data>
   <data name="TaskSettingsWindow_ShowExitConfirmation" xml:space="preserve">
     <value>نمایش تأیید خروج</value>
   </data>
   <data name="TaskSettingsWindow_ShowImageEffectsWindowAfterCapture" xml:space="preserve">
-    <value>نمایش پنجره جلوه‌های تصویر پس از ثبت</value>
+    <value>نمایش پنجره جلوه‌های تصویر پس از تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_ShowInsertImageDialog" xml:space="preserve">
     <value>نمایش پنجره درج تصویر</value>
@@ -3144,7 +3144,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>نمایش ذره‌بین</value>
   </data>
   <data name="TaskSettingsWindow_ShowMagnifierNearCursor" xml:space="preserve">
-    <value>نمایش ذره‌بین نزدیک مکان‌نما</value>
+    <value>نمایش ذره‌بین نزدیک نشانگر</value>
   </data>
   <data name="TaskSettingsWindow_ShowNotifications" xml:space="preserve">
     <value>نمایش اعلان‌ها</value>
@@ -3153,7 +3153,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>نمایش اطلاعات موقعیت و اندازه</value>
   </data>
   <data name="TaskSettingsWindow_ShowRecordingButtonLabels" xml:space="preserve">
-    <value>نمایش برچسب‌های دکمه ضبط</value>
+    <value>نمایش برچسب دکمه‌های نوار ابزار ضبط</value>
   </data>
   <data name="TaskSettingsWindow_ShowRecordingTimer" xml:space="preserve">
     <value>نمایش زمان‌سنج ضبط</value>
@@ -3225,7 +3225,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>ابزارها</value>
   </data>
   <data name="TaskSettingsWindow_URLReplacement" xml:space="preserve">
-    <value>جایگزینی URL</value>
+    <value>جایگزینی نشانی</value>
   </data>
   <data name="TaskSettingsWindow_Update" xml:space="preserve">
     <value>به‌روزرسانی</value>
@@ -3249,13 +3249,13 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>فیلترهای بارگذار</value>
   </data>
   <data name="TaskSettingsWindow_UseAfterCaptureTasksDuringFileUpload" xml:space="preserve">
-    <value>استفاده از وظایف پس از ثبت هنگام بارگذاری فایل</value>
+    <value>استفاده از وظایف پس از تصویربرداری هنگام بارگذاری فایل</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomActionCompletedSound" xml:space="preserve">
     <value>استفاده از صدای سفارشی تکمیل کنش</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomCaptureSound" xml:space="preserve">
-    <value>استفاده از صدای ثبت سفارشی</value>
+    <value>استفاده از صدای سفارشی برای تصویربرداری</value>
   </data>
   <data name="TaskSettingsWindow_UseCustomErrorSound" xml:space="preserve">
     <value>استفاده از صدای خطای سفارشی</value>
@@ -3318,7 +3318,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>عرض:</value>
   </data>
   <data name="TaskSettingsWindow_WindowCapture" xml:space="preserve">
-    <value>ثبت پنجره:</value>
+    <value>تصویربرداری از پنجره:</value>
   </data>
   <data name="TaskSettingsWindow_WindowTitle" xml:space="preserve">
     <value>عنوان پنجره:</value>
@@ -3333,28 +3333,28 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>بله</value>
   </data>
   <data name="TaskSettingsWindow_YouCanEnableOrDisableActionsFromAfterCaptureTasksPerformActions" xml:space="preserve">
-    <value>می‌توانید کنش‌ها را از وظایف پس از ثبت ← انجام کنش‌ها فعال یا غیرفعال کنید.</value>
+    <value>برای فعال یا غیرفعال کردن کنش‌ها، به «وظایف پس از تصویربرداری ← اجرای کنش‌ها» بروید.</value>
   </data>
   <data name="TaskSettingsWindow_YouCanEnableOrDisableImageEffectsFromAfterCaptureTasksAddImageEffects" xml:space="preserve">
-    <value>می‌توانید جلوه‌های تصویر را از وظایف پس از ثبت ← افزودن جلوه‌های تصویر فعال یا غیرفعال کنید.</value>
+    <value>برای فعال یا غیرفعال کردن جلوه‌های تصویر، به «وظایف پس از تصویربرداری ← افزودن جلوه‌های تصویر» بروید.</value>
   </data>
   <data name="TaskSettingsWindow_ZoomToFitOnOpen" xml:space="preserve">
     <value>جا دادن در پنجره هنگام باز کردن</value>
   </data>
   <data name="ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled" xml:space="preserve">
-    <value>This feature will not work when "Disableبارگذاری" option is enabled!</value>
+    <value>وقتی گزینه «DisableUpload» فعال است، این قابلیت کار نمی‌کند.</value>
   </data>
   <data name="ThumbnailItemViewModel_UntitledTask" xml:space="preserve">
     <value>وظیفه بدون عنوان</value>
   </data>
   <data name="URLUploadWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="URLUploadWindow_Heading" xml:space="preserve">
     <value>بارگذاری نشانی</value>
   </data>
   <data name="URLUploadWindow_Prompt" xml:space="preserve">
-    <value>نشانی برای دانلود و بارگذاری</value>
+    <value>نشانی برای بارگیری و بارگذاری</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
     <value>ShareX - بارگذاری نشانی</value>
@@ -3369,35 +3369,35 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>یک نشانی معتبر HTTP،‏ HTTPS یا FTP وارد کنید.</value>
   </data>
   <data name="UnableToFindAWindowWithSpecifiedWindowTitle" xml:space="preserve">
-    <value>Unable to find a پنجره with specified پنجره title.</value>
+    <value>پنجره‌ای با عنوان مشخص‌شده پیدا نشد.</value>
   </data>
   <data name="UploadInfoManager_ShowErrors_Upload_errors" xml:space="preserve">
-    <value>آپلود خطاها</value>
+    <value>خطاهای بارگذاری</value>
   </data>
   <data name="UploadManager_DownloadAndUploadFile_Download_failed" xml:space="preserve">
-    <value>دانلود با مشکل مواجه شد:
+    <value>بارگیری ناموفق بود:
 {0}</value>
   </data>
   <data name="UploadManager_UploadFile_File_upload" xml:space="preserve">
-    <value>آپلود فایل</value>
+    <value>بارگذاری فایل</value>
   </data>
   <data name="UploadManager_UploadFolder_Folder_upload" xml:space="preserve">
-    <value>آپلود فولدر</value>
+    <value>بارگذاری پوشه</value>
   </data>
   <data name="UploadTask_CreateShareURLTask_Share_URL___0__" xml:space="preserve">
-    <value>اشتراک گذاری آدرس ({0})</value>
+    <value>اشتراک‌گذاری نشانی ({0})</value>
   </data>
   <data name="UploadTask_CreateURLShortenerTask_Shorten_URL___0__" xml:space="preserve">
-    <value>کوتاه کردن آدرس ({0})</value>
+    <value>کوتاه کردن نشانی ({0})</value>
   </data>
   <data name="UploadTask_DoAfterCaptureJobs_Choose_a_folder_to_save" xml:space="preserve">
-    <value>یک فولدر برای ذخیره کردن انتخاب کنید</value>
+    <value>پوشه‌ای برای ذخیره انتخاب کنید</value>
   </data>
   <data name="UploadTask_DoUploadJob_Uploading" xml:space="preserve">
-    <value>در حال آپلود کردن</value>
+    <value>در حال بارگذاری</value>
   </data>
   <data name="UploadTask_DownloadAndUpload_Downloading" xml:space="preserve">
-    <value>در حال دانلود</value>
+    <value>در حال بارگیری</value>
   </data>
   <data name="UploadTask_OnUploadCompleted_Done" xml:space="preserve">
     <value>انجام شد</value>
@@ -3415,7 +3415,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>در حال توقف</value>
   </data>
   <data name="UploadTask_ThreadDoWork_URL_is_empty_" xml:space="preserve">
-    <value>آدرس خالی است.</value>
+    <value>نشانی خالی است.</value>
   </data>
   <data name="WorkerTask_AllFilesFilter" xml:space="preserve">
     <value>همه پرونده‌ها (*.*)</value>
@@ -3424,20 +3424,20 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>خطای {0}</value>
   </data>
   <data name="WorkerTask_GetInvalidConfigResult__0__configuration_is_invalid_or_missing__Please_check__Destination_settings__window_to_configure_it_" xml:space="preserve">
-    <value>{0} configuration is invalid or missing. Please check "Destination تنظیمات" پنجره to configure it.</value>
+    <value>تنظیمات {0} نامعتبر است یا وجود ندارد. برای پیکربندی آن، پنجره «تنظیمات مقصد» را باز کنید.</value>
   </data>
   <data name="WouldYouLikeToEnableImageEffects" xml:space="preserve">
-    <value>Would you like to enable تصویر effects?
+    <value>جلوه‌های تصویر فعال شوند؟
 
-You can later disable it from "After ضبط tasks" منو.</value>
+بعداً می‌توانید این گزینه را از منوی «وظایف پس از تصویربرداری» غیرفعال کنید.</value>
   </data>
   <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
-    <value>Would you like to retry کلیپ‌بورد بارگذاری?</value>
+    <value>برای بارگذاری محتوای کلیپ‌بورد دوباره تلاش شود؟</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
-    <value>Your anti-virus software or the controlled پوشه access feature in پنجرهs could be blocking ShareX.</value>
+    <value>ممکن است آنتی‌ویروس یا قابلیت «دسترسی کنترل‌شده به پوشه‌ها» در ویندوز مانع اجرای ShareX شده باشد.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
-    <value>Your system admin disabled the بارگذاری feature.</value>
+    <value>مدیر سیستم بارگذاری را غیرفعال کرده است.</value>
   </data>
 </root>

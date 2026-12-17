@@ -127,7 +127,7 @@
     <value>همه نوع‌ها</value>
   </data>
   <data name="HistoryWindows_Analyze_image" xml:space="preserve">
-    <value>تحلیل تصویر</value>
+    <value>تحلیل تصویر...</value>
   </data>
   <data name="HistoryWindows_Bottom" xml:space="preserve">
     <value>پایین</value>
@@ -157,7 +157,7 @@
     <value>حذف از تاریخچه...</value>
   </data>
   <data name="HistoryWindows_Deletion_URL" xml:space="preserve">
-    <value>URL حذف</value>
+    <value>نشانی حذف</value>
   </data>
   <data name="HistoryWindows_Done" xml:space="preserve">
     <value>انجام شد</value>
@@ -169,7 +169,7 @@
     <value>ویرایش مورد تاریخچه</value>
   </data>
   <data name="HistoryWindows_Edit_image" xml:space="preserve">
-    <value>ویرایش تصویر</value>
+    <value>ویرایش تصویر...</value>
   </data>
   <data name="HistoryWindows_Edit_item" xml:space="preserve">
     <value>ویرایش مورد...</value>
@@ -241,7 +241,7 @@
     <value>میزبان</value>
   </data>
   <data name="HistoryWindows_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="HistoryWindows_Image_history_settings" xml:space="preserve">
     <value>تنظیمات تاریخچه تصاویر</value>
@@ -280,7 +280,7 @@
     <value>پیش‌نمایش تصویر موجود نیست</value>
   </data>
   <data name="HistoryWindows_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="HistoryWindows_OK" xml:space="preserve">
     <value>تأیید</value>
@@ -298,10 +298,10 @@
     <value>باز کردن تصویر</value>
   </data>
   <data name="HistoryWindows_Pin_to_screen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="HistoryWindows_Remember_search_text" xml:space="preserve">
-    <value>به‌خاطر سپردن متن جستجو</value>
+    <value>به‌خاطر سپردن متن جست‌وجو</value>
   </data>
   <data name="HistoryWindows_Remember_window_size_and_position" xml:space="preserve">
     <value>به‌خاطر سپردن اندازه و موقعیت پنجره</value>
@@ -316,7 +316,7 @@
     <value>ذخیره</value>
   </data>
   <data name="HistoryWindows_Search_file_names_and_tags" xml:space="preserve">
-    <value>جستجو در نام فایل‌ها و برچسب‌ها</value>
+    <value>جست‌وجو در نام فایل‌ها و برچسب‌ها</value>
   </data>
   <data name="HistoryWindows_Select_an_item_to_preview" xml:space="preserve">
     <value>یک مورد را برای پیش‌نمایش انتخاب کنید</value>
@@ -331,10 +331,10 @@
     <value>ShareX - تاریخچه تصاویر</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
-    <value>URL کوتاه‌شده</value>
+    <value>نشانی کوتاه‌شده</value>
   </data>
   <data name="HistoryWindows_Show_image_files_only" xml:space="preserve">
-    <value>فقط فایل‌های تصویری و ویدیویی نمایش داده شوند</value>
+    <value>فقط فایل‌های تصویری و ویدئویی نمایش داده شوند</value>
   </data>
   <data name="HistoryWindows_Show_image_preview" xml:space="preserve">
     <value>نمایش پیش‌نمایش تصویر</value>
@@ -352,7 +352,7 @@
     <value>متن</value>
   </data>
   <data name="HistoryWindows_Thumbnail_URL" xml:space="preserve">
-    <value>بندانگشتی URL</value>
+    <value>نشانی تصویر بندانگشتی</value>
   </data>
   <data name="HistoryWindows_Thumbnail_header" xml:space="preserve">
     <value>سرصفحه تصویر بندانگشتی</value>
@@ -379,10 +379,10 @@
     <value>نوع</value>
   </data>
   <data name="HistoryWindows_URL" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="HistoryWindows_Upload_file" xml:space="preserve">
-    <value>آپلود فایل</value>
+    <value>بارگذاری فایل</value>
   </data>
   <data name="ImageHistoryWindow_CalculatingStatistics" xml:space="preserve">
     <value>در حال محاسبه آمار...</value>
@@ -513,7 +513,7 @@
     <value>طولانی‌ترین {0} تا {1}</value>
   </data>
   <data name="StatsWindow_LongestYet" xml:space="preserve">
-    <value>طولانی‌ترین تا کنون</value>
+    <value>طولانی‌ترین دوره تاکنون</value>
   </data>
   <data name="StatsWindow_More" xml:space="preserve">
     <value>بیشتر</value>
@@ -528,7 +528,7 @@
     <value>هنوز داده‌ای نیست</value>
   </data>
   <data name="StatsWindow_NoHistory" xml:space="preserve">
-    <value>هنوز چیزی برای شمارش نیست. عکس‌ها، ضبط‌ها و آپلودها پس از ذخیره در تاریخچه اینجا نمایش داده می‌شوند.</value>
+    <value>هنوز آماری در دسترس نیست. پس از ذخیره تصاویر، ضبط‌ها و بارگذاری‌ها در تاریخچه، آمارشان اینجا نمایش داده می‌شود.</value>
   </data>
   <data name="StatsWindow_NoneInPrevious7Days" xml:space="preserve">
     <value>در هفت روز قبل از آن هیچ</value>
@@ -564,7 +564,7 @@
     <value>اشتراک‌گذاری</value>
   </data>
   <data name="StatsWindow_ShareToolTip" xml:space="preserve">
-    <value>از این آمار تصویری بگیرید و وظایف پس از ضبط را روی آن اجرا کنید.</value>
+    <value>از این آمار تصویری بگیرید و وظایف پس از تصویربرداری را روی آن اجرا کنید.</value>
   </data>
   <data name="StatsWindow_Stats" xml:space="preserve">
     <value>آمار</value>
@@ -582,7 +582,7 @@
     <value>امروز</value>
   </data>
   <data name="StatsWindow_TopApps" xml:space="preserve">
-    <value>برنامه‌هایی که بیشتر ضبط شده‌اند</value>
+    <value>برنامه‌هایی با بیشترین تعداد تصویربرداری</value>
   </data>
   <data name="StatsWindow_Total" xml:space="preserve">
     <value>مجموع</value>

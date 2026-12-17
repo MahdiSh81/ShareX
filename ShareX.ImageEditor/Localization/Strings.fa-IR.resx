@@ -19,7 +19,7 @@
     <value>تنظیم خودکار اندازه بر اساس متن</value>
   </data>
   <data name="AnnotationToolbar_Blur" xml:space="preserve">
-    <value>محو</value>
+    <value>تاری</value>
   </data>
   <data name="AnnotationToolbar_Bluramount" xml:space="preserve">
     <value>مقدار تاری</value>
@@ -125,7 +125,7 @@
   </data>
   <data name="AnnotationToolbar_ToggleshadowShadowoptionsRightclick" xml:space="preserve">
     <value>تغییر حالت سایه
-گزینه‌های سایه (کلیک راست)</value>
+گزینه‌های سایه (راست‌کلیک)</value>
   </data>
   <data name="AnnotationToolbar_Toggletail" xml:space="preserve">
     <value>تغییر حالت دنباله</value>
@@ -298,7 +298,7 @@
     <value>اعمال</value>
   </data>
   <data name="EditorView_CanvasSizeCancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="EditorView_CanvasSizeFillColor" xml:space="preserve">
     <value>رنگ پرکردن ناحیه افزوده‌شده</value>
@@ -358,10 +358,10 @@
     <value>حاشیه</value>
   </data>
   <data name="EditorView_NewFromScreenshotFullScreen" xml:space="preserve">
-    <value>جدید از عکس صفحه (تمام صفحه)</value>
+    <value>ایجاد تصویر از کل صفحه</value>
   </data>
   <data name="EditorView_NewFromScreenshotRegionEllipsis" xml:space="preserve">
-    <value>جدید از عکس صفحه (ناحیه)...</value>
+    <value>ایجاد تصویر از ناحیه انتخابی...</value>
   </data>
   <data name="EditorView_OpenImage" xml:space="preserve">
     <value>باز کردن تصویر</value>
@@ -421,7 +421,7 @@
     <value>بارگذاری تصویر (Ctrl+U)</value>
   </data>
   <data name="EditorView_UrlDoesNotPointToValidImage" xml:space="preserve">
-    <value>نشانی URL به تصویر معتبری اشاره نمی‌کند.</value>
+    <value>این نشانی به تصویر معتبری اشاره نمی‌کند.</value>
   </data>
   <data name="EditorView_ZoomCtrlWheel" xml:space="preserve">
     <value>بزرگ‌نمایی (Ctrl + چرخ)</value>
@@ -484,7 +484,7 @@
     <value>نقشه فنی</value>
   </data>
   <data name="EffectBrowserPanel_Effect_blur" xml:space="preserve">
-    <value>محو</value>
+    <value>تاری</value>
   </data>
   <data name="EffectBrowserPanel_Effect_border" xml:space="preserve">
     <value>کادر</value>
@@ -619,7 +619,7 @@
     <value>شطرنجی</value>
   </data>
   <data name="EffectBrowserPanel_Effect_draw_image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="EffectBrowserPanel_Effect_draw_line" xml:space="preserve">
     <value>خط</value>
@@ -1135,19 +1135,19 @@
     <value>موارد دلخواه</value>
   </data>
   <data name="EffectBrowserPanel_FavoritesHint" xml:space="preserve">
-    <value>برای افزودن یا حذف یک جلوه از موارد دلخواه، روی آن کلیک راست کنید.</value>
+    <value>برای افزودن یا حذف یک جلوه از موارد دلخواه، روی آن راست‌کلیک کنید.</value>
   </data>
   <data name="EffectBrowserPanel_Recent" xml:space="preserve">
     <value>اخیر</value>
   </data>
   <data name="EffectBrowserPanel_RecentHint" xml:space="preserve">
-    <value>برای حذف یک جلوه از موارد اخیر، روی آن کلیک راست کنید.</value>
+    <value>برای حذف یک جلوه از موارد اخیر، روی آن راست‌کلیک کنید.</value>
   </data>
   <data name="EffectBrowserPanel_SearchCount" xml:space="preserve">
-    <value>جستجوی جلوه‌های تصویر... ({0})</value>
+    <value>جست‌وجوی جلوه‌های تصویر... ({0})</value>
   </data>
   <data name="EffectBrowserPanel_SearchimageeffectsEllipsis" xml:space="preserve">
-    <value>جستجوی جلوه‌های تصویر...</value>
+    <value>جست‌وجوی جلوه‌های تصویر...</value>
   </data>
   <data name="EmojiPickerDialogView_BrowseEmojis" xml:space="preserve">
     <value>مرور ایموجی‌ها</value>
@@ -1162,16 +1162,16 @@
     <value>در حال بارگذاری ایموجی‌ها...</value>
   </data>
   <data name="EmojiPickerDialogView_NoMatches" xml:space="preserve">
-    <value>هیچ ایموجی‌ای با این جستجو مطابقت ندارد.</value>
+    <value>هیچ ایموجی‌ای با این جست‌وجو مطابقت ندارد.</value>
   </data>
   <data name="EmojiPickerDialogView_PreviewsLoading" xml:space="preserve">
-    <value>انتخابگر آماده است. پیش‌نمایش ایموجی‌ها در پس‌زمینه بارگذاری می‌شود.</value>
+    <value>انتخاب‌گر آماده است. پیش‌نمایش ایموجی‌ها در پس‌زمینه بارگذاری می‌شود.</value>
   </data>
   <data name="EmojiPickerDialogView_SearchEmojisCount" xml:space="preserve">
-    <value>جستجوی ایموجی... ({0})</value>
+    <value>جست‌وجوی ایموجی... ({0})</value>
   </data>
   <data name="EmojiPickerDialogView_SearchResults" xml:space="preserve">
-    <value>نتایج جستجو • {0} مورد</value>
+    <value>نتایج جست‌وجو • {0} مورد</value>
   </data>
   <data name="EmojiPickerDialogView_TryDifferentKeyword" xml:space="preserve">
     <value>کلیدواژه دیگری را امتحان کنید.</value>
@@ -1180,7 +1180,7 @@
     <value>هیچ قلم منطبقی یافت نشد</value>
   </data>
   <data name="FontFamilyPickerDropdown_SearchfontsEllipsis" xml:space="preserve">
-    <value>جستجوی قلم‌ها...</value>
+    <value>جست‌وجوی قلم‌ها...</value>
   </data>
   <data name="InsertImageDialogView_Below" xml:space="preserve">
     <value>درج تصویر در پایین</value>
@@ -1297,7 +1297,7 @@
     <value>تصویری وجود ندارد</value>
   </data>
   <data name="MainViewModel_RunAfterCaptureTasksEnter" xml:space="preserve">
-    <value>اجرای کارهای پس از ثبت (Enter)</value>
+    <value>اجرای وظایف پس از تصویربرداری (Enter)</value>
   </data>
   <data name="MainViewModel_ShowToolbars" xml:space="preserve">
     <value>نمایش نوارهای ابزار</value>
@@ -1466,7 +1466,7 @@
   </data>
   <data name="ToolbarCustomizationItemViewModel_FavoriteImageEffectsRightClick" xml:space="preserve">
     <value>{0}
-جلوه‌های تصویر دلخواه (کلیک راست)</value>
+جلوه‌های تصویر دلخواه (راست‌کلیک)</value>
   </data>
   <data name="ToolbarCustomizationItemViewModel_File" xml:space="preserve">
     <value>فایل</value>

@@ -59,10 +59,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="GradientOptionsPanel_Add_stop" xml:space="preserve">
-    <value>افزودن... توقف</value>
+    <value>افزودن نقطه رنگ</value>
   </data>
   <data name="GradientOptionsPanel_Color_stops" xml:space="preserve">
-    <value>توقف‌های رنگ</value>
+    <value>نقاط رنگی گرادیان</value>
   </data>
   <data name="GradientOptionsPanel_Direction" xml:space="preserve">
     <value>جهت</value>
@@ -95,7 +95,7 @@
     <value>چپ</value>
   </data>
   <data name="ImageEffectEnum_AnchorStyles_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="ImageEffectEnum_AnchorStyles_Right" xml:space="preserve">
     <value>راست</value>
@@ -113,7 +113,7 @@
     <value>اندازه مطلق</value>
   </data>
   <data name="ImageEffectEnum_CanvasMarginMode_PercentageOfCanvas" xml:space="preserve">
-    <value>درصد بوم</value>
+    <value>درصدی از اندازه بوم</value>
   </data>
   <data name="ImageEffectEnum_CompositingMode_SourceCopy" xml:space="preserve">
     <value>کپی منبع</value>
@@ -170,10 +170,10 @@
     <value>اندازه مطلق</value>
   </data>
   <data name="ImageEffectEnum_DrawImageSizeMode_DontResize" xml:space="preserve">
-    <value>تغییر اندازه نده</value>
+    <value>بدون تغییر اندازه</value>
   </data>
   <data name="ImageEffectEnum_DrawImageSizeMode_PercentageOfCanvas" xml:space="preserve">
-    <value>درصد بوم</value>
+    <value>درصدی از اندازه بوم</value>
   </data>
   <data name="ImageEffectEnum_DrawImageSizeMode_PercentageOfWatermark" xml:space="preserve">
     <value>درصدی از واترمارک</value>
@@ -206,7 +206,7 @@
     <value>وارونه‌سازی عمودی</value>
   </data>
   <data name="ImageEffectEnum_ImageRotateFlipType_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="ImageEffectEnum_ImageRotateFlipType_Rotate180" xml:space="preserve">
     <value>۱۸۰ درجه بچرخان</value>
@@ -302,10 +302,10 @@
     <value>عرض</value>
   </data>
   <data name="ImageEffectOptionsPanel_X_short" xml:space="preserve">
-    <value>X:</value>
+    <value>X</value>
   </data>
   <data name="ImageEffectOptionsPanel_Y_short" xml:space="preserve">
-    <value>Y:</value>
+    <value>Y</value>
   </data>
   <data name="ImageEffectPackagerWindow_Already_exists" xml:space="preserve">
     <value>در این مسیر بسته‌ای وجود دارد. برای جایگزینی آن، بازنویسی را فعال کنید.</value>
@@ -375,16 +375,16 @@
 مثال: مقدار 1.5 رنگ پیکسل را 50٪ افزایش می‌دهد</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawImage_AutoHide" xml:space="preserve">
-    <value>اگر واترمارک تصویری از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
+    <value>اگر واترمارک تصویری از تصویر اصلی بزرگ‌تر است، رسم نشود.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawImage_SizeMode" xml:space="preserve">
     <value>نحوه تغییر اندازه واترمارک تصویری در صورت نیاز.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawTextEx_AutoHide" xml:space="preserve">
-    <value>اگر متن از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
+    <value>اگر متن از تصویر اصلی بزرگ‌تر است، رسم نشود.</value>
   </data>
   <data name="ImageEffectPropertyDescription_DrawText_AutoHide" xml:space="preserve">
-    <value>اگر واترمارک متنی از تصویر منبع بزرگ‌تر باشد، آن را رسم نکن.</value>
+    <value>اگر واترمارک متنی از تصویر اصلی بزرگ‌تر است، رسم نشود.</value>
   </data>
   <data name="ImageEffectPropertyDescription_Gamma_Value" xml:space="preserve">
     <value>حداقل 0.1، حداکثر 5.0</value>
@@ -483,7 +483,7 @@
     <value>پس‌زمینه</value>
   </data>
   <data name="ImageEffectProperty_BackgroundColor" xml:space="preserve">
-    <value>رنگ پس زمینه</value>
+    <value>رنگ پس‌زمینه</value>
   </data>
   <data name="ImageEffectProperty_Bb" xml:space="preserve">
     <value>Bb</value>
@@ -528,7 +528,7 @@
     <value>لبه‌های منحنی</value>
   </data>
   <data name="ImageEffectProperty_DarkColor" xml:space="preserve">
-    <value>Dark رنگ</value>
+    <value>رنگ تیره</value>
   </data>
   <data name="ImageEffectProperty_Darkness" xml:space="preserve">
     <value>تیرگی</value>
@@ -555,7 +555,7 @@
     <value>ضریب</value>
   </data>
   <data name="ImageEffectProperty_Font" xml:space="preserve">
-    <value>فونت:</value>
+    <value>قلم</value>
   </data>
   <data name="ImageEffectProperty_Ga" xml:space="preserve">
     <value>Ga</value>
@@ -588,22 +588,22 @@
     <value>افقی</value>
   </data>
   <data name="ImageEffectProperty_ImageCount" xml:space="preserve">
-    <value>عکس تعداد</value>
+    <value>تعداد تصاویر</value>
   </data>
   <data name="ImageEffectProperty_ImageFilePath" xml:space="preserve">
-    <value>عکس (فایل) مسیر</value>
+    <value>مسیر فایل تصویر</value>
   </data>
   <data name="ImageEffectProperty_ImageFolder" xml:space="preserve">
-    <value>عکس پوشه</value>
+    <value>پوشه تصاویر</value>
   </data>
   <data name="ImageEffectProperty_ImageLocation" xml:space="preserve">
     <value>موقعیت تصویر</value>
   </data>
   <data name="ImageEffectProperty_InterpolationMode" xml:space="preserve">
-    <value>حالت درون‌یابی:</value>
+    <value>حالت درون‌یابی</value>
   </data>
   <data name="ImageEffectProperty_LightColor" xml:space="preserve">
-    <value>Light رنگ</value>
+    <value>رنگ روشن</value>
   </data>
   <data name="ImageEffectProperty_Margin" xml:space="preserve">
     <value>حاشیه</value>
@@ -699,7 +699,7 @@
     <value>شعاع</value>
   </data>
   <data name="ImageEffectProperty_RandomAngle" xml:space="preserve">
-    <value>تصادفی زاویه</value>
+    <value>زاویه تصادفی</value>
   </data>
   <data name="ImageEffectProperty_RandomAngleMax" xml:space="preserve">
     <value>بیشینه زاویه تصادفی</value>
@@ -708,7 +708,7 @@
     <value>کمینه زاویه تصادفی</value>
   </data>
   <data name="ImageEffectProperty_RandomOpacity" xml:space="preserve">
-    <value>تصادفی کدری</value>
+    <value>کدری تصادفی</value>
   </data>
   <data name="ImageEffectProperty_RandomOpacityMax" xml:space="preserve">
     <value>بیشینه کدری تصادفی</value>
@@ -717,7 +717,7 @@
     <value>کمینه کدری تصادفی</value>
   </data>
   <data name="ImageEffectProperty_RandomSize" xml:space="preserve">
-    <value>تصادفی سایز:</value>
+    <value>اندازه تصادفی</value>
   </data>
   <data name="ImageEffectProperty_RandomSizeMax" xml:space="preserve">
     <value>بیشینه اندازه تصادفی</value>
@@ -753,7 +753,7 @@
     <value>سایه گرادیان</value>
   </data>
   <data name="ImageEffectProperty_ShadowOffset" xml:space="preserve">
-    <value>فاصله سایه:</value>
+    <value>فاصله سایه</value>
   </data>
   <data name="ImageEffectProperty_ShadowUseGradient" xml:space="preserve">
     <value>استفاده از گرادیان برای سایه</value>
@@ -762,7 +762,7 @@
     <value>ضلع‌ها</value>
   </data>
   <data name="ImageEffectProperty_Size" xml:space="preserve">
-    <value>سایز:</value>
+    <value>اندازه</value>
   </data>
   <data name="ImageEffectProperty_SizeMode" xml:space="preserve">
     <value>حالت اندازه</value>
@@ -780,7 +780,7 @@
     <value>شدت</value>
   </data>
   <data name="ImageEffectProperty_TargetColor" xml:space="preserve">
-    <value>هدف: رنگ</value>
+    <value>رنگ مقصد</value>
   </data>
   <data name="ImageEffectProperty_Text" xml:space="preserve">
     <value>متن</value>
@@ -789,16 +789,16 @@
     <value>رنگ متن</value>
   </data>
   <data name="ImageEffectProperty_TextFont" xml:space="preserve">
-    <value>متن فونت:</value>
+    <value>قلم متن</value>
   </data>
   <data name="ImageEffectProperty_TextRenderingMode" xml:space="preserve">
     <value>حالت نمایش متن</value>
   </data>
   <data name="ImageEffectProperty_TextShadowColor" xml:space="preserve">
-    <value>متن رنگ سایه</value>
+    <value>رنگ سایه متن</value>
   </data>
   <data name="ImageEffectProperty_TextShadowOffset" xml:space="preserve">
-    <value>متن فاصله سایه:</value>
+    <value>فاصله سایه متن</value>
   </data>
   <data name="ImageEffectProperty_Threshold" xml:space="preserve">
     <value>آستانه</value>
@@ -858,13 +858,13 @@
     <value>آلفا</value>
   </data>
   <data name="ImageEffect_AutoCrop" xml:space="preserve">
-    <value>خودکار برش</value>
+    <value>برش خودکار</value>
   </data>
   <data name="ImageEffect_BlackWhite" xml:space="preserve">
     <value>سیاه و سفید</value>
   </data>
   <data name="ImageEffect_Blur" xml:space="preserve">
-    <value>محو</value>
+    <value>تاری</value>
   </data>
   <data name="ImageEffect_Brightness" xml:space="preserve">
     <value>روشنایی</value>
@@ -897,7 +897,7 @@
     <value>شطرنجی</value>
   </data>
   <data name="ImageEffect_DrawImage" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="ImageEffect_DrawParticles" xml:space="preserve">
     <value>ذرات</value>
@@ -1023,7 +1023,7 @@
     <value>افزودن جلوه</value>
   </data>
   <data name="ImageEffectsWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="ImageEffectsWindow_Clear_confirmation" xml:space="preserve">
     <value>همه جلوه‌های پیش‌تنظیم انتخاب‌شده پاک شوند؟</value>
@@ -1068,7 +1068,7 @@
     <value>جدید پیش‌تنظیم</value>
   </data>
   <data name="ImageEffectsWindow_Open_image" xml:space="preserve">
-    <value>باز کردن تصویر</value>
+    <value>باز کردن تصویر...</value>
   </data>
   <data name="ImageEffectsWindow_Package_preset" xml:space="preserve">
     <value>بسته‌بندی پیش‌تنظیم...</value>
@@ -1080,7 +1080,7 @@
     <value>پیش‌تنظیم‌ها</value>
   </data>
   <data name="ImageEffectsWindow_Preview_name" xml:space="preserve">
-    <value>افکت های تصویر پیش‌نمایش...</value>
+    <value>پیش‌نمایش جلوه‌های تصویر</value>
   </data>
   <data name="ImageEffectsWindow_Refresh_preview" xml:space="preserve">
     <value>تازه‌سازی پیش‌نمایش...</value>
@@ -1104,6 +1104,6 @@
     <value>پیش‌تنظیم بی‌نام</value>
   </data>
   <data name="ImageEffectsWindow_Upload_image" xml:space="preserve">
-    <value>بارگذاری عکس</value>
+    <value>بارگذاری تصویر</value>
   </data>
 </root>
