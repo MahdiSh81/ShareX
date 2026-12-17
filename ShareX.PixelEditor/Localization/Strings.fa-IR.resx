@@ -193,7 +193,7 @@
     <value>خروج</value>
   </data>
   <data name="Command_Export" xml:space="preserve">
-    <value>خروجی گرفتن از تنظیمات برنامه...</value>
+    <value>برون‌بری...</value>
   </data>
   <data name="Command_ExportSheet" xml:space="preserve">
     <value>برون‌بری شیت اسپرایت...</value>
@@ -724,7 +724,7 @@
     <value>فلوید–استاینبرگ</value>
   </data>
   <data name="Dither_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="Dither_Ordered" xml:space="preserve">
     <value>مرتب</value>
@@ -766,7 +766,7 @@
     <value>{0} فایل</value>
   </data>
   <data name="Export_Format" xml:space="preserve">
-    <value>فرمت</value>
+    <value>قالب</value>
   </data>
   <data name="Export_Frames" xml:space="preserve">
     <value>فریم‌ها</value>
@@ -1048,7 +1048,7 @@
     <value>قلم‌موها</value>
   </data>
   <data name="Options_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="Options_ClearCustomBrush" xml:space="preserve">
     <value>بازنشانی قلم‌مو</value>
@@ -1105,7 +1105,7 @@
     <value>پیکسل دقیق</value>
   </data>
   <data name="Options_PixelPerfect_Tip" xml:space="preserve">
-    <value>پیکسل‌های گوشه اضافی خط‌های دستی کشیده‌شده با قلم‌موی ۱ پیکسلی را حذف می‌کند</value>
+    <value>پیکسل‌های اضافی گوشه‌ها را از خطوطی که با قلم‌موی یک‌پیکسلی به‌صورت آزاد کشیده‌اید حذف می‌کند</value>
   </data>
   <data name="Options_Radial" xml:space="preserve">
     <value>گرادیان شعاعی</value>
@@ -1138,7 +1138,7 @@
     <value>کلیک روشن و راست‌کلیک تیره می‌کند، مطابق پالت</value>
   </data>
   <data name="Options_Size" xml:space="preserve">
-    <value>سایز:</value>
+    <value>اندازه</value>
   </data>
   <data name="Options_SliceHint" xml:space="preserve">
     <value>برای ساخت برش بکشید. برای انتخاب روی برش کلیک و برای تغییر نام دوبار کلیک کنید.</value>
@@ -1435,7 +1435,7 @@
     <value>خط راست از آخرین نقطه (مداد)</value>
   </data>
   <data name="Shortcuts_Tools" xml:space="preserve">
-    <value>ابزار</value>
+    <value>ابزارها</value>
   </data>
   <data name="Shortcuts_Wheel" xml:space="preserve">
     <value>چرخ ماوس</value>
@@ -1576,7 +1576,7 @@
     <value>پررنگ</value>
   </data>
   <data name="Text_Font" xml:space="preserve">
-    <value>فونت:</value>
+    <value>قلم</value>
   </data>
   <data name="Text_Italic" xml:space="preserve">
     <value>کج</value>
@@ -1699,7 +1699,7 @@
     <value>خط</value>
   </data>
   <data name="Tool_Line_Hint" xml:space="preserve">
-    <value>برای رسم خط بکشید. Shift به زاویه‌های پیکسلی تمیز می‌چسبد</value>
+    <value>برای رسم خط بکشید. با نگه داشتن Shift زاویه خط طوری تنظیم می‌شود که پیکسل‌ها پله‌های منظمی بسازند</value>
   </data>
   <data name="Tool_MagicWand" xml:space="preserve">
     <value>عصای جادویی</value>
@@ -1774,7 +1774,7 @@
     <value>برای بزرگ‌نمایی کلیک و برای کوچک‌نمایی راست‌کلیک یا Alt+کلیک کنید</value>
   </data>
   <data name="Toolbar_BackgroundColor" xml:space="preserve">
-    <value>رنگ پس زمینه</value>
+    <value>رنگ پس‌زمینه</value>
   </data>
   <data name="Toolbar_Collapse" xml:space="preserve">
     <value>جمع کردن به یک ستون</value>

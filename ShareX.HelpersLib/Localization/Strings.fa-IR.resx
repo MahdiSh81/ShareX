@@ -62,94 +62,94 @@
     <value>مسیر فایل</value>
   </data>
   <data name="ActionsCodeMenuEntry_OutputFilePath_File_path_without_extension____Output_file_name_extension_" xml:space="preserve">
-    <value>فایل مسیر with output فایل name extension</value>
+    <value>مسیر فایل با پسوند فایل خروجی</value>
   </data>
   <data name="AfterCaptureTasks_AddImageEffects" xml:space="preserve">
-    <value>اضافه کردن افکت های عکس / واترمارک</value>
+    <value>افزودن جلوه‌های تصویر</value>
   </data>
   <data name="AfterCaptureTasks_AnalyzeImage" xml:space="preserve">
     <value>تحلیل تصویر</value>
   </data>
   <data name="AfterCaptureTasks_AnnotateImage" xml:space="preserve">
-    <value>بازکردن در ویرایشگر عکس</value>
+    <value>باز کردن در ویرایشگر تصویر</value>
   </data>
   <data name="AfterCaptureTasks_BeautifyImage" xml:space="preserve">
     <value>زیباسازی تصویر</value>
   </data>
   <data name="AfterCaptureTasks_CopyFilePathToClipboard" xml:space="preserve">
-    <value>کپی کردن مسیر فایل به کلیپ بورد</value>
+    <value>کپی مسیر فایل در کلیپ‌بورد</value>
   </data>
   <data name="AfterCaptureTasks_CopyFileToClipboard" xml:space="preserve">
-    <value>فایل را به کلیپ بورد کپی کن</value>
+    <value>کپی فایل در کلیپ‌بورد</value>
   </data>
   <data name="AfterCaptureTasks_CopyFolderPathToClipboard" xml:space="preserve">
-    <value>کپی پوشه مسیر to کلیپ‌بورد</value>
+    <value>کپی مسیر پوشه در کلیپ‌بورد</value>
   </data>
   <data name="AfterCaptureTasks_CopyImageToClipboard" xml:space="preserve">
-    <value>عکس را به کلیپ بورد کپی کن</value>
+    <value>کپی تصویر در کلیپ‌بورد</value>
   </data>
   <data name="AfterCaptureTasks_DeleteFile" xml:space="preserve">
-    <value>حذف فایل بصورت محلی</value>
+    <value>حذف فایل از دستگاه</value>
   </data>
   <data name="AfterCaptureTasks_DoOCR" xml:space="preserve">
-    <value>متن را تشخیص بده (OCR)</value>
+    <value>تشخیص متن (OCR)</value>
   </data>
   <data name="AfterCaptureTasks_OpenInPhotoEditor" xml:space="preserve">
-    <value>بازکردن در ویرایشگر عکس</value>
+    <value>باز کردن در ویرایشگر عکس</value>
   </data>
   <data name="AfterCaptureTasks_PerformActions" xml:space="preserve">
-    <value>انجام اعمال</value>
+    <value>اجرای کنش‌ها</value>
   </data>
   <data name="AfterCaptureTasks_PinToScreen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="AfterCaptureTasks_SaveImageToFile" xml:space="preserve">
-    <value>عکس را در فایل ذخیره کن</value>
+    <value>ذخیره تصویر در فایل</value>
   </data>
   <data name="AfterCaptureTasks_SaveImageToFileWithDialog" xml:space="preserve">
-    <value>عکس را در فایل ذخیره کن با عنوان ...</value>
+    <value>ذخیره تصویر با نام...</value>
   </data>
   <data name="AfterCaptureTasks_SaveThumbnailImageToFile" xml:space="preserve">
-    <value>ذخیره بندانگشتی تصویر to فایل</value>
+    <value>ذخیره تصویر بندانگشتی در فایل</value>
   </data>
   <data name="AfterCaptureTasks_ScanQRCode" xml:space="preserve">
     <value>اسکن کد QR</value>
   </data>
   <data name="AfterCaptureTasks_SendImageToPrinter" xml:space="preserve">
-    <value>چاپ عکس</value>
+    <value>چاپ تصویر</value>
   </data>
   <data name="AfterCaptureTasks_ShowAfterCaptureWindow" xml:space="preserve">
-    <value>نشان دادن پنجره "بعد از ضبط"</value>
+    <value>نمایش پنجره «پس از تصویربرداری»</value>
   </data>
   <data name="AfterCaptureTasks_ShowBeforeUploadWindow" xml:space="preserve">
-    <value>نشان دادن پنجره "قبل آپلود"</value>
+    <value>نمایش پنجره «پیش از بارگذاری»</value>
   </data>
   <data name="AfterCaptureTasks_ShowInExplorer" xml:space="preserve">
-    <value>نشان دادن فایل در Explorer</value>
+    <value>نمایش فایل در فایل اکسپلورر</value>
   </data>
   <data name="AfterCaptureTasks_ShowQuickTaskMenu" xml:space="preserve">
     <value>نمایش منوی وظایف سریع</value>
   </data>
   <data name="AfterCaptureTasks_UploadImageToHost" xml:space="preserve">
-    <value>آپلودکردن عکس به هاست</value>
+    <value>بارگذاری تصویر روی میزبان</value>
   </data>
   <data name="AfterUploadTasks_CopyURLToClipboard" xml:space="preserve">
-    <value>کپی کردن آدرس به کلیپ بورد</value>
+    <value>کپی نشانی در کلیپ‌بورد</value>
   </data>
   <data name="AfterUploadTasks_OpenURL" xml:space="preserve">
-    <value>بازکردن آدرس</value>
+    <value>باز کردن نشانی</value>
   </data>
   <data name="AfterUploadTasks_ShareURL" xml:space="preserve">
-    <value>اشتراک گذاری آدرس</value>
+    <value>اشتراک‌گذاری نشانی</value>
   </data>
   <data name="AfterUploadTasks_ShowAfterUploadWindow" xml:space="preserve">
-    <value>نشان دادن پنجره "بعد آپلود"</value>
+    <value>نمایش پنجره «پس از بارگذاری»</value>
   </data>
   <data name="AfterUploadTasks_ShowQRCode" xml:space="preserve">
     <value>نمایش پنجره کد QR</value>
   </data>
   <data name="AfterUploadTasks_UseURLShortener" xml:space="preserve">
-    <value>کوتاه کردن آدرس</value>
+    <value>کوتاه کردن نشانی</value>
   </data>
   <data name="AppVeyorUpdateChecker_Deployment_file_not_found" xml:space="preserve">
     <value>فایل «{0}» پیدا نشد.</value>
@@ -158,7 +158,7 @@
     <value>آخرین ساخت پروژه موفق نبود.</value>
   </data>
   <data name="AppVeyorUpdateChecker_Release_build_not_found" xml:space="preserve">
-    <value>ساخت انتشار موفقی پیدا نشد.</value>
+    <value>نسخه‌ای که با موفقیت برای انتشار ساخته شده باشد پیدا نشد.</value>
   </data>
   <data name="ArrowHeadDirection_Both" xml:space="preserve">
     <value>هر دو</value>
@@ -188,13 +188,13 @@
     <value>خط‌نقطه‌نقطه</value>
   </data>
   <data name="BorderStyle_Dot" xml:space="preserve">
-    <value>نقطه</value>
+    <value>نقطه‌چین</value>
   </data>
   <data name="BorderStyle_Solid" xml:space="preserve">
-    <value>یکپارچه</value>
+    <value>پیوسته</value>
   </data>
   <data name="CMYK_ToString_Cyan___0_0_0____Magenta___1_0_0____Yellow___2_0_0____Key___3_0_0__" xml:space="preserve">
-    <value>فیروزه‌ای: {0:0.0}٪، سرخابی: {1:0.0}٪، زرد: {2:0.0}٪، کلید: {3:0.0}٪</value>
+    <value>فیروزه‌ای: {0:0.0}٪، سرخابی: {1:0.0}٪، زرد: {2:0.0}٪، مشکی: {3:0.0}٪</value>
   </data>
   <data name="CodeMenuEntryFilename_RandomAdjective" xml:space="preserve">
     <value>صفت تصادفی</value>
@@ -206,10 +206,10 @@
     <value>رنگ آبی (0-255)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Blue_hex_lowercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی آبی (00-ff)</value>
+    <value>مقدار آبی در مبنای ۱۶ (00-ff)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Blue_hex_uppercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی آبی (00-FF)</value>
+    <value>مقدار آبی در مبنای ۱۶ (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Blue_normalized" xml:space="preserve">
     <value>رنگ آبی (0-1). دقت اعشار را با {n} مشخص کنید؛ مقدار پیش‌فرض 3 است.</value>
@@ -224,19 +224,19 @@
     <value>رنگ سبز (0-255)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Green_hex_lowercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی سبز (00-ff)</value>
+    <value>مقدار سبز در مبنای ۱۶ (00-ff)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Green_hex_uppercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی سبز (00-FF)</value>
+    <value>مقدار سبز در مبنای ۱۶ (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Green_normalized" xml:space="preserve">
     <value>رنگ سبز (0-1). دقت اعشار را با {n} مشخص کنید؛ مقدار پیش‌فرض 3 است.</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Hex_lowercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی رنگ (حروف کوچک)</value>
+    <value>مقدار رنگ در مبنای ۱۶ (حروف کوچک)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Hex_uppercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی رنگ (حروف بزرگ)</value>
+    <value>مقدار رنگ در مبنای ۱۶ (حروف بزرگ)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Key_100" xml:space="preserve">
     <value>رنگ سیاه (0-100)</value>
@@ -251,10 +251,10 @@
     <value>رنگ قرمز (0-255)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Red_hex_lowercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی قرمز (00-ff)</value>
+    <value>مقدار قرمز در مبنای ۱۶ (00-ff)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Red_hex_uppercase" xml:space="preserve">
-    <value>مقدار شانزده‌شانزدهی قرمز (00-FF)</value>
+    <value>مقدار قرمز در مبنای ۱۶ (00-FF)</value>
   </data>
   <data name="CodeMenuEntryPixelInfo_Red_normalized" xml:space="preserve">
     <value>رنگ قرمز (0-1). دقت اعشار را با {n} مشخص کنید؛ مقدار پیش‌فرض 3 است.</value>
@@ -308,7 +308,7 @@
     <value>کپی مقدار ده‌دهی</value>
   </data>
   <data name="ColorPickerWindow_Copy_hexadecimal" xml:space="preserve">
-    <value>کپی مقدار شانزده‌شانزدهی</value>
+    <value>کپی مقدار در مبنای ۱۶</value>
   </data>
   <data name="ColorPickerWindow_Current" xml:space="preserve">
     <value>فعلی</value>
@@ -323,7 +323,7 @@
     <value>سبز</value>
   </data>
   <data name="ColorPickerWindow_Hex" xml:space="preserve">
-    <value>شانزده‌شانزدهی</value>
+    <value>مبنای ۱۶</value>
   </data>
   <data name="ColorPickerWindow_Hue" xml:space="preserve">
     <value>فام</value>
@@ -365,25 +365,25 @@
     <value>رنگ‌های استاندارد</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - انتخابگر رنگ</value>
+    <value>ShareX - انتخاب‌گر رنگ</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>زرد %</value>
   </data>
   <data name="CustomUploaderDestinationType_FileUploader" xml:space="preserve">
-    <value>آپلود کننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="CustomUploaderDestinationType_ImageUploader" xml:space="preserve">
-    <value>آپلود کننده عکس</value>
+    <value>بارگذار تصویر</value>
   </data>
   <data name="CustomUploaderDestinationType_TextUploader" xml:space="preserve">
-    <value>آپلود کننده های متن</value>
+    <value>بارگذار متن</value>
   </data>
   <data name="CustomUploaderDestinationType_URLSharingService" xml:space="preserve">
-    <value>سرویس اشتراک گذاری لینک</value>
+    <value>سرویس اشتراک‌گذاری نشانی</value>
   </data>
   <data name="CustomUploaderDestinationType_URLShortener" xml:space="preserve">
-    <value>کوتاه کننده لینک</value>
+    <value>کوتاه‌کننده نشانی</value>
   </data>
   <data name="CutOutEffectType_None" xml:space="preserve">
     <value>بدون جلوه</value>
@@ -401,13 +401,13 @@
     <value>وضعیت: {0}</value>
   </data>
   <data name="DownloaderForm_DownloaderForm_Filename___0_" xml:space="preserve">
-    <value>فایلname: {0}</value>
+    <value>نام فایل: {0}</value>
   </data>
   <data name="DownloaderForm_DownloaderForm_Waiting_" xml:space="preserve">
-    <value>لطفا صبر کنید .</value>
+    <value>در انتظار...</value>
   </data>
   <data name="DownloaderForm_FileDownloader_ProgressChanged_DownloadSpeed" xml:space="preserve">
-    <value>سرعت دانلود</value>
+    <value>سرعت بارگیری</value>
   </data>
   <data name="DownloaderForm_FileDownloader_ProgressChanged_FileSize" xml:space="preserve">
     <value>اندازه فایل</value>
@@ -416,16 +416,16 @@
     <value>پیشرفت</value>
   </data>
   <data name="DownloaderForm_StartDownload_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="DownloaderForm_StartDownload_Downloading_" xml:space="preserve">
-    <value>در حال دانلود.</value>
+    <value>در حال بارگیری...</value>
   </data>
   <data name="DownloaderForm_StartDownload_Getting_file_size_" xml:space="preserve">
-    <value>در حال گرفتن اندازه فایل.</value>
+    <value>در حال دریافت اندازه فایل...</value>
   </data>
   <data name="DownloaderForm_fileDownloader_DownloadCompleted_Download_completed_" xml:space="preserve">
-    <value>دانلود تکمیل شد.</value>
+    <value>بارگیری کامل شد.</value>
   </data>
   <data name="DownloaderForm_fileDownloader_DownloadCompleted_Install" xml:space="preserve">
     <value>نصب</value>
@@ -443,7 +443,7 @@
     <value>امضای دیجیتال نامعتبر</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows نتوانست یک امضای دیجیتال معتبر را برای نصب‌کننده دانلودشده تأیید کند. ممکن است فایل تغییر کرده باشد یا نصب‌کننده رسمی ShareX نباشد.
+    <value>Windows نتوانست یک امضای دیجیتال معتبر را برای نصب‌کننده بارگیری‌شده تأیید کند. ممکن است فایل تغییر کرده باشد یا نصب‌کننده رسمی ShareX نباشد.
 
 آیا همچنان می‌خواهید آن را اجرا کنید؟</value>
   </data>
@@ -454,13 +454,13 @@
     <value>اندازه مطلق</value>
   </data>
   <data name="DrawImageSizeMode_DontResize" xml:space="preserve">
-    <value>تغییر اندازه نده</value>
+    <value>بدون تغییر اندازه</value>
   </data>
   <data name="DrawImageSizeMode_PercentageOfCanvas" xml:space="preserve">
-    <value>درصد بوم</value>
+    <value>درصدی از اندازه بوم</value>
   </data>
   <data name="DrawImageSizeMode_PercentageOfWatermark" xml:space="preserve">
-    <value>Percentage of تصویر</value>
+    <value>درصدی از اندازه تصویر</value>
   </data>
   <data name="EDataType_Default" xml:space="preserve">
     <value>پیش‌فرض</value>
@@ -475,7 +475,7 @@
     <value>متن</value>
   </data>
   <data name="EDataType_URL" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>خطا</value>
@@ -514,55 +514,55 @@
     <value>خطای FFmpeg</value>
   </data>
   <data name="FileDestination_CustomFileUploader" xml:space="preserve">
-    <value>سفارشی فایل بارگذاریer</value>
+    <value>بارگذار سفارشی فایل</value>
   </data>
   <data name="FileDestination_Email" xml:space="preserve">
-    <value>ایمیل:</value>
+    <value>ایمیل</value>
   </data>
   <data name="FileDestination_SharedFolder" xml:space="preserve">
-    <value>پوشه به اشتراک گذاری شده</value>
+    <value>پوشه اشتراکی</value>
   </data>
   <data name="FileExistAction_Ask" xml:space="preserve">
-    <value>پرسیدن اینکه چه کاری انجام شود</value>
+    <value>پرسیدن از کاربر</value>
   </data>
   <data name="FileExistAction_Cancel" xml:space="preserve">
-    <value>ذخیره نکن</value>
+    <value>ذخیره نشود</value>
   </data>
   <data name="FileExistAction_Overwrite" xml:space="preserve">
-    <value>Overwrite فایل</value>
+    <value>جایگزینی فایل</value>
   </data>
   <data name="FileExistAction_UniqueName" xml:space="preserve">
-    <value>Append number to the فایلname</value>
+    <value>افزودن شماره به نام فایل</value>
   </data>
   <data name="FileHelpers_Rename_file_error" xml:space="preserve">
     <value>خطای تغییر نام فایل:</value>
   </data>
   <data name="GIFQuality_Adaptive" xml:space="preserve">
-    <value>کوانتیزه‌ساز تطبیقی با 256 رنگ</value>
+    <value>کاهش تطبیقی تعداد رنگ‌ها به ۲۵۶ رنگ</value>
   </data>
   <data name="GIFQuality_Bit4" xml:space="preserve">
-    <value>Octree quantizer 16 رنگs</value>
+    <value>کاهش تعداد رنگ‌ها به ۱۶ رنگ با روش درخت هشت‌شاخه</value>
   </data>
   <data name="GIFQuality_Bit8" xml:space="preserve">
-    <value>Octree quantizer 256 رنگs (Slow encoding but better quality)</value>
+    <value>کاهش تعداد رنگ‌ها به ۲۵۶ رنگ با روش درخت هشت‌شاخه (کدگذاری کندتر و کیفیت بهتر)</value>
   </data>
   <data name="GIFQuality_Default" xml:space="preserve">
-    <value>کدگذاری پیش‌فرض .NET (کدگذاری سریع اما با کیفیت متوسط)</value>
+    <value>کدگذاری پیش‌فرض ‎.NET (سریع با کیفیت متوسط)</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
-    <value>Palette quantizer grayscale 256 رنگs</value>
+    <value>پالت خاکستری با ۲۵۶ سطح</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
-    <value>Hue: {0:0.0}°, Saturation: {1:0.0}%, Bراستness: {2:0.0}%</value>
+    <value>فام: {0:0.0}°، اشباع: {1:0.0}٪، روشنایی: {2:0.0}٪</value>
   </data>
   <data name="Helpers_CreateDirectoryIfNotExist_Create_failed_" xml:space="preserve">
-    <value>ایحاد پوشه با مشکل مواجه شد.</value>
+    <value>ایجاد پوشه ناموفق بود.</value>
   </data>
   <data name="Helpers_OpenFile_File_not_exist_" xml:space="preserve">
     <value>فایل وجود ندارد:</value>
   </data>
   <data name="Helpers_OpenFolder_Folder_not_exist_" xml:space="preserve">
-    <value>پوشه does not exist:</value>
+    <value>پوشه وجود ندارد:</value>
   </data>
   <data name="Helpers_Timeout" xml:space="preserve">
     <value>پایان مهلت</value>
@@ -598,19 +598,19 @@
     <value>Win</value>
   </data>
   <data name="HotkeyType_AbortScreenRecording" xml:space="preserve">
-    <value>انصراف از ضبط فیلم صفحه</value>
+    <value>لغو ضبط صفحه</value>
   </data>
   <data name="HotkeyType_ActiveMonitor" xml:space="preserve">
-    <value>ضبط active monitor</value>
+    <value>ثبت تصویر نمایشگر فعال</value>
   </data>
   <data name="HotkeyType_ActiveWindow" xml:space="preserve">
-    <value>ضبط پنجره جاری</value>
+    <value>ثبت تصویر پنجره فعال</value>
   </data>
   <data name="HotkeyType_ActiveWindowBorderless" xml:space="preserve">
-    <value>Make active پنجره borderless</value>
+    <value>حذف حاشیه پنجره فعال</value>
   </data>
   <data name="HotkeyType_ActiveWindowTopMost" xml:space="preserve">
-    <value>Make active پنجره بالا most</value>
+    <value>نگه داشتن پنجره فعال روی سایر پنجره‌ها</value>
   </data>
   <data name="HotkeyType_AnalyzeImage" xml:space="preserve">
     <value>تحلیل تصویر</value>
@@ -619,7 +619,7 @@
     <value>برش‌دهندهٔ GIF متحرک</value>
   </data>
   <data name="HotkeyType_AutoCapture" xml:space="preserve">
-    <value>ضبط خودکار</value>
+    <value>تصویربرداری خودکار</value>
   </data>
   <data name="HotkeyType_BackgroundRemover" xml:space="preserve">
     <value>حذف‌کننده پس‌زمینه</value>
@@ -628,58 +628,58 @@
     <value>پنجره بدون حاشیه</value>
   </data>
   <data name="HotkeyType_Category_Other" xml:space="preserve">
-    <value>دیگر</value>
+    <value>سایر</value>
   </data>
   <data name="HotkeyType_Category_ScreenCapture" xml:space="preserve">
-    <value>ضبط</value>
+    <value>تصویربرداری از صفحه</value>
   </data>
   <data name="HotkeyType_Category_ScreenRecord" xml:space="preserve">
-    <value>ضبط فیلم صفحه</value>
+    <value>ضبط صفحه</value>
   </data>
   <data name="HotkeyType_Category_Tools" xml:space="preserve">
-    <value>ابزار</value>
+    <value>ابزارها</value>
   </data>
   <data name="HotkeyType_Category_Upload" xml:space="preserve">
-    <value>آپلود</value>
+    <value>بارگذاری</value>
   </data>
   <data name="HotkeyType_ClassicRuler" xml:space="preserve">
-    <value>خط کش</value>
+    <value>خط‌کش</value>
   </data>
   <data name="HotkeyType_ClipboardUpload" xml:space="preserve">
-    <value>آپلود از کلیپ بورد</value>
+    <value>بارگذاری از کلیپ‌بورد</value>
   </data>
   <data name="HotkeyType_ClipboardUploadWithContentViewer" xml:space="preserve">
-    <value>بارگذاری from کلیپ‌بورد with content viewer</value>
+    <value>بارگذاری از کلیپ‌بورد با نمایش محتوا</value>
   </data>
   <data name="HotkeyType_ClipboardViewer" xml:space="preserve">
     <value>نمایشگر کلیپ‌بورد</value>
   </data>
   <data name="HotkeyType_ColorPicker" xml:space="preserve">
-    <value>انتخاب کننده رنگ</value>
+    <value>انتخاب‌گر رنگ</value>
   </data>
   <data name="HotkeyType_CustomRegion" xml:space="preserve">
-    <value>ضبط pre configured ناحیه</value>
+    <value>ثبت تصویر ناحیه از پیش تعیین‌شده</value>
   </data>
   <data name="HotkeyType_CustomWindow" xml:space="preserve">
-    <value>ضبط pre configured پنجره</value>
+    <value>ثبت تصویر پنجره از پیش تعیین‌شده</value>
   </data>
   <data name="HotkeyType_DisableHotkeys" xml:space="preserve">
-    <value>غیرفعال/فعال کردن کلیدهای میانبر</value>
+    <value>فعال یا غیرفعال کردن کلیدهای میانبر</value>
   </data>
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
-    <value>آپلود با کشیدن و رهاکردن</value>
+    <value>بارگذاری با کشیدن و رها کردن</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>خروج از برنامه</value>
+    <value>خروج از ShareX</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
-    <value>آپلود فایل</value>
+    <value>بارگذاری فایل</value>
   </data>
   <data name="HotkeyType_FolderUpload" xml:space="preserve">
-    <value>آپلود پوشه</value>
+    <value>بارگذاری پوشه</value>
   </data>
   <data name="HotkeyType_HashCheck" xml:space="preserve">
-    <value>چک کردن Hash</value>
+    <value>بررسی هش</value>
   </data>
   <data name="HotkeyType_IconConverter" xml:space="preserve">
     <value>تبدیل‌کننده نماد</value>
@@ -688,7 +688,7 @@
     <value>زیباساز تصویر</value>
   </data>
   <data name="HotkeyType_ImageCombiner" xml:space="preserve">
-    <value>ترکیب کننده عکس</value>
+    <value>ترکیب تصاویر</value>
   </data>
   <data name="HotkeyType_ImageComparer" xml:space="preserve">
     <value>مقایسه‌گر تصویر</value>
@@ -697,10 +697,10 @@
     <value>مبدل تصویر</value>
   </data>
   <data name="HotkeyType_ImageEditor" xml:space="preserve">
-    <value>ویرایشگر عکس</value>
+    <value>ویرایشگر تصویر</value>
   </data>
   <data name="HotkeyType_ImageEffects" xml:space="preserve">
-    <value>افکت های تصویر</value>
+    <value>جلوه‌های تصویر</value>
   </data>
   <data name="HotkeyType_ImageResizer" xml:space="preserve">
     <value>ابزار تغییر اندازه تصویر</value>
@@ -709,7 +709,7 @@
     <value>تقسیم‌کننده تصویر</value>
   </data>
   <data name="HotkeyType_ImageThumbnailer" xml:space="preserve">
-    <value>تصویر بندانگشتیer</value>
+    <value>سازنده تصویر بندانگشتی</value>
   </data>
   <data name="HotkeyType_ImageViewer" xml:space="preserve">
     <value>نمایشگر تصویر</value>
@@ -718,163 +718,163 @@
     <value>واترمارک تصویر</value>
   </data>
   <data name="HotkeyType_IndexFolder" xml:space="preserve">
-    <value>پوشه ایندکس</value>
+    <value>فهرست‌سازی پوشه</value>
   </data>
   <data name="HotkeyType_InspectWindow" xml:space="preserve">
     <value>بازرسی پنجره</value>
   </data>
   <data name="HotkeyType_LastRegion" xml:space="preserve">
-    <value>ضبط آخرین ناحیه</value>
+    <value>ثبت تصویر آخرین ناحیه</value>
   </data>
   <data name="HotkeyType_Metadata" xml:space="preserve">
     <value>فراداده</value>
   </data>
   <data name="HotkeyType_MonitorTest" xml:space="preserve">
-    <value>تست صفحه نمایش ...</value>
+    <value>آزمایش نمایشگر</value>
   </data>
   <data name="HotkeyType_MouseHighlighter" xml:space="preserve">
-    <value>روشن کننده ماوس را روشن کنید</value>
+    <value>فعال یا غیرفعال کردن برجسته‌سازی نشانگر ماوس</value>
   </data>
   <data name="HotkeyType_NetworkMonitor" xml:space="preserve">
     <value>پایشگر شبکه</value>
   </data>
   <data name="HotkeyType_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="HotkeyType_OCR" xml:space="preserve">
     <value>OCR</value>
   </data>
   <data name="HotkeyType_OpenHistory" xml:space="preserve">
-    <value>بازکردن پنجره تاریخچه</value>
+    <value>باز کردن پنجره تاریخچه</value>
   </data>
   <data name="HotkeyType_OpenImageHistory" xml:space="preserve">
-    <value>بازکردن پنجره تاریخچه عکس</value>
+    <value>باز کردن تاریخچه تصاویر</value>
   </data>
   <data name="HotkeyType_OpenMainWindow" xml:space="preserve">
-    <value>بازکردن پنجره اصلی</value>
+    <value>باز کردن پنجره اصلی</value>
   </data>
   <data name="HotkeyType_OpenScreenshotsFolder" xml:space="preserve">
-    <value>باز کردن اسکرین‌شاتs پوشه</value>
+    <value>باز کردن پوشه تصاویر صفحه</value>
   </data>
   <data name="HotkeyType_PauseScreenRecording" xml:space="preserve">
-    <value>Pause ضبط صفحه</value>
+    <value>مکث در ضبط صفحه</value>
   </data>
   <data name="HotkeyType_PhotoEditor" xml:space="preserve">
-    <value>ویرایشگر عکاسی</value>
+    <value>ویرایشگر عکس</value>
   </data>
   <data name="HotkeyType_PinToScreen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="HotkeyType_PinToScreenCloseAll" xml:space="preserve">
-    <value>Pin to صفحه (Close all)</value>
+    <value>بستن همه موارد سنجاق‌شده</value>
   </data>
   <data name="HotkeyType_PinToScreenFromClipboard" xml:space="preserve">
-    <value>Pin to صفحه (From کلیپ‌بورد)</value>
+    <value>سنجاق کردن از کلیپ‌بورد</value>
   </data>
   <data name="HotkeyType_PinToScreenFromFile" xml:space="preserve">
-    <value>Pin to صفحه (From فایل)</value>
+    <value>سنجاق کردن از فایل</value>
   </data>
   <data name="HotkeyType_PinToScreenFromScreen" xml:space="preserve">
-    <value>Pin to صفحه (From صفحه)</value>
+    <value>سنجاق کردن از صفحه</value>
   </data>
   <data name="HotkeyType_PixelEditor" xml:space="preserve">
     <value>ویرایشگر پیکسل</value>
   </data>
   <data name="HotkeyType_PrintScreen" xml:space="preserve">
-    <value>ضبط صفحه بصورت کامل</value>
+    <value>ثبت تصویر کل صفحه</value>
   </data>
   <data name="HotkeyType_QRCode" xml:space="preserve">
     <value>کد QR</value>
   </data>
   <data name="HotkeyType_QRCodeDecodeFromScreen" xml:space="preserve">
-    <value>QR code (Scan صفحه)</value>
+    <value>اسکن کد QR از صفحه</value>
   </data>
   <data name="HotkeyType_QRCodeScanRegion" xml:space="preserve">
-    <value>QR code (Scan ناحیه)</value>
+    <value>اسکن کد QR از ناحیه انتخابی</value>
   </data>
   <data name="HotkeyType_RectangleRegion" xml:space="preserve">
-    <value>ضبط ناحیه</value>
+    <value>ثبت تصویر ناحیه</value>
   </data>
   <data name="HotkeyType_RectangleTransparent" xml:space="preserve">
-    <value>ضبط ناحیه (شفاف)</value>
+    <value>ثبت تصویر ناحیه (شفاف)</value>
   </data>
   <data name="HotkeyType_Ruler" xml:space="preserve">
     <value>اندازه‌گیری</value>
   </data>
   <data name="HotkeyType_ScreenColorPicker" xml:space="preserve">
-    <value>انتخاب گر رنگ صفحه</value>
+    <value>انتخاب‌گر رنگ صفحه</value>
   </data>
   <data name="HotkeyType_ScreenRecorder" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه از ناحیه سفارشی</value>
+    <value>شروع یا توقف ضبط صفحه</value>
   </data>
   <data name="HotkeyType_ScreenRecorderActiveWindow" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه از پنجره جاری</value>
+    <value>شروع یا توقف ضبط محدوده پنجره فعال</value>
   </data>
   <data name="HotkeyType_ScreenRecorderCustomRegion" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه با ناحیه از پیش تنظیم شده</value>
+    <value>شروع یا توقف ضبط ناحیه از پیش تعیین‌شده</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIF" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه (GIF) از ناحیه سفارشی</value>
+    <value>شروع یا توقف ضبط صفحه به‌صورت GIF</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIFActiveWindow" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه (GIF) از پنجره جاری</value>
+    <value>شروع یا توقف ضبط محدوده پنجره فعال به‌صورت GIF</value>
   </data>
   <data name="HotkeyType_ScreenRecorderGIFCustomRegion" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه (GIF) با ناحیه از پیش تنظیم شده</value>
+    <value>شروع یا توقف ضبط ناحیه از پیش تعیین‌شده به‌صورت GIF</value>
   </data>
   <data name="HotkeyType_ScrollingCapture" xml:space="preserve">
-    <value>ضبط تصویر با اسکرول...</value>
+    <value>شروع یا توقف تصویربرداری پیمایشی</value>
   </data>
   <data name="HotkeyType_ShortenURL" xml:space="preserve">
-    <value>کوتاه کردن آدرس</value>
+    <value>کوتاه کردن نشانی</value>
   </data>
   <data name="HotkeyType_StartAutoCapture" xml:space="preserve">
-    <value>شروع auto ضبط using last ناحیه</value>
+    <value>شروع تصویربرداری خودکار از آخرین ناحیه</value>
   </data>
   <data name="HotkeyType_StartScreenRecorder" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه با آخرین ناحیه</value>
+    <value>شروع یا توقف ضبط آخرین ناحیه</value>
   </data>
   <data name="HotkeyType_StartScreenRecorderGIF" xml:space="preserve">
-    <value>شروع/توقف ضبط فیلم صفحه (GIF) با آخرین ناحیه</value>
+    <value>شروع یا توقف ضبط آخرین ناحیه به‌صورت GIF</value>
   </data>
   <data name="HotkeyType_StopAutoCapture" xml:space="preserve">
-    <value>توقف auto ضبط</value>
+    <value>توقف تصویربرداری خودکار</value>
   </data>
   <data name="HotkeyType_StopScreenRecording" xml:space="preserve">
     <value>توقف ضبط صفحه</value>
   </data>
   <data name="HotkeyType_StopUploads" xml:space="preserve">
-    <value>توقف تمام آپلودهای جاری</value>
+    <value>توقف همه بارگذاری‌های جاری</value>
   </data>
   <data name="HotkeyType_StripMetadata" xml:space="preserve">
     <value>حذف فراداده</value>
   </data>
   <data name="HotkeyType_ToggleActionsToolbar" xml:space="preserve">
-    <value>تغییر وضعیت نوار ابزار اعمال</value>
+    <value>نمایش یا پنهان کردن نوار ابزار کنش‌ها</value>
   </data>
   <data name="HotkeyType_ToggleTrayMenu" xml:space="preserve">
-    <value>Toggle tray منو</value>
+    <value>باز یا بسته کردن منوی کنار ساعت</value>
   </data>
   <data name="HotkeyType_UploadText" xml:space="preserve">
-    <value>آپلود متن</value>
+    <value>بارگذاری متن</value>
   </data>
   <data name="HotkeyType_UploadURL" xml:space="preserve">
-    <value>بارگذاری from URL</value>
+    <value>بارگذاری از نشانی اینترنتی</value>
   </data>
   <data name="HotkeyType_VideoConverter" xml:space="preserve">
     <value>مبدل ویدئو</value>
   </data>
   <data name="HotkeyType_VideoThumbnailer" xml:space="preserve">
-    <value>خلاصه کننده ویدئو</value>
+    <value>ساخت تصویر بندانگشتی از ویدئو</value>
   </data>
   <data name="HotkeyType_VideoTrimmer" xml:space="preserve">
-    <value>دستگاه اصلاح تصویری</value>
+    <value>برش ویدئو</value>
   </data>
   <data name="ImageDestination_CustomImageUploader" xml:space="preserve">
-    <value>آپلود کننده عکس سفارشی</value>
+    <value>بارگذار سفارشی تصویر</value>
   </data>
   <data name="ImageDestination_FileUploader" xml:space="preserve">
-    <value>آپلودکننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="ImageHelpers_Image_files" xml:space="preserve">
     <value>فایل‌های تصویری</value>
@@ -904,19 +904,19 @@
     <value>مربع بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Huge_Thumbnail" xml:space="preserve">
-    <value>Huge بندانگشتی</value>
+    <value>تصویر بندانگشتی بسیار بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Large_Thumbnail" xml:space="preserve">
-    <value>Large بندانگشتی</value>
+    <value>تصویر بندانگشتی بزرگ</value>
   </data>
   <data name="ImgurThumbnailType_Medium_Thumbnail" xml:space="preserve">
-    <value>Medium بندانگشتی</value>
+    <value>تصویر بندانگشتی متوسط</value>
   </data>
   <data name="ImgurThumbnailType_Small_Square" xml:space="preserve">
     <value>مربع کوچک</value>
   </data>
   <data name="ImgurThumbnailType_Small_Thumbnail" xml:space="preserve">
-    <value>Small بندانگشتی</value>
+    <value>تصویر بندانگشتی کوچک</value>
   </data>
   <data name="InputBoxWindow_Default_title" xml:space="preserve">
     <value>ورودی</value>
@@ -925,13 +925,13 @@
     <value>ShareX - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_No" xml:space="preserve">
     <value>خیر</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_OK" xml:space="preserve">
-    <value>تایید</value>
+    <value>تأیید</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Yes" xml:space="preserve">
     <value>بله</value>
@@ -961,7 +961,7 @@
     <value>۳۲ بیت</value>
   </data>
   <data name="PNGBitDepth_Default" xml:space="preserve">
-    <value>پیش فرض</value>
+    <value>پیش‌فرض</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>۱ روز</value>
@@ -991,7 +991,7 @@
     <value>عمومی</value>
   </data>
   <data name="PastebinPrivacy_Unlisted" xml:space="preserve">
-    <value>لیست نشده</value>
+    <value>فهرست‌نشده</value>
   </data>
   <data name="PingResult_Ping_failed" xml:space="preserve">
     <value>پینگ ناموفق بود: {0}</value>
@@ -1084,7 +1084,7 @@
     <value>دستی</value>
   </data>
   <data name="ProxyMethod_None" xml:space="preserve">
-    <value>هیچ کدام</value>
+    <value>هیچ‌کدام</value>
   </data>
   <data name="RandomEmojiRepeatUsingN" xml:space="preserve">
     <value>ایموجی تصادفی (تکرار با {n})</value>
@@ -1093,28 +1093,28 @@
     <value>نویسه حرفی‌عددی تصادفی بدون ابهام (تکرار با {n})</value>
   </data>
   <data name="RegionCaptureAction_CancelCapture" xml:space="preserve">
-    <value>انصراف از ضبط</value>
+    <value>لغو تصویربرداری</value>
   </data>
   <data name="RegionCaptureAction_CaptureActiveMonitor" xml:space="preserve">
-    <value>ضبط صفحه جاری</value>
+    <value>ثبت تصویر نمایشگر فعال</value>
   </data>
   <data name="RegionCaptureAction_CaptureFullscreen" xml:space="preserve">
-    <value>ضبط تمام صفحه</value>
+    <value>ثبت تصویر کل صفحه</value>
   </data>
   <data name="RegionCaptureAction_CaptureLastRegion" xml:space="preserve">
-    <value>ضبط last ناحیه</value>
+    <value>ثبت تصویر آخرین ناحیه</value>
   </data>
   <data name="RegionCaptureAction_CaptureSelection" xml:space="preserve">
-    <value>ضبط ناحیه انتخاب‌شده</value>
+    <value>ثبت تصویر ناحیه انتخاب‌شده</value>
   </data>
   <data name="RegionCaptureAction_None" xml:space="preserve">
-    <value>هیچ کاری انجام نده</value>
+    <value>بدون اقدام</value>
   </data>
   <data name="RegionCaptureAction_RemoveShape" xml:space="preserve">
-    <value>پاک کردن شکل</value>
+    <value>حذف شکل</value>
   </data>
   <data name="RegionCaptureAction_RemoveShapeCancelCapture" xml:space="preserve">
-    <value>حذف shape or cancel ضبط</value>
+    <value>حذف شکل یا لغو تصویربرداری</value>
   </data>
   <data name="RegionCaptureAction_SwapToolType" xml:space="preserve">
     <value>تعویض نوع ابزار</value>
@@ -1126,13 +1126,13 @@
     <value>بزرگ‌نمایی ذره‌بین</value>
   </data>
   <data name="ReplCodeMenuCategory_Computer" xml:space="preserve">
-    <value>کامیپوتر</value>
+    <value>رایانه</value>
   </data>
   <data name="ReplCodeMenuCategory_Date_and_Time" xml:space="preserve">
     <value>تاریخ و زمان</value>
   </data>
   <data name="ReplCodeMenuCategory_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="ReplCodeMenuCategory_Incremental" xml:space="preserve">
     <value>افزایشی</value>
@@ -1144,7 +1144,7 @@
     <value>پنجره</value>
   </data>
   <data name="ReplCodeMenuEntry_cn_Computer_name" xml:space="preserve">
-    <value>نام کامیپوتر</value>
+    <value>نام رایانه</value>
   </data>
   <data name="ReplCodeMenuEntry_d_Current_day" xml:space="preserve">
     <value>روز جاری</value>
@@ -1159,19 +1159,19 @@
     <value>ارتفاع تصویر</value>
   </data>
   <data name="ReplCodeMenuEntry_iAa_Auto_increment_alphanumeric_all" xml:space="preserve">
-    <value>Auto increment alphanumeric case-sensitive (0 pad چپ using {n})</value>
+    <value>افزایش خودکار حروف و اعداد با تمایز حروف بزرگ و کوچک (برای افزودن صفر از سمت چپ از {n} استفاده کنید)</value>
   </data>
   <data name="ReplCodeMenuEntry_i_Auto_increment_number" xml:space="preserve">
-    <value>Auto increment number (0 pad چپ using {n})</value>
+    <value>افزایش خودکار عدد (برای افزودن صفر از سمت چپ از {n} استفاده کنید)</value>
   </data>
   <data name="ReplCodeMenuEntry_ia_Auto_increment_alphanumeric" xml:space="preserve">
-    <value>Auto increment alphanumeric case-insensitive (0 pad چپ using {n})</value>
+    <value>افزایش خودکار حروف و اعداد بدون تمایز حروف بزرگ و کوچک (برای افزودن صفر از سمت چپ از {n} استفاده کنید)</value>
   </data>
   <data name="ReplCodeMenuEntry_ib_Auto_increment_base_alphanumeric" xml:space="preserve">
     <value>افزایش خودکار با مبنای {n} با استفاده از حروف و اعداد (1 &lt; n &lt; 63)</value>
   </data>
   <data name="ReplCodeMenuEntry_ix_Auto_increment_hexadecimal" xml:space="preserve">
-    <value>Auto increment hexadecimal (0 pad چپ using {n})</value>
+    <value>افزایش خودکار عدد در مبنای ۱۶ (برای افزودن صفر از سمت چپ از {n} استفاده کنید)</value>
   </data>
   <data name="ReplCodeMenuEntry_mi_Current_minute" xml:space="preserve">
     <value>دقیقه جاری</value>
@@ -1186,7 +1186,7 @@
     <value>ماه جاری (زبان محلی)</value>
   </data>
   <data name="ReplCodeMenuEntry_ms_Current_millisecond" xml:space="preserve">
-    <value>زمان (بر حسب میلی ثانیه)</value>
+    <value>میلی‌ثانیه</value>
   </data>
   <data name="ReplCodeMenuEntry_n_New_line" xml:space="preserve">
     <value>خط جدید</value>
@@ -1195,13 +1195,13 @@
     <value>قبل‌ازظهر/بعدازظهر</value>
   </data>
   <data name="ReplCodeMenuEntry_pn_Process_name_of_active_window" xml:space="preserve">
-    <value>نام پنجره را پردازش کن</value>
+    <value>نام فرایند پنجره</value>
   </data>
   <data name="ReplCodeMenuEntry_ra_Random_alphanumeric_char" xml:space="preserve">
     <value>نویسه حرفی‌عددی تصادفی (تکرار با {n})</value>
   </data>
   <data name="ReplCodeMenuEntry_rf_Random_line_from_file" xml:space="preserve">
-    <value>Random line from a فایل (Use {filepath} to determine the فایل)</value>
+    <value>یک خط تصادفی از فایل (مسیر فایل را با {filepath} مشخص کنید)</value>
   </data>
   <data name="ReplCodeMenuEntry_rn_Random_number_0_to_9" xml:space="preserve">
     <value>عدد تصادفی ۰ تا ۹ (تکرار با {n})</value>
@@ -1216,10 +1216,10 @@
     <value>عنوان پنجره</value>
   </data>
   <data name="ReplCodeMenuEntry_uln_User_login_name" xml:space="preserve">
-    <value>نام کاربر وارد شده</value>
+    <value>نام کاربری ورود به سیستم</value>
   </data>
   <data name="ReplCodeMenuEntry_un_User_name" xml:space="preserve">
-    <value>نام کاربری:</value>
+    <value>نام کاربر</value>
   </data>
   <data name="ReplCodeMenuEntry_unix_Unix_timestamp" xml:space="preserve">
     <value>برچسب زمانی Unix</value>
@@ -1264,10 +1264,10 @@
     <value>نمای بندانگشتی</value>
   </data>
   <data name="TextDestination_CustomTextUploader" xml:space="preserve">
-    <value>آپلود کننده متن سفارشی</value>
+    <value>بارگذار سفارشی متن</value>
   </data>
   <data name="TextDestination_FileUploader" xml:space="preserve">
-    <value>آپلود کننده فایل</value>
+    <value>بارگذار فایل</value>
   </data>
   <data name="ThumbnailTitleLocation_Bottom" xml:space="preserve">
     <value>پایین</value>
@@ -1288,10 +1288,10 @@
     <value>باز کردن پوشه</value>
   </data>
   <data name="ThumbnailViewClickAction_OpenImageViewer" xml:space="preserve">
-    <value>باز کردن تصویر viewer</value>
+    <value>باز کردن نمایشگر تصویر</value>
   </data>
   <data name="ThumbnailViewClickAction_OpenURL" xml:space="preserve">
-    <value>باز کردن URL</value>
+    <value>باز کردن نشانی</value>
   </data>
   <data name="ThumbnailViewClickAction_Select" xml:space="preserve">
     <value>انتخاب</value>
@@ -1306,7 +1306,7 @@
     <value>کپی فایل</value>
   </data>
   <data name="ToastClickAction_CopyFilePath" xml:space="preserve">
-    <value>کپی فایل مسیر</value>
+    <value>کپی مسیر فایل</value>
   </data>
   <data name="ToastClickAction_CopyImageToClipboard" xml:space="preserve">
     <value>کپی تصویر</value>
@@ -1315,7 +1315,7 @@
     <value>کپی پیوند</value>
   </data>
   <data name="ToastClickAction_DeleteFile" xml:space="preserve">
-    <value>حذف فایل locally</value>
+    <value>حذف فایل از دستگاه</value>
   </data>
   <data name="ToastClickAction_OpenFile" xml:space="preserve">
     <value>باز کردن فایل</value>
@@ -1327,7 +1327,7 @@
     <value>باز کردن پیوند</value>
   </data>
   <data name="ToastClickAction_PinToScreen" xml:space="preserve">
-    <value>سنجاق به صفحه</value>
+    <value>سنجاق کردن به صفحه</value>
   </data>
   <data name="ToastClickAction_Upload" xml:space="preserve">
     <value>بارگذاری فایل</value>
@@ -1357,13 +1357,13 @@
     <value>نشانی اینترنتی نامعتبر است.</value>
   </data>
   <data name="URLSharingServices_BingVisualSearch" xml:space="preserve">
-    <value>جستجوی تصویری Bing</value>
+    <value>جست‌وجوی تصویری Bing</value>
   </data>
   <data name="URLSharingServices_CustomURLSharingService" xml:space="preserve">
-    <value>سفارشی URL sharing سرویس</value>
+    <value>سرویس سفارشی اشتراک‌گذاری نشانی</value>
   </data>
   <data name="URLSharingServices_Email" xml:space="preserve">
-    <value>ایمیل:</value>
+    <value>ایمیل</value>
   </data>
   <data name="URLSharingServices_GoogleImageSearch" xml:space="preserve">
     <value>Google Lens</value>
@@ -1375,7 +1375,7 @@
     <value>انتشار</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_" xml:space="preserve">
-    <value>آیا می‌خواهید آن را دانلود و نصب کنید؟</value>
+    <value>آیا می‌خواهید آن را بارگیری و نصب کنید؟</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_CurrentVersion" xml:space="preserve">
     <value>نسخه فعلی</value>
@@ -1384,7 +1384,7 @@
     <value>آخرین نسخه</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_Portable" xml:space="preserve">
-    <value>آیا می‌خواهید آن را دانلود کنید؟</value>
+    <value>آیا می‌خواهید آن را بارگیری کنید؟</value>
   </data>
   <data name="UpdateMessageBox_UpdateMessageBox_update_is_available" xml:space="preserve">
     <value>یک به‌روزرسانی در دسترس است</value>
@@ -1396,7 +1396,7 @@
     <value>مشاهده فهرست تغییرات</value>
   </data>
   <data name="UrlShortenerType_CustomURLShortener" xml:space="preserve">
-    <value>سفارشی URL shortener</value>
+    <value>کوتاه‌کننده سفارشی نشانی</value>
   </data>
   <data name="VideoInfo_Audio_details" xml:space="preserve">
     <value>، کدک صدا: {0}</value>
@@ -1414,7 +1414,7 @@
     <value>عمومی</value>
   </data>
   <data name="YouTubeVideoPrivacy_Unlisted" xml:space="preserve">
-    <value>لیست نشده</value>
+    <value>فهرست‌نشده</value>
   </data>
   <data name="ZipManager_Archive_too_large" xml:space="preserve">
     <value>اندازهٔ فشرده‌نشدهٔ این بایگانی از بیشترین اندازهٔ مجاز فایل بیشتر است.</value>

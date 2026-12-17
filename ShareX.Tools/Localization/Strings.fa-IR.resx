@@ -77,7 +77,7 @@
     <value>کلید API</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_API_key_page" xml:space="preserve">
-    <value>صفحه کلید API...</value>
+    <value>صفحه دریافت کلید API...</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Analyze_automatically_when_opened" xml:space="preserve">
     <value>تحلیل خودکار هنگام باز شدن</value>
@@ -86,10 +86,10 @@
     <value>رفتار</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Capture_a_region_when_opened_without_an_image" xml:space="preserve">
-    <value>هنگام باز شدن بدون تصویر، یک ناحیه ضبط شود</value>
+    <value>ثبت تصویر یک ناحیه هنگام باز شدن بدون تصویر</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Copy_result_automatically" xml:space="preserve">
     <value>کپی خودکار نتیجه</value>
@@ -155,7 +155,7 @@
     <value>ایجاد درخواست ممکن نیست.</value>
   </data>
   <data name="AnalyzeImageViewModel_Captured_region" xml:space="preserve">
-    <value>ناحیه ضبط‌شده</value>
+    <value>ناحیه ثبت‌شده</value>
   </data>
   <data name="AnalyzeImageViewModel_Configure_API_key" xml:space="preserve">
     <value>پیش از تحلیل، یک کلید API در گزینه‌ها تنظیم کنید.</value>
@@ -188,7 +188,7 @@
     <value>کپی همه</value>
   </data>
   <data name="AnalyzeImageWindow_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="AnalyzeImageWindow_Options" xml:space="preserve">
     <value>گزینه‌ها...</value>
@@ -363,7 +363,7 @@
     <value>دستگاه</value>
   </data>
   <data name="BackgroundRemoverWindow_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="BackgroundRemoverWindow_Models" xml:space="preserve">
     <value>مدل‌ها</value>
@@ -747,7 +747,7 @@
     <value>فایل انتخاب‌شده به‌عنوان تصویر بارگذاری نشد.</value>
   </data>
   <data name="IconConverterViewModel_Image_picker_unavailable" xml:space="preserve">
-    <value>انتخابگر تصویر در دسترس نیست.</value>
+    <value>انتخاب‌گر تصویر در دسترس نیست.</value>
   </data>
   <data name="IconConverterViewModel_Save_dialog_unavailable" xml:space="preserve">
     <value>پنجره ذخیره نماد در دسترس نیست.</value>
@@ -795,7 +795,7 @@
     <value>فایل نماد</value>
   </data>
   <data name="IconConverterWindow_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="IconConverterWindow_Save_icon_as_dialog" xml:space="preserve">
     <value>ذخیره نماد با نام</value>
@@ -828,7 +828,7 @@
     <value>{0} تصویر</value>
   </data>
   <data name="ImageCombinerViewModel_Images_combined" xml:space="preserve">
-    <value>تصاویر ترکیب و به گردش کار پس از ضبط تنظیم‌شده فرستاده شدند.</value>
+    <value>تصاویر ترکیب شدند و به گردش کار تعیین‌شده برای پس از تصویربرداری فرستاده شدند.</value>
   </data>
   <data name="ImageCombinerViewModel_Left" xml:space="preserve">
     <value>چپ</value>
@@ -897,7 +897,7 @@
     <value>فایل انتخاب‌شده به‌عنوان تصویر بارگذاری نشد.</value>
   </data>
   <data name="ImageComparerViewModel_Image_picker_unavailable" xml:space="preserve">
-    <value>انتخابگر تصویر در دسترس نیست.</value>
+    <value>انتخاب‌گر تصویر در دسترس نیست.</value>
   </data>
   <data name="ImageComparerViewModel_Pixels_match" xml:space="preserve">
     <value>{0:N0} پیکسل از {1:N0} پیکسل مطابقت دارد.</value>
@@ -1047,7 +1047,7 @@
     <value>ستون‌ها</value>
   </data>
   <data name="ImageSplitterWindow_Image" xml:space="preserve">
-    <value>عکس</value>
+    <value>تصویر</value>
   </data>
   <data name="ImageSplitterWindow_Output_folder" xml:space="preserve">
     <value>پوشه خروجی</value>
@@ -1329,7 +1329,7 @@
     <value>در این فایل فراداده‌ای پیدا نشد</value>
   </data>
   <data name="MetadataViewModel_No_search_matches" xml:space="preserve">
-    <value>هیچ فراداده‌ای با جستجوی فعلی مطابقت ندارد</value>
+    <value>هیچ فراداده‌ای با جست‌وجوی فعلی مطابقت ندارد</value>
   </data>
   <data name="MetadataViewModel_One_tag" xml:space="preserve">
     <value>۱ برچسب</value>
@@ -1361,7 +1361,7 @@
     <value>ShareX - فراداده - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="MetadataWindow_Copy_all" xml:space="preserve">
     <value>کپی همه</value>
@@ -1376,7 +1376,7 @@
     <value>باز کردن فایل</value>
   </data>
   <data name="MetadataWindow_Search_metadata" xml:space="preserve">
-    <value>جستجوی فراداده</value>
+    <value>جست‌وجوی فراداده</value>
   </data>
   <data name="MetadataWindow_Strip_all_metadata" xml:space="preserve">
     <value>همه فراداده حذف شود؟</value>
@@ -1445,82 +1445,82 @@
     <value>سرعت</value>
   </data>
   <data name="MouseHighlighter_AlwaysColor" xml:space="preserve">
-    <value>همیشه رنگ را برجسته کنید:</value>
+    <value>رنگ برجسته‌سازی دائمی:</value>
   </data>
   <data name="MouseHighlighter_AlwaysColorHelp" xml:space="preserve">
-    <value>از یک رنگ شفاف برای غیرفعال کردن هایلایت مداوم استفاده کنید.</value>
+    <value>برای غیرفعال کردن برجسته‌سازی دائمی، رنگ شفاف انتخاب کنید.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>هنگامی که ShareX شروع به کار می کند، به طور خودکار فعال می شود</value>
+    <value>فعال‌سازی خودکار هنگام اجرای ShareX</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
-    <value>برجسته دایره</value>
+    <value>برجسته‌سازی دایره‌ای</value>
   </data>
   <data name="MouseHighlighter_FadeDelay" xml:space="preserve">
-    <value>تاخیر محو (ms):</value>
+    <value>تأخیر پیش از محو شدن (میلی‌ثانیه):</value>
   </data>
   <data name="MouseHighlighter_FadeDuration" xml:space="preserve">
-    <value>مدت زمان محو شدن (ms):</value>
+    <value>مدت محو شدن (میلی‌ثانیه):</value>
   </data>
   <data name="MouseHighlighter_FollowCursor" xml:space="preserve">
-    <value>وقتی یک دکمه را نگه داشته اید، مکان نما را دنبال کنید</value>
+    <value>دنبال کردن نشانگر هنگام نگه داشتن دکمه ماوس</value>
   </data>
   <data name="MouseHighlighter_KeepAfterRecording" xml:space="preserve">
-    <value>پس از ضبط به برجسته سازی ادامه دهید</value>
+    <value>ادامه برجسته‌سازی پس از پایان ضبط</value>
   </data>
   <data name="MouseHighlighter_MiddleColor" xml:space="preserve">
     <value>رنگ دکمه وسط:</value>
   </data>
   <data name="MouseHighlighter_MiddleReleaseCrosshairs" xml:space="preserve">
-    <value>نشان دادن خطوط متقاطع در باز کردن دکمه وسط</value>
+    <value>نمایش خطوط متقاطع هنگام رها کردن دکمه میانی</value>
   </data>
   <data name="MouseHighlighter_Mode" xml:space="preserve">
-    <value>حالت برجسته:</value>
+    <value>حالت برجسته‌سازی:</value>
   </data>
   <data name="MouseHighlighter_PrimaryColor" xml:space="preserve">
     <value>رنگ دکمه اصلی:</value>
   </data>
   <data name="MouseHighlighter_PrimaryReleaseCrosshairs" xml:space="preserve">
-    <value>نمایش خطوط متقاطع در آزاد کردن دکمه اصلی</value>
+    <value>نمایش خطوط متقاطع هنگام رها کردن دکمه اصلی</value>
   </data>
   <data name="MouseHighlighter_Radius" xml:space="preserve">
-    <value>شعاع (px):</value>
+    <value>شعاع (پیکسل):</value>
   </data>
   <data name="MouseHighlighter_RecordingHelp" xml:space="preserve">
-    <value>برای برجسته کردن کلیک‌ها در ضبط‌ها، گزینه برجسته‌کننده ماوس را در تنظیمات وظیفه → ضبط → ضبط کننده صفحه فعال کنید.</value>
+    <value>برای برجسته کردن کلیک‌ها هنگام ضبط، گزینه «شروع خودکار برجسته‌سازی نشانگر ماوس» را در «تنظیمات وظیفه ← تصویربرداری ← ضبط‌کننده صفحه» فعال کنید.</value>
   </data>
   <data name="MouseHighlighter_ReleaseCrosshairs" xml:space="preserve">
-    <value>نمایش خطوط متقاطع در آزاد کردن دکمه ثانویه</value>
+    <value>نمایش خطوط متقاطع هنگام رها کردن دکمه فرعی</value>
   </data>
   <data name="MouseHighlighter_Ripple" xml:space="preserve">
-    <value>ریپل</value>
+    <value>موج</value>
   </data>
   <data name="MouseHighlighter_RippleDuration" xml:space="preserve">
-    <value>مدت زمان ریپل (ms):</value>
+    <value>مدت نمایش موج (میلی‌ثانیه):</value>
   </data>
   <data name="MouseHighlighter_RippleIntensity" xml:space="preserve">
-    <value>شدت امواج:</value>
+    <value>شدت موج:</value>
   </data>
   <data name="MouseHighlighter_RippleSize" xml:space="preserve">
-    <value>اندازه ریپل (px):</value>
+    <value>اندازه موج (پیکسل):</value>
   </data>
   <data name="MouseHighlighter_SecondaryColor" xml:space="preserve">
-    <value>رنگ دکمه ثانویه:</value>
+    <value>رنگ دکمه فرعی:</value>
   </data>
   <data name="MouseHighlighter_Start" xml:space="preserve">
-    <value>برجسته کردن را شروع کنید</value>
+    <value>شروع برجسته‌سازی</value>
   </data>
   <data name="MouseHighlighter_StartFailed" xml:space="preserve">
-    <value>برجسته کردن ماوس شروع نشد.</value>
+    <value>برجسته‌سازی نشانگر ماوس شروع نشد.</value>
   </data>
   <data name="MouseHighlighter_Stop" xml:space="preserve">
-    <value>برجسته کردن را متوقف کنید</value>
+    <value>توقف برجسته‌سازی</value>
   </data>
   <data name="MouseHighlighter_StopAfterRecording" xml:space="preserve">
-    <value>هنگامی که ضبط متوقف می شود، برجسته سازی را متوقف کنید</value>
+    <value>توقف برجسته‌سازی با پایان ضبط</value>
   </data>
   <data name="MouseHighlighter_Title" xml:space="preserve">
-    <value>هایلایتر موس</value>
+    <value>برجسته‌سازی نشانگر ماوس</value>
   </data>
   <data name="NetworkMonitorProbe_Endpoint_failed" xml:space="preserve">
     <value>{0}: {1}</value>
@@ -1586,7 +1586,7 @@
     <value>رویدادهای اتصال</value>
   </data>
   <data name="NetworkMonitorWindow_Copy_all" xml:space="preserve">
-    <value>رونوشت همه</value>
+    <value>کپی همه</value>
   </data>
   <data name="NetworkMonitorWindow_Current_latency" xml:space="preserve">
     <value>تأخیر فعلی</value>
@@ -1640,7 +1640,7 @@
     <value>تصاویر Google</value>
   </data>
   <data name="OCROptions_Google_Search" xml:space="preserve">
-    <value>جستجوی Google</value>
+    <value>جست‌وجوی Google</value>
   </data>
   <data name="OCROptions_Google_Translate" xml:space="preserve">
     <value>مترجم Google</value>
@@ -1709,7 +1709,7 @@
     <value>تک‌خطی</value>
   </data>
   <data name="OCRWindow_URL" xml:space="preserve">
-    <value>URL</value>
+    <value>نشانی</value>
   </data>
   <data name="OCRWindow_Use_0_where_the_recognized_text_belongs" xml:space="preserve">
     <value>در محل قرارگیری متن شناسایی‌شده از {0} استفاده کنید</value>
@@ -1760,7 +1760,7 @@
     <value>اندازه حاشیه</value>
   </data>
   <data name="PinToScreenOptionsWindow_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="PinToScreenOptionsWindow_Default_position" xml:space="preserve">
     <value>موقعیت پیش‌فرض</value>
@@ -1892,7 +1892,7 @@
     <value>محتوا را برای ایجاد کد QR وارد کنید</value>
   </data>
   <data name="QRCodeWindow_Enter_text_or_a_URL_to_encode" xml:space="preserve">
-    <value>متن یا نشانی URL را برای رمزگذاری وارد کنید</value>
+    <value>متن یا نشانی موردنظر را برای کدگذاری وارد کنید</value>
   </data>
   <data name="QRCodeWindow_Image_viewer_title" xml:space="preserve">
     <value>کد QR</value>
@@ -1964,10 +1964,10 @@
     <value>«{0}» حذف شد.</value>
   </data>
   <data name="RemoteStorageBrowser_Download" xml:space="preserve">
-    <value>دانلود...</value>
+    <value>بارگیری...</value>
   </data>
   <data name="RemoteStorageBrowser_Downloaded" xml:space="preserve">
-    <value>«{0}» دانلود شد.</value>
+    <value>«{0}» بارگیری شد.</value>
   </data>
   <data name="RemoteStorageBrowser_DropFilesToUpload" xml:space="preserve">
     <value>فایل‌ها را برای بارگذاری در این پوشه رها کنید</value>
@@ -2000,7 +2000,7 @@
     <value>مورد منطبقی یافت نشد.</value>
   </data>
   <data name="RemoteStorageBrowser_OpenUrl" xml:space="preserve">
-    <value>باز کردن URL</value>
+    <value>باز کردن نشانی</value>
   </data>
   <data name="RemoteStorageBrowser_OperationFailed" xml:space="preserve">
     <value>عملیات فضای ذخیره‌سازی راه دور ناموفق بود.</value>
@@ -2018,10 +2018,10 @@
     <value>نام «{0}» به «{1}» تغییر یافت.</value>
   </data>
   <data name="RemoteStorageBrowser_SaveDownloadedFile" xml:space="preserve">
-    <value>ذخیره فایل دانلودشده</value>
+    <value>ذخیره فایل بارگیری‌شده</value>
   </data>
   <data name="RemoteStorageBrowser_SearchCurrentFolder" xml:space="preserve">
-    <value>جستجو در پوشه فعلی...</value>
+    <value>جست‌وجو در پوشه فعلی...</value>
   </data>
   <data name="RemoteStorageBrowser_SelectFilesToUpload" xml:space="preserve">
     <value>انتخاب فایل‌ها برای بارگذاری</value>
@@ -2030,7 +2030,7 @@
     <value>اندازه</value>
   </data>
   <data name="RemoteStorageBrowser_Title" xml:space="preserve">
-    <value>مرورگر فضای ذخیره‌سازی راه دور</value>
+    <value>ShareX - مرورگر فضای ذخیره‌سازی راه دور</value>
   </data>
   <data name="RemoteStorageBrowser_Up" xml:space="preserve">
     <value>بالا</value>
@@ -2177,7 +2177,7 @@
     <value>تمام‌صفحه</value>
   </data>
   <data name="VideoPlayer_Loading" xml:space="preserve">
-    <value>در حال بارگذاری ویدیو...</value>
+    <value>در حال بارگذاری ویدئو...</value>
   </data>
   <data name="VideoPlayer_Mute" xml:space="preserve">
     <value>بی‌صدا کردن</value>
@@ -2186,7 +2186,7 @@
     <value>موقعیت پخش</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - پخش‌کنندهٔ ویدیو</value>
+    <value>ShareX - پخش‌کنندهٔ ویدئو</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>فعال کردن صدا</value>
@@ -2336,7 +2336,7 @@
     <value>برای این حالت خروجی از پسوند {0} استفاده کنید.</value>
   </data>
   <data name="VideoTrimmer_PlaybackError" xml:space="preserve">
-    <value>Windows نتوانست این ویدیو را پخش کند. بررسی کنید که Windows از قالب آن پشتیبانی می‌کند و مؤلفه‌های رسانه‌ای Windows نصب شده‌اند. {0}</value>
+    <value>Windows نتوانست این ویدئو را پخش کند. بررسی کنید که Windows از قالب آن پشتیبانی می‌کند و مؤلفه‌های رسانه‌ای Windows نصب شده‌اند. {0}</value>
   </data>
   <data name="VideoTrimmer_Precise" xml:space="preserve">
     <value>کدگذاری مجدد</value>

@@ -83,10 +83,10 @@
     <value>سرآیند بیت‌مپ نشانگر پشتیبانی نمی‌شود.</value>
   </data>
   <data name="MessageBox_Abort" xml:space="preserve">
-    <value>توقف</value>
+    <value>قطع عملیات</value>
   </data>
   <data name="MessageBox_Cancel" xml:space="preserve">
-    <value>انصراف</value>
+    <value>لغو</value>
   </data>
   <data name="MessageBox_Continue" xml:space="preserve">
     <value>ادامه</value>
@@ -98,7 +98,7 @@
     <value>خیر</value>
   </data>
   <data name="MessageBox_OK" xml:space="preserve">
-    <value>تایید</value>
+    <value>تأیید</value>
   </data>
   <data name="MessageBox_Retry" xml:space="preserve">
     <value>تلاش مجدد</value>
@@ -110,6 +110,6 @@
     <value>بله</value>
   </data>
   <data name="SettingsNavigation_Search_settings" xml:space="preserve">
-    <value>جستجو در تنظیمات</value>
+    <value>جست‌وجو در تنظیمات</value>
   </data>
 </root>
