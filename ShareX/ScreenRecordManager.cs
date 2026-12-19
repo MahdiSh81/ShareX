@@ -509,6 +509,15 @@ namespace ShareX
                     IncludeCursor = settings.CaptureSettings.ScreenRecordShowCursor,
                     CursorShape = ScreenRecordingCursorSettings.GetShape(settings.CaptureSettings),
                     CursorSizePercent = ScreenRecordingCursorSettings.GetSize(settings.CaptureSettings),
+                    CursorArrowImagePath = settings.CaptureSettings.ScreenRecordCursorArrowImagePath,
+                    CursorHandImagePath = settings.CaptureSettings.ScreenRecordCursorHandImagePath,
+                    CursorTextImagePath = settings.CaptureSettings.ScreenRecordCursorTextImagePath,
+                    CursorWaitImagePath = settings.CaptureSettings.ScreenRecordCursorWaitImagePath,
+                    CursorCrosshairImagePath = settings.CaptureSettings.ScreenRecordCursorCrosshairImagePath,
+                    CursorResizeImagePath = settings.CaptureSettings.ScreenRecordCursorResizeImagePath,
+                    CursorMoveImagePath = settings.CaptureSettings.ScreenRecordCursorMoveImagePath,
+                    CursorNotAllowedImagePath = settings.CaptureSettings.ScreenRecordCursorNotAllowedImagePath,
+                    CursorOtherImagePath = settings.CaptureSettings.ScreenRecordCursorOtherImagePath,
                     HdrToneMapping = settings.CaptureSettings.ScreenRecordHDRToneMapping,
                     Duration = settings.CaptureSettings.ScreenRecordFixedDuration ? TimeSpan.FromSeconds(settings.CaptureSettings.ScreenRecordDuration) : TimeSpan.Zero
                 };

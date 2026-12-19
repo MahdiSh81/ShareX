@@ -46,6 +46,15 @@ public sealed record RecordingOptions
     public RecordingCursorShape CursorShape { get; init; }
     /// <summary>Scale of the cursor bitmap relative to its original size.</summary>
     public int CursorSizePercent { get; init; } = DefaultCursorSizePercent;
+    public string? CursorArrowImagePath { get; init; }
+    public string? CursorHandImagePath { get; init; }
+    public string? CursorTextImagePath { get; init; }
+    public string? CursorWaitImagePath { get; init; }
+    public string? CursorCrosshairImagePath { get; init; }
+    public string? CursorResizeImagePath { get; init; }
+    public string? CursorMoveImagePath { get; init; }
+    public string? CursorNotAllowedImagePath { get; init; }
+    public string? CursorOtherImagePath { get; init; }
     /// <summary>On HDR displays, capture HDR frames and tone map them so HDR-aware apps are not blown out.</summary>
     public bool HdrToneMapping { get; init; }
     public bool CaptureSystemAudio { get; init; } = true;
@@ -75,7 +84,18 @@ public sealed record RecordingOptions
 
     internal bool IsGif => Path.GetExtension(OutputPath).Equals(".gif", StringComparison.OrdinalIgnoreCase);
     internal bool UseCursorOverlay => IncludeCursor &&
-        (CursorShape != RecordingCursorShape.System || CursorSizePercent != DefaultCursorSizePercent);
+        (CursorShape != RecordingCursorShape.System || CursorSizePercent != DefaultCursorSizePercent ||
+         HasCustomCursorImages);
+    internal bool HasCustomCursorImages =>
+        !string.IsNullOrWhiteSpace(CursorArrowImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorHandImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorTextImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorWaitImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorCrosshairImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorResizeImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorMoveImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorNotAllowedImagePath) ||
+        !string.IsNullOrWhiteSpace(CursorOtherImagePath);
     internal bool HasAudio => !IsGif && (CaptureSystemAudio || CaptureMicrophone);
 
     internal void Validate()

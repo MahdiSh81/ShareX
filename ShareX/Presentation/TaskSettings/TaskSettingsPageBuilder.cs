@@ -633,6 +633,40 @@ internal sealed class TaskSettingsPageBuilder
         Control cursorSize = Row(Strings.RecordingCursor_Size,
             Number(() => ScreenRecordingCursorSettings.GetSize(capture), value => capture.ScreenRecordCursorSizePercent = (int)value,
                 RecordingOptions.MinimumCursorSizePercent, RecordingOptions.MaximumCursorSizePercent, 5));
+
+        string CursorLabel(string key, string fallback) => Strings.ResourceManager.GetString(key) ?? fallback;
+        Control CursorImage(string key, string fallback, Func<string> getter, Action<string> setter)
+        {
+            BoundValue<string> value = new(getter(), setter);
+            TextBox path = Text(value);
+            Button browse = Button(Strings.TaskSettingsWindow_BrowseWithEllipsis, async () =>
+            {
+                string? selected = await PickCursorImageAsync();
+                if (!string.IsNullOrEmpty(selected)) value.Value = selected;
+            });
+            return Row(CursorLabel(key, fallback), InputWithButton(path, browse));
+        }
+
+        StackPanel cursorImages = new() { Spacing = 6 };
+        cursorImages.Children.Add(Hint(CursorLabel("RecordingCursor_CustomImageHint",
+            "Use transparent PNG/WebP images when possible. The top-left corner is the pointer hotspot. Leave a path empty to use the Windows cursor.")));
+        foreach (Control control in new[]
+        {
+            CursorImage("RecordingCursor_ArrowImage", "Arrow", () => capture.ScreenRecordCursorArrowImagePath, value => capture.ScreenRecordCursorArrowImagePath = value),
+            CursorImage("RecordingCursor_HandImage", "Hand", () => capture.ScreenRecordCursorHandImagePath, value => capture.ScreenRecordCursorHandImagePath = value),
+            CursorImage("RecordingCursor_TextImage", "Text (I-beam)", () => capture.ScreenRecordCursorTextImagePath, value => capture.ScreenRecordCursorTextImagePath = value),
+            CursorImage("RecordingCursor_WaitImage", "Wait", () => capture.ScreenRecordCursorWaitImagePath, value => capture.ScreenRecordCursorWaitImagePath = value),
+            CursorImage("RecordingCursor_CrosshairImage", "Crosshair", () => capture.ScreenRecordCursorCrosshairImagePath, value => capture.ScreenRecordCursorCrosshairImagePath = value),
+            CursorImage("RecordingCursor_ResizeImage", "Resize", () => capture.ScreenRecordCursorResizeImagePath, value => capture.ScreenRecordCursorResizeImagePath = value),
+            CursorImage("RecordingCursor_MoveImage", "Move", () => capture.ScreenRecordCursorMoveImagePath, value => capture.ScreenRecordCursorMoveImagePath = value),
+            CursorImage("RecordingCursor_NotAllowedImage", "Not allowed", () => capture.ScreenRecordCursorNotAllowedImagePath, value => capture.ScreenRecordCursorNotAllowedImagePath = value),
+            CursorImage("RecordingCursor_OtherImage", "Other cursors", () => capture.ScreenRecordCursorOtherImagePath, value => capture.ScreenRecordCursorOtherImagePath = value)
+        })
+        {
+            BindEnabled(control, native);
+            BindDisabledTip(control, native, Strings.RecordingCursor_NativeOnly, invert: true);
+            cursorImages.Children.Add(control);
+        }
         foreach (Control control in new[] { cursorShape, cursorSize })
         {
             BindEnabled(control, native);
@@ -656,7 +690,7 @@ internal sealed class TaskSettingsPageBuilder
                 Row(Strings.TaskSettingsWindow_ScreenRecordingFPS, Number(() => capture.ScreenRecordFPS, value => capture.ScreenRecordFPS = (int)value, 1, 120)),
                 Row(Strings.TaskSettingsWindow_GIFFPS, Number(() => capture.GIFFPS, value => capture.GIFFPS = (int)value, 1, HelpersOptions.DevMode ? 60 : 30)),
                 Check(Strings.TaskSettingsWindow_ShowCursorInRecording, () => capture.ScreenRecordShowCursor, value => capture.ScreenRecordShowCursor = value),
-                cursorShape, cursorSize,
+                cursorShape, cursorSize, cursorImages,
                 Check(Strings.TaskSettingsWindow_HighlightMouseWhileRecording, () => capture.ScreenRecordMouseHighlighter, value => capture.ScreenRecordMouseHighlighter = value),
                 Button(Strings.TaskSettingsWindow_MouseHighlighterOptions, () => _window.NavigateToPage("tools-mouse-highlighter")),
                 Check(Strings.TaskSettingsWindow_ShowRecordingTimer, () => capture.ScreenRecordShowTimer, value => capture.ScreenRecordShowTimer = value),
@@ -2059,6 +2093,21 @@ internal sealed class TaskSettingsPageBuilder
             Title = title,
             AllowMultiple = false,
             FileTypeFilter = [new FilePickerFileType(typeName) { Patterns = [pattern] }]
+        });
+        return files.FirstOrDefault()?.TryGetLocalPath();
+    }
+
+    private async Task<string?> PickCursorImageAsync()
+    {
+        IReadOnlyList<IStorageFile> files = await _window.StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
+        {
+            Title = Strings.ResourceManager.GetString("RecordingCursor_SelectImage") ?? "Select cursor image",
+            AllowMultiple = false,
+            FileTypeFilter =
+            [
+                new FilePickerFileType(Strings.ResourceManager.GetString("RecordingCursor_ImageFiles") ?? "Image files")
+                { Patterns = ["*.png", "*.jpg", "*.jpeg", "*.bmp", "*.webp"] }
+            ]
         });
         return files.FirstOrDefault()?.TryGetLocalPath();
     }

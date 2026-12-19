@@ -430,6 +430,15 @@ namespace ShareX
         public bool ScreenRecordShowCursor = true;
         public RecordingCursorShape ScreenRecordCursorShape = RecordingCursorShape.System;
         public int ScreenRecordCursorSizePercent = RecordingOptions.DefaultCursorSizePercent;
+        public string ScreenRecordCursorArrowImagePath = "";
+        public string ScreenRecordCursorHandImagePath = "";
+        public string ScreenRecordCursorTextImagePath = "";
+        public string ScreenRecordCursorWaitImagePath = "";
+        public string ScreenRecordCursorCrosshairImagePath = "";
+        public string ScreenRecordCursorResizeImagePath = "";
+        public string ScreenRecordCursorMoveImagePath = "";
+        public string ScreenRecordCursorNotAllowedImagePath = "";
+        public string ScreenRecordCursorOtherImagePath = "";
         public bool ScreenRecordMouseHighlighter = false;
         public bool ScreenRecordShowTimer = true;
         public bool ScreenRecordShowButtonLabels = false;

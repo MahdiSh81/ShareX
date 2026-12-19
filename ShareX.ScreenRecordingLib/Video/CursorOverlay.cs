@@ -26,6 +26,7 @@
 using ShareX.HelpersLib;
 using SkiaSharp;
 using System.Drawing;
+using System.IO;
 using Vortice.Direct3D;
 using Vortice.Direct3D11;
 using Vortice.DXGI;
@@ -79,6 +80,7 @@ internal sealed unsafe class CursorOverlay : IDisposable
     private ID3D11Texture2D? background;
     private ID3D11ShaderResourceView? blackView, whiteView, backgroundView;
     private nint currentCursor;
+    private string? currentImagePath;
     private Size cursorSize;
     private Point hotspot;
     private Rectangle restoreArea;
@@ -190,7 +192,17 @@ internal sealed unsafe class CursorOverlay : IDisposable
     private bool UpdateSprite(nint handle)
     {
         if (handle == 0) return false;
-        if (handle == currentCursor) return true;
+        string? customPath = GetCustomCursorImagePath(handle);
+        if (backgroundView != null && handle == currentCursor && string.Equals(customPath, currentImagePath, StringComparison.OrdinalIgnoreCase))
+            return true;
+
+        if (!string.IsNullOrWhiteSpace(customPath) && File.Exists(customPath) && TryUpdateCustomSprite(customPath))
+        {
+            currentCursor = handle;
+            currentImagePath = customPath;
+            return true;
+        }
+
         nint copy = Desktop.CopyIcon(handle);
         if (copy == 0) return false;
         try
@@ -199,15 +211,19 @@ internal sealed unsafe class CursorOverlay : IDisposable
             try
             {
                 bool monochrome = info.hbmColor == 0;
-                Size original = WindowsImageInterop.GetBitmapSize(monochrome ? info.hbmMask : info.hbmColor);
-                int height = monochrome ? original.Height / 2 : original.Height;
+                Size bitmapSize = WindowsImageInterop.GetBitmapSize(monochrome ? info.hbmMask : info.hbmColor);
+                Size original = new(bitmapSize.Width, monochrome ? bitmapSize.Height / 2 : bitmapSize.Height);
                 double scale = options.CursorSizePercent / 100.0;
-                Size size = new(ScaleDimension(original.Width, scale), ScaleDimension(height, scale));
+                Size size = new(ScaleDimension(original.Width, scale), ScaleDimension(original.Height, scale));
                 Point scaledHotspot = new(Math.Min(size.Width - 1, (int)Math.Round(info.xHotspot * scale)),
                     Math.Min(size.Height - 1, (int)Math.Round(info.yHotspot * scale)));
 
-                using SKBitmap black = WindowsImageInterop.DrawIconBitmap(copy, size, SKColors.Black);
-                using SKBitmap white = WindowsImageInterop.DrawIconBitmap(copy, size, SKColors.White);
+                // Rasterize at the cursor's native resolution, then use a cubic resampler
+                // for the final size. Scaling the GDI cursor directly produces jagged edges.
+                using SKBitmap blackSource = WindowsImageInterop.DrawIconBitmap(copy, original, SKColors.Black);
+                using SKBitmap whiteSource = WindowsImageInterop.DrawIconBitmap(copy, original, SKColors.White);
+                using SKBitmap black = RenderCursor(blackSource, size, SKColors.Black);
+                using SKBitmap white = RenderCursor(whiteSource, size, SKColors.White);
                 ReleaseSprite();
                 blackView = Upload(black);
                 whiteView = Upload(white);
@@ -216,6 +232,7 @@ internal sealed unsafe class CursorOverlay : IDisposable
                 cursorSize = size;
                 hotspot = scaledHotspot;
                 currentCursor = handle;
+                currentImagePath = customPath;
                 return true;
             }
             finally
@@ -225,6 +242,73 @@ internal sealed unsafe class CursorOverlay : IDisposable
             }
         }
         finally { Desktop.DestroyIcon(copy); }
+    }
+
+    private string? GetCustomCursorImagePath(nint handle)
+    {
+        if (MatchesSystemCursor(handle, 32512)) return options.CursorArrowImagePath; // IDC_ARROW
+        if (MatchesSystemCursor(handle, 32649)) return options.CursorHandImagePath; // IDC_HAND
+        if (MatchesSystemCursor(handle, 32513)) return options.CursorTextImagePath; // IDC_IBEAM
+        if (MatchesSystemCursor(handle, 32514) || MatchesSystemCursor(handle, 32650)) return options.CursorWaitImagePath; // IDC_WAIT / IDC_APPSTARTING
+        if (MatchesSystemCursor(handle, 32515)) return options.CursorCrosshairImagePath; // IDC_CROSS
+        if (MatchesSystemCursor(handle, 32642) || MatchesSystemCursor(handle, 32643) ||
+            MatchesSystemCursor(handle, 32644) || MatchesSystemCursor(handle, 32645))
+            return options.CursorResizeImagePath; // diagonal / horizontal / vertical resize
+        if (MatchesSystemCursor(handle, 32646)) return options.CursorMoveImagePath; // IDC_SIZEALL
+        if (MatchesSystemCursor(handle, 32648)) return options.CursorNotAllowedImagePath; // IDC_NO
+        return options.CursorOtherImagePath;
+    }
+
+    private static bool MatchesSystemCursor(nint handle, int resourceId) =>
+        handle == Desktop.LoadCursor(0, resourceId);
+
+    private bool TryUpdateCustomSprite(string path)
+    {
+        try
+        {
+            using SKBitmap? source = SKBitmap.Decode(path);
+            if (source == null || source.Width is < 1 or > 512 || source.Height is < 1 or > 512)
+                return false;
+
+            double scale = options.CursorSizePercent / 100.0;
+            Size size = new(ScaleDimension(source.Width, scale), ScaleDimension(source.Height, scale));
+            using SKBitmap black = RenderCursor(source, size, SKColors.Black);
+            using SKBitmap white = RenderCursor(source, size, SKColors.White);
+            ReleaseSprite();
+            blackView = Upload(black);
+            whiteView = Upload(white);
+            background = graphics.CreateTexture(size.Width, size.Height, Format.B8G8R8A8_UNorm, BindFlags.ShaderResource);
+            backgroundView = graphics.Device.CreateShaderResourceView(background);
+            cursorSize = size;
+            // PNG/WebP images use their top-left corner as the pointer hotspot.
+            hotspot = Point.Empty;
+            return true;
+        }
+        catch
+        {
+            ReleaseSprite();
+            return false;
+        }
+    }
+
+    private static SKBitmap RenderCursor(SKBitmap source, Size size, SKColor background)
+    {
+        SKBitmap result = new(new SKImageInfo(size.Width, size.Height, SKColorType.Bgra8888, SKAlphaType.Opaque));
+        try
+        {
+            using SKCanvas canvas = new(result);
+            canvas.Clear(background);
+            using SKImage image = SKImage.FromBitmap(source);
+            canvas.DrawImage(image, new SKRect(0, 0, size.Width, size.Height),
+                new SKSamplingOptions(SKCubicResampler.Mitchell));
+            canvas.Flush();
+            return result;
+        }
+        catch
+        {
+            result.Dispose();
+            throw;
+        }
     }
 
     private static int ScaleDimension(int pixels, double scale) => Math.Max(1, (int)Math.Round(pixels * scale));
@@ -242,6 +326,8 @@ internal sealed unsafe class CursorOverlay : IDisposable
         whiteView?.Dispose();
         backgroundView?.Dispose();
         background?.Dispose();
+        blackView = whiteView = backgroundView = null;
+        background = null;
     }
 
     public void Dispose()

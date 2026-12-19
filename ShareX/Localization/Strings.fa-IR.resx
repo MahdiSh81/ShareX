@@ -2205,6 +2205,20 @@
   <data name="RecordingCursor_System" xml:space="preserve">
     <value>نشانگر سیستم</value>
   </data>
+  <data name="RecordingCursor_CustomImageHint" xml:space="preserve">
+    <value>بهتر است از تصویر PNG یا WebP با پس‌زمینه شفاف استفاده کنید. نقطه فعال نشانگر، گوشه بالا-چپ تصویر است. برای استفاده از نشانگر ویندوز، مسیر را خالی بگذارید.</value>
+  </data>
+  <data name="RecordingCursor_ArrowImage" xml:space="preserve"><value>تصویر نشانگر پیکان</value></data>
+  <data name="RecordingCursor_HandImage" xml:space="preserve"><value>تصویر دست</value></data>
+  <data name="RecordingCursor_TextImage" xml:space="preserve"><value>تصویر نشانگر متن</value></data>
+  <data name="RecordingCursor_WaitImage" xml:space="preserve"><value>تصویر انتظار</value></data>
+  <data name="RecordingCursor_CrosshairImage" xml:space="preserve"><value>تصویر نشانگر صلیبی</value></data>
+  <data name="RecordingCursor_ResizeImage" xml:space="preserve"><value>تصویر تغییر اندازه</value></data>
+  <data name="RecordingCursor_MoveImage" xml:space="preserve"><value>تصویر نشانگر جابه‌جایی</value></data>
+  <data name="RecordingCursor_NotAllowedImage" xml:space="preserve"><value>تصویر حالت غیرمجاز</value></data>
+  <data name="RecordingCursor_OtherImage" xml:space="preserve"><value>تصویر سایر نشانگرها</value></data>
+  <data name="RecordingCursor_SelectImage" xml:space="preserve"><value>انتخاب تصویر نشانگر</value></data>
+  <data name="RecordingCursor_ImageFiles" xml:space="preserve"><value>فایل‌های تصویری</value></data>
   <data name="ScreenColorPicker" xml:space="preserve">
     <value>انتخاب‌گر رنگ صفحه</value>
   </data>
